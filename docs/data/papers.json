@@ -1,0 +1,2240 @@
+[
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "mixture of experts",
+      "storm erosion",
+      "machine learning"
+    ],
+    "summary": "The approach uses specialized predictive models for different shoreline behavior regimes.",
+    "findings": [
+      "The approach uses specialized predictive models for different shoreline behavior regimes.",
+      "It targets the difficulty of capturing rapid storm-driven retreat and gradual changes in one model."
+    ],
+    "doi": "10.1016/j.coastaleng.2025.104813",
+    "title": "A mixture of experts approach to sandy shoreline modelling in storm dominated systems",
+    "journal": "Coastal Engineering",
+    "year": 2025,
+    "authors": [
+      "Kit Calcraft",
+      "Joshua A. Simmons",
+      "Lucy A. Marshall",
+      "Kristen D. Splinter"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.653
+    },
+    "citations": {
+      "count": 2,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104813"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "unified model",
+      "cross-shore",
+      "longshore",
+      "data-informed"
+    ],
+    "summary": "The model combines cross-shore and alongshore processes within a data-informed shoreline-evolution framework.",
+    "findings": [
+      "The model combines cross-shore and alongshore processes within a data-informed shoreline-evolution framework.",
+      "It is intended to address erosion and shoreline variability from storms to decades."
+    ],
+    "doi": "10.1029/2025jc022379",
+    "title": "A Unified, Data‐Informed Model for Shoreline Evolution Due To Longshore and Cross‐Shore Processes",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "year": 2025,
+    "authors": [
+      "M. A. Davidson",
+      "E. Hunt",
+      "N. G. Valiente"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.376
+    },
+    "citations": {
+      "count": 4,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2025jc022379"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "convolution",
+      "equilibrium shoreline",
+      "machine learning",
+      "cross-shore"
+    ],
+    "summary": "Several equilibrium shoreline formulations correspond to convolutions.",
+    "findings": [
+      "Several equilibrium shoreline formulations correspond to convolutions.",
+      "That equivalence can help interpret data-driven coastal models and design physics-informed alternatives."
+    ],
+    "doi": "10.1029/2025jf008452",
+    "title": "Are Equilibrium Shoreline Models Just Convolutions?",
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "year": 2025,
+    "authors": [
+      "Sean Vitousek",
+      "Daniel Buscombe",
+      "Eduardo Gomez‐de la Peña",
+      "Kit Calcraft",
+      "Mark Lundine",
+      "Kristen D. Splinter",
+      "Giovanni Coco",
+      "Patrick L. Barnard"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.437
+    },
+    "citations": {
+      "count": 8,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2025jf008452"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "shoreline orientation",
+      "rotation",
+      "beach geometry"
+    ],
+    "summary": "The study compares shoreline orientation across diverse coastal settings.",
+    "findings": [
+      "The study compares shoreline orientation across diverse coastal settings.",
+      "Sediment, tide regime, and site conditions influence the accuracy of estimating dynamic orientation."
+    ],
+    "doi": "10.1016/j.coastaleng.2025.104770",
+    "title": "Assessing shoreline orientation variation across diverse coastal environments",
+    "journal": "Coastal Engineering",
+    "year": 2025,
+    "authors": [
+      "Mayowa Basit Abdulsalam",
+      "Camilo Jaramillo",
+      "Lucas de Freitas",
+      "Mauricio González",
+      "José A.Á. Antolínez"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.653
+    },
+    "citations": {
+      "count": 3,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104770"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "ShoreShop2.0",
+      "benchmark",
+      "hindcast",
+      "multi-decadal"
+    ],
+    "summary": "The intercomparison tested multiple shoreline models on multidecadal records.",
+    "findings": [
+      "The intercomparison tested multiple shoreline models on multidecadal records.",
+      "The shared test setup reveals strengths and limitations at different timescales rather than assuming one universally best model."
+    ],
+    "doi": "10.1038/s43247-025-02550-4",
+    "title": "Benchmarking shoreline prediction models over multi-decadal timescales",
+    "journal": "Communications Earth & Environment",
+    "year": 2025,
+    "authors": [
+      "Yongjing Mao",
+      "Giovanni Coco",
+      "Sean Vitousek",
+      "Jose A. A. Antolinez",
+      "Georgios Azorakos",
+      "Masayuki Banno",
+      "Clément Bouvier",
+      "Karin R. Bryan",
+      "Laura Cagigal",
+      "Kit Calcraft",
+      "Bruno Castelle",
+      "Xinyu Chen",
+      "Maurizio D’Anna",
+      "Lucas de Freitas Pereira",
+      "Iñaki de Santiago",
+      "Aditya N. Deshmukh",
+      "Bixuan Dong",
+      "Ahmed Elghandour",
+      "Amirmahdi Gohari",
+      "Eduardo Gomez-de la Peña",
+      "Mitchell D. Harley",
+      "Michael Ibrahim",
+      "Déborah Idier",
+      "Camilo Jaramillo Cardona",
+      "Changbin Lim",
+      "Ivana Mingo",
+      "Julian O’Grady",
+      "Daniel Pais",
+      "Oxana Repina",
+      "Arthur Robinet",
+      "Dano Roelvink",
+      "Joshua Simmons",
+      "Erdinc Sogut",
+      "Katie Wilson",
+      "Kristen D. Splinter"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Environmental Science (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101065239&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 3.168
+    },
+    "citations": {
+      "count": 16,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s43247-025-02550-4"
+    }
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "bayesian-modelling"
+    ],
+    "keywords": [
+      "Delft3D",
+      "parameter uncertainty",
+      "GLUE",
+      "nourishment"
+    ],
+    "summary": "Varying key parameters quantified medium-term morphodynamic uncertainty in Delft3D.",
+    "findings": [
+      "Varying key parameters quantified medium-term morphodynamic uncertainty in Delft3D.",
+      "Parameter-induced uncertainty was comparable to that associated with interannual wave-climate variation."
+    ],
+    "doi": "10.1038/s41598-025-02300-8",
+    "title": "Parameter uncertainty in medium-term coastal morphodynamic modeling",
+    "journal": "Scientific Reports",
+    "year": 2025,
+    "authors": [
+      "Anna Kroon",
+      "Jakob C. Christiaanse",
+      "Arjen P. Luijendijk",
+      "Matthieu A. de Schipper",
+      "Roshanka Ranasinghe"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Multidisciplinary",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100200805&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.893
+    },
+    "citations": {
+      "count": 12,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41598-025-02300-8"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "bayesian-modelling"
+    ],
+    "keywords": [
+      "machine learning",
+      "probabilistic forecasting",
+      "shoreline dynamics"
+    ],
+    "summary": "The study applies machine-learning models to learn shoreline response processes from data.",
+    "findings": [
+      "The study applies machine-learning models to learn shoreline response processes from data.",
+      "It explores probabilistic forecasts instead of treating a single trajectory as certain."
+    ],
+    "doi": "10.3389/fmars.2025.1562504",
+    "title": "Shoreline dynamics prediction using machine learning models: from process learning to probabilistic forecasting",
+    "journal": "Frontiers in Marine Science",
+    "year": 2025,
+    "authors": [
+      "Afshar Adeli",
+      "Ali Dastgheib",
+      "Dano Roelvink"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100790929&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.959
+    },
+    "citations": {
+      "count": 6,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.3389/fmars.2025.1562504"
+    }
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "CMIP6",
+      "wind-wave ensemble",
+      "global wave projections",
+      "sea ice"
+    ],
+    "summary": "Eight global wave simulations use winds and sea-ice forcing from eight CMIP6 climate models.",
+    "findings": [
+      "Eight global wave simulations use winds and sea-ice forcing from eight CMIP6 climate models.",
+      "The ensemble enables comparisons between historical and future wave conditions and across climate models."
+    ],
+    "doi": "10.1038/s41597-024-02932-x",
+    "title": "An 8-model ensemble of CMIP6-derived ocean surface wave climate",
+    "journal": "Scientific Data",
+    "year": 2024,
+    "authors": [
+      "Alberto Meucci",
+      "Ian R. Young",
+      "Claire Trenham",
+      "Mark Hemer"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2024,
+      "quartile": "Q1",
+      "category": "Computer Science Applications",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100451321&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.867
+    },
+    "citations": {
+      "count": 36,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41597-024-02932-x"
+    }
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "bayesian-modelling"
+    ],
+    "keywords": [
+      "Bayesian network",
+      "early warning",
+      "storm erosion"
+    ],
+    "summary": "An operational erosion-warning system combines a Bayesian network with numerical modelling.",
+    "findings": [
+      "An operational erosion-warning system combines a Bayesian network with numerical modelling.",
+      "The probabilistic framework translates storm inputs into an estimate of potential erosion rather than a single deterministic alert."
+    ],
+    "doi": "10.1016/j.coastaleng.2024.104460",
+    "title": "Development of a Bayesian network-based early warning system for storm-driven coastal erosion",
+    "journal": "Coastal Engineering",
+    "year": 2024,
+    "authors": [
+      "J.L. Garzon",
+      "O. Ferreira",
+      "T.A. Plomaritis",
+      "A.C. Zózimo",
+      "C.J.E.M. Fortes",
+      "L.V. Pinheiro"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2024,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.309
+    },
+    "citations": {
+      "count": 18,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2024.104460"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "wave peel tracking",
+      "wave basin",
+      "nearshore structure",
+      "surf amenity"
+    ],
+    "summary": "Camera tracking measures the evolution of breaking over a submerged structure in a wave basin.",
+    "findings": [
+      "Camera tracking measures the evolution of breaking over a submerged structure in a wave basin.",
+      "The method assesses peel along the crest, complementing point measurements when comparing surf-amenity designs."
+    ],
+    "doi": "10.1016/j.oceaneng.2023.115606",
+    "title": "A camera based method for assessing surf amenity of submerged nearshore structures in a wave basin by quantifying wave breaking",
+    "journal": "Ocean Engineering",
+    "year": 2023,
+    "authors": [
+      "Michael E. Thompson",
+      "Alex Atkinson",
+      "Evan Watterson",
+      "Nick Naderi",
+      "Heiko Loehr",
+      "Tom E. Baldock"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2023,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=28339&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.214
+    },
+    "citations": {
+      "count": 2,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.oceaneng.2023.115606"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "shoreline-monitoring",
+      "bayesian-modelling"
+    ],
+    "keywords": [
+      "ensemble Kalman filter",
+      "CoSMoS-COAST",
+      "sea-level rise",
+      "satellite data assimilation"
+    ],
+    "summary": "A littoral-cell model assimilates satellite-derived shoreline positions alongside wave and sea-level forcing.",
+    "findings": [
+      "A littoral-cell model assimilates satellite-derived shoreline positions alongside wave and sea-level forcing.",
+      "The formulation estimates fine-scale shoreline change and uncertainty over long coastal stretches."
+    ],
+    "doi": "10.1029/2022jf006936",
+    "title": "A Model Integrating Satellite‐Derived Shoreline Observations for Predicting Fine‐Scale Shoreline Response to Waves and Sea‐Level Rise Across Large Coastal Regions",
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "year": 2023,
+    "authors": [
+      "Sean Vitousek",
+      "Kilian Vos",
+      "Kristen D. Splinter",
+      "Li Erikson",
+      "Patrick L. Barnard"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2023,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.317
+    },
+    "citations": {
+      "count": 98,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2022jf006936"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "ShorelineMonitor",
+      "CoastSat",
+      "benchmark",
+      "satellite-derived shoreline"
+    ],
+    "summary": "The study compares several satellite-derived shoreline tools using common inputs and field validation data.",
+    "findings": [
+      "The study compares several satellite-derived shoreline tools using common inputs and field validation data.",
+      "Performance varies by site conditions, motivating site-specific attention to uncertainty and quality control."
+    ],
+    "doi": "10.1038/s43247-023-01001-2",
+    "title": "Benchmarking satellite-derived shoreline mapping algorithms",
+    "journal": "Communications Earth & Environment",
+    "year": 2023,
+    "authors": [
+      "K. Vos",
+      "K. D. Splinter",
+      "J. Palomar-Vázquez",
+      "J. E. Pardo-Pascual",
+      "J. Almonacid-Caballer",
+      "C. Cabezas-Rabadán",
+      "E. C. Kras",
+      "A. P. Luijendijk",
+      "F. Calkoen",
+      "L. P. Almeida",
+      "D. Pais",
+      "A. H. F. Klein",
+      "Y. Mao",
+      "D. Harris",
+      "B. Castelle",
+      "D. Buscombe",
+      "S. Vitousek"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2023,
+      "quartile": "Q1",
+      "category": "Environmental Science (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101065239&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.835
+    },
+    "citations": {
+      "count": 137,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s43247-023-01001-2"
+    }
+  },
+  {
+    "topics": [
+      "wave-propagation",
+      "morphodynamics",
+      "surfing-waves"
+    ],
+    "keywords": [
+      "rocky reefs",
+      "phase-resolving",
+      "wave setup",
+      "circulation"
+    ],
+    "summary": "Phase-resolving wave–flow modelling relates reef geometry and waves to distinct circulation patterns in the lee of nearshore reefs.",
+    "findings": [
+      "Phase-resolving wave–flow modelling relates reef geometry and waves to distinct circulation patterns in the lee of nearshore reefs.",
+      "Analysis of the momentum balance connects spatial changes in setup with the resulting flows."
+    ],
+    "doi": "10.1029/2022jc019013",
+    "title": "Dynamics of the Wave‐Driven Circulation in the Lee of Nearshore Reefs",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "year": 2023,
+    "authors": [
+      "Renan F. da Silva",
+      "Jeff E. Hansen",
+      "Ryan J. Lowe",
+      "Dirk P. Rijnsdorp",
+      "Mark L. Buckley"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2023,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.543
+    },
+    "citations": {
+      "count": 10,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2022jc019013"
+    }
+  },
+  {
+    "topics": [
+      "wave-climate",
+      "morphodynamics",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "atmospheric indices",
+      "Atlantic Europe",
+      "beach profiles",
+      "winter waves"
+    ],
+    "summary": "Three long beach-profile records connect shoreline variability with wave forcing along Atlantic Europe.",
+    "findings": [
+      "Three long beach-profile records connect shoreline variability with wave forcing along Atlantic Europe.",
+      "The results compare the ability of regional atmospheric indices to explain differences in winter erosion and recovery."
+    ],
+    "doi": "10.1029/2023gl106019",
+    "title": "Role of Atmospheric Indices in Describing Shoreline Variability Along the Atlantic Coast of Europe",
+    "journal": "Geophysical Research Letters",
+    "year": 2023,
+    "authors": [
+      "Gerd Masselink",
+      "Bruno Castelle",
+      "Tim Scott",
+      "Aikaterini Konstantinou"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2023,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.85
+    },
+    "citations": {
+      "count": 28,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2023gl106019"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves",
+      "wave-climate"
+    ],
+    "keywords": [
+      "Somo",
+      "Cantabria",
+      "surfing days",
+      "climate services",
+      "skill level"
+    ],
+    "summary": "The downscaled wave and weather analysis estimated about 230 surfing days per year at Somo.",
+    "findings": [
+      "The downscaled wave and weather analysis estimated about 230 surfing days per year at Somo.",
+      "The most suitable season depends on surfer ability, with different windows for different levels."
+    ],
+    "doi": "10.3390/su14148496",
+    "title": "Exploring the Climatic Potential of Somo’s Surf Spot for Tourist Destination Management",
+    "journal": "Sustainability",
+    "year": 2022,
+    "authors": [
+      "Anna Boqué Ciurana",
+      "Melisa Ménendez",
+      "María Suárez Bilbao",
+      "Enric Aguilar"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2022,
+      "quartile": "Q1",
+      "category": "Geography, Planning and Development",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100240100&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.664
+    },
+    "citations": {
+      "count": 10,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.3390/su14148496"
+    }
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "surfing-waves"
+    ],
+    "keywords": [
+      "Narrowneck Reef",
+      "sediment pathways",
+      "multi-purpose reef",
+      "Gold Coast"
+    ],
+    "summary": "The study revisits Narrowneck Reef about two decades after construction.",
+    "findings": [
+      "The study revisits Narrowneck Reef about two decades after construction.",
+      "It examines how the reef shapes sediment routes and local morphological change."
+    ],
+    "doi": "10.1016/j.coastaleng.2021.104027",
+    "title": "Sediment pathways and morphodynamic response to a multi-purpose artificial reef – New insights",
+    "journal": "Coastal Engineering",
+    "year": 2022,
+    "authors": [
+      "Guilherme Vieira da Silva",
+      "Daniel Hamilton",
+      "Darrell Strauss",
+      "Thomas Murray",
+      "Rodger Tomlinson"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2022,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.648
+    },
+    "citations": {
+      "count": 14,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2021.104027"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "keywords": [
+      "SPADS",
+      "CEEMDAN",
+      "sea-level pressure",
+      "wave forcing"
+    ],
+    "summary": "SPADS separates shoreline and driver variability into components from storms to climate anomalies.",
+    "findings": [
+      "SPADS separates shoreline and driver variability into components from storms to climate anomalies.",
+      "Using wave and sea-level pressure information together improved predictions against a common benchmark at two beaches."
+    ],
+    "doi": "10.1029/2020gl090587",
+    "title": "A Multiscale Approach to Shoreline Prediction",
+    "journal": "Geophysical Research Letters",
+    "year": 2021,
+    "authors": [
+      "Jennifer Montaño",
+      "Giovanni Coco",
+      "Laura Cagigal",
+      "Fernando Mendez",
+      "Ana Rueda",
+      "Karin R. Bryan",
+      "Mitchell D. Harley"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.857
+    },
+    "citations": {
+      "count": 38,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2020gl090587"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "IH-MOOSE",
+      "cross-shore",
+      "rotation",
+      "planform",
+      "embayed beach"
+    ],
+    "summary": "The approach combines cross-shore displacement, rotation and planform equilibrium in one shoreline formulation.",
+    "findings": [
+      "The approach combines cross-shore displacement, rotation and planform equilibrium in one shoreline formulation.",
+      "It represents the full embayment without requiring independently calibrated shoreline transects."
+    ],
+    "doi": "10.1016/j.coastaleng.2021.103983",
+    "title": "A shoreline evolution model for embayed beaches based on cross-shore, planform and rotation equilibrium models",
+    "journal": "Coastal Engineering",
+    "year": 2021,
+    "authors": [
+      "Camilo Jaramillo",
+      "Martínez Sánchez Jara",
+      "Mauricio González",
+      "Raúl Medina"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.677
+    },
+    "citations": {
+      "count": 28,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2021.103983"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "beach rotation",
+      "equilibrium",
+      "embayment"
+    ],
+    "summary": "An equilibrium formulation represents beach rotation in response to incident wave direction.",
+    "findings": [
+      "An equilibrium formulation represents beach rotation in response to incident wave direction.",
+      "Model applications were compared with an existing semi-empirical approach."
+    ],
+    "doi": "10.1016/j.coastaleng.2020.103789",
+    "title": "An equilibrium-based shoreline rotation model",
+    "journal": "Coastal Engineering",
+    "year": 2021,
+    "authors": [
+      "Camilo Jaramillo",
+      "Mauricio González",
+      "Raúl Medina",
+      "Imen Turki"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.677
+    },
+    "citations": {
+      "count": 30,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2020.103789"
+    }
+  },
+  {
+    "topics": [
+      "wave-propagation",
+      "surfing-waves",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "LIDAR",
+      "infrared",
+      "wave breaking",
+      "Duck",
+      "field observations"
+    ],
+    "summary": "The authors combine scanning lidar and infrared imagery to observe the onset of individual breaking waves.",
+    "findings": [
+      "The authors combine scanning lidar and infrared imagery to observe the onset of individual breaking waves.",
+      "The fused measurements distinguish wave geometry and the onset of breaking at a field site."
+    ],
+    "doi": "10.1029/2020jc016934",
+    "title": "Surf Zone Waves at the Onset of Breaking: 1. LIDAR and IR Data Fusion Methods",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "year": 2021,
+    "authors": [
+      "Roxanne J. Carini",
+      "C. Chris Chickadel",
+      "Andrew T. Jessup"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.522
+    },
+    "citations": {
+      "count": 7,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2020jc016934"
+    }
+  },
+  {
+    "topics": [
+      "wave-propagation",
+      "surfing-waves"
+    ],
+    "keywords": [
+      "wave breaking",
+      "breaker type",
+      "plunging",
+      "spilling",
+      "Duck"
+    ],
+    "summary": "The companion analysis examines more than 1,600 observed surf-zone breaking waves at Duck.",
+    "findings": [
+      "The companion analysis examines more than 1,600 observed surf-zone breaking waves at Duck.",
+      "The authors evaluate which wave properties predict onset and distinguish spilling from plunging events."
+    ],
+    "doi": "10.1029/2020jc016935",
+    "title": "Surf Zone Waves at the Onset of Breaking: 2. Predicting Breaking and Breaker Type",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "year": 2021,
+    "authors": [
+      "Roxanne J. Carini",
+      "C. Chris Chickadel",
+      "Andrew T. Jessup"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.522
+    },
+    "citations": {
+      "count": 8,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2020jc016935"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "bayesian-modelling",
+      "wave-climate"
+    ],
+    "keywords": [
+      "ensemble Kalman filter",
+      "wave forcing",
+      "prediction uncertainty",
+      "Tairua"
+    ],
+    "summary": "Ensemble wave forcing was propagated through a shoreline model at Tairua to estimate wave-driven prediction uncertainty.",
+    "findings": [
+      "Ensemble wave forcing was propagated through a shoreline model at Tairua to estimate wave-driven prediction uncertainty.",
+      "An ensemble Kalman filter combined the model ensemble with shoreline observations."
+    ],
+    "doi": "10.1029/2019jf005506",
+    "title": "The Application of Ensemble Wave Forcing to Quantify Uncertainty of Shoreline Change Predictions",
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "year": 2021,
+    "authors": [
+      "Sean Vitousek",
+      "Laura Cagigal",
+      "Jennifer Montaño",
+      "Ana Rueda",
+      "Fernando Mendez",
+      "Giovanni Coco",
+      "Patrick L. Barnard"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.444
+    },
+    "citations": {
+      "count": 49,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2019jf005506"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "wave peel tracking",
+      "peel angle",
+      "surf amenity",
+      "wave breaking"
+    ],
+    "summary": "The study tracks breaking-wave peel using remotely observed imagery.",
+    "findings": [
+      "The study tracks breaking-wave peel using remotely observed imagery.",
+      "The derived breaking dynamics provide quantitative measures of surf amenity beyond offshore wave height."
+    ],
+    "doi": "10.3390/rs13173372",
+    "title": "Wave Peel Tracking: A New Approach for Assessing Surf Amenity and Analysis of Breaking Waves",
+    "journal": "Remote Sensing",
+    "year": 2021,
+    "authors": [
+      "Michael Thompson",
+      "Ivan Zelich",
+      "Evan Watterson",
+      "Tom E. Baldock"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Earth and Planetary Sciences (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=86430&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.283
+    },
+    "citations": {
+      "count": 10,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.3390/rs13173372"
+    }
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "COWCLIP2.0",
+      "CMIP5",
+      "wave projections",
+      "ensemble",
+      "data"
+    ],
+    "summary": "The data paper assembles coordinated global wind-wave climate projections from multiple methods.",
+    "findings": [
+      "The data paper assembles coordinated global wind-wave climate projections from multiple methods.",
+      "It documents comparable historical and future scenarios for use in climate-impact studies."
+    ],
+    "doi": "10.1038/s41597-020-0446-2",
+    "title": "A global ensemble of ocean wave climate projections from CMIP5-driven models",
+    "journal": "Scientific Data",
+    "year": 2020,
+    "authors": [
+      "Joao Morim",
+      "Claire Trenham",
+      "Mark Hemer",
+      "Xiaolan L. Wang",
+      "Nobuhito Mori",
+      "Mercè Casas-Prat",
+      "Alvaro Semedo",
+      "Tomoya Shimura",
+      "Ben Timmermans",
+      "Paula Camus",
+      "Lucy Bricheno",
+      "Lorenzo Mentaschi",
+      "Mikhail Dobrynin",
+      "Yang Feng",
+      "Li Erikson"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2020,
+      "quartile": "Q1",
+      "category": "Computer Science Applications",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100451321&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.565
+    },
+    "citations": {
+      "count": 84,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41597-020-0446-2"
+    }
+  },
+  {
+    "topics": [
+      "bayesian-modelling"
+    ],
+    "keywords": [
+      "Bayesian calibration",
+      "polynomial chaos",
+      "sediment transport",
+      "surrogate",
+      "methods transfer"
+    ],
+    "summary": "A polynomial-chaos surrogate makes sampling feasible for a computationally expensive river-morphodynamic model.",
+    "findings": [
+      "A polynomial-chaos surrogate makes sampling feasible for a computationally expensive river-morphodynamic model.",
+      "The surrogate and original model were compared against observations in both calibration and validation periods."
+    ],
+    "doi": "10.1029/2019wr026966",
+    "title": "Bayesian Calibration and Validation of a Large‐Scale and Time‐Demanding Sediment Transport Model",
+    "journal": "Water Resources Research",
+    "year": 2020,
+    "authors": [
+      "Felix Beckers",
+      "Andrés Heredia",
+      "Markus Noack",
+      "Wolfgang Nowak",
+      "Silke Wieprecht",
+      "Sergey Oladyshkin"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2020,
+      "quartile": "Q1",
+      "category": "Water Science and Technology",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=18854&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.863
+    },
+    "citations": {
+      "count": 32,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2019wr026966"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-monitoring",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "beach slope",
+      "tidal correction",
+      "CoastSat",
+      "remote sensing"
+    ],
+    "summary": "The authors estimate characteristic beach-face slope from satellite shoreline time series and modeled tides.",
+    "findings": [
+      "The authors estimate characteristic beach-face slope from satellite shoreline time series and modeled tides.",
+      "The approach supports deriving coastal slope where dense field surveys are unavailable."
+    ],
+    "doi": "10.1029/2020gl088365",
+    "title": "Beach Slopes From Satellite‐Derived Shorelines",
+    "journal": "Geophysical Research Letters",
+    "year": 2020,
+    "authors": [
+      "Kilian Vos",
+      "Mitchell D. Harley",
+      "Kristen D. Splinter",
+      "Andrew Walker",
+      "Ian L. Turner"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2020,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.007
+    },
+    "citations": {
+      "count": 169,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2020gl088365"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "ShoreShop",
+      "blind test",
+      "machine learning",
+      "hybrid model"
+    ],
+    "summary": "An independent blind test compared empirical, process-inspired and data-driven shoreline predictions.",
+    "findings": [
+      "An independent blind test compared empirical, process-inspired and data-driven shoreline predictions.",
+      "Several models fit calibration data, but predictions diverged in blind periods and at different frequencies."
+    ],
+    "doi": "10.1038/s41598-020-59018-y",
+    "title": "Blind testing of shoreline evolution models",
+    "journal": "Scientific Reports",
+    "year": 2020,
+    "authors": [
+      "Jennifer Montaño",
+      "Giovanni Coco",
+      "Jose A. A. Antolínez",
+      "Tomas Beuzen",
+      "Karin R. Bryan",
+      "Laura Cagigal",
+      "Bruno Castelle",
+      "Mark A. Davidson",
+      "Evan B. Goldstein",
+      "Raimundo Ibaceta",
+      "Déborah Idier",
+      "Bonnie C. Ludka",
+      "Sina Masoud-Ansari",
+      "Fernando J. Méndez",
+      "A. Brad Murray",
+      "Nathaniel G. Plant",
+      "Katherine M. Ratliff",
+      "Arthur Robinet",
+      "Ana Rueda",
+      "Nadia Sénéchal",
+      "Joshua A. Simmons",
+      "Kristen D. Splinter",
+      "Scott Stephens",
+      "Ian Townend",
+      "Sean Vitousek",
+      "Kilian Vos"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2020,
+      "quartile": "Q1",
+      "category": "Multidisciplinary",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100200805&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.24
+    },
+    "citations": {
+      "count": 148,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41598-020-59018-y"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves",
+      "wave-climate"
+    ],
+    "keywords": [
+      "surfable days",
+      "Iberian Peninsula",
+      "wave buoys",
+      "swell direction"
+    ],
+    "summary": "A wave-height threshold and spot-specific swell directions identify candidate surfing days from buoy records.",
+    "findings": [
+      "A wave-height threshold and spot-specific swell directions identify candidate surfing days from buoy records.",
+      "The study maps how expected surfing frequency differs around Iberia."
+    ],
+    "doi": "10.3390/jmse8080599",
+    "title": "Expected Distribution of Surfing Days in the Iberian Peninsula",
+    "journal": "Journal of Marine Science and Engineering",
+    "year": 2020,
+    "authors": [
+      "Anna Boqué Ciurana",
+      "Enric Aguilar"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2020,
+      "quartile": "Q2",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100830140&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.464
+    },
+    "citations": {
+      "count": 10,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.3390/jmse8080599"
+    }
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "wave power",
+      "sea surface temperature",
+      "climate trends"
+    ],
+    "summary": "The analysis reports increasing global wave power across the historical record it examined.",
+    "findings": [
+      "The analysis reports increasing global wave power across the historical record it examined.",
+      "It finds a statistical relationship between wave-power changes and upper-ocean warming."
+    ],
+    "doi": "10.1038/s41467-018-08066-0",
+    "title": "A recent increase in global wave power as a consequence of oceanic warming",
+    "journal": "Nature Communications",
+    "year": 2019,
+    "authors": [
+      "Borja G. Reguero",
+      "Iñigo J. Losada",
+      "Fernando J. Méndez"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2019,
+      "quartile": "Q1",
+      "category": "Biochemistry, Genetics and Molecular Biology (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=19700182758&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 5.569
+    },
+    "citations": {
+      "count": 436,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41467-018-08066-0"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "CoastSat",
+      "Google Earth Engine",
+      "Landsat",
+      "Sentinel-2",
+      "Python"
+    ],
+    "summary": "CoastSat combines publicly available satellite imagery with automated coastline classification and extraction.",
+    "findings": [
+      "CoastSat combines publicly available satellite imagery with automated coastline classification and extraction.",
+      "It provides reusable Python tools for multi-decadal sandy shoreline-position time series."
+    ],
+    "doi": "10.1016/j.envsoft.2019.104528",
+    "title": "CoastSat: A Google Earth Engine-enabled Python toolkit to extract shorelines from publicly available satellite imagery",
+    "journal": "Environmental Modelling & Software",
+    "year": 2019,
+    "authors": [
+      "Kilian Vos",
+      "Kristen D. Splinter",
+      "Mitchell D. Harley",
+      "Joshua A. Simmons",
+      "Ian L. Turner"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2019,
+      "quartile": "Q1",
+      "category": "Ecological Modeling",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=23295&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.896
+    },
+    "citations": {
+      "count": 600,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.envsoft.2019.104528"
+    }
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "global wind waves",
+      "ensemble projection",
+      "climate change",
+      "uncertainty",
+      "COWCLIP"
+    ],
+    "summary": "A coordinated ensemble projects changes in significant wave height, period and direction.",
+    "findings": [
+      "A coordinated ensemble projects changes in significant wave height, period and direction.",
+      "The study separates robust projected changes from uncertainty arising from climate forcing and wave modelling choices."
+    ],
+    "doi": "10.1038/s41558-019-0542-5",
+    "title": "Robustness and uncertainties in global multivariate wind-wave climate projections",
+    "journal": "Nature Climate Change",
+    "year": 2019,
+    "authors": [
+      "Joao Morim",
+      "Mark Hemer",
+      "Xiaolan L. Wang",
+      "Nick Cartwright",
+      "Claire Trenham",
+      "Alvaro Semedo",
+      "Ian Young",
+      "Lucy Bricheno",
+      "Paula Camus",
+      "Mercè Casas-Prat",
+      "Li Erikson",
+      "Lorenzo Mentaschi",
+      "Nobuhito Mori",
+      "Tomoya Shimura",
+      "Ben Timmermans",
+      "Ole Aarnes",
+      "Øyvind Breivik",
+      "Arno Behrens",
+      "Mikhail Dobrynin",
+      "Melisa Menendez",
+      "Joanna Staneva",
+      "Michael Wehner",
+      "Judith Wolf",
+      "Bahareh Kamranzad",
+      "Adrean Webb",
+      "Justin Stopa",
+      "Fernando Andutta"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2019,
+      "quartile": "Q1",
+      "category": "Environmental Science (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100198409&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 7.735
+    },
+    "citations": {
+      "count": 332,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41558-019-0542-5"
+    }
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "Northeast Atlantic",
+      "winter wave height",
+      "periodicity",
+      "wave hindcast"
+    ],
+    "summary": "A multidecadal hindcast showed changes in average winter wave heights and their variability in the Northeast Atlantic.",
+    "findings": [
+      "A multidecadal hindcast showed changes in average winter wave heights and their variability in the Northeast Atlantic.",
+      "The analysis relates those changes to climate modes relevant to coastal hazards."
+    ],
+    "doi": "10.1002/2017gl076884",
+    "title": "Increased Winter‐Mean Wave Height, Variability, and Periodicity in the Northeast Atlantic Over 1949–2017",
+    "journal": "Geophysical Research Letters",
+    "year": 2018,
+    "authors": [
+      "Bruno Castelle",
+      "Guillaume Dodet",
+      "Gerhard Masselink",
+      "Tim Scott"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2018,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.657
+    },
+    "citations": {
+      "count": 106,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2017gl076884"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-monitoring",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "global sandy beaches",
+      "shoreline trends",
+      "Landsat",
+      "erosion",
+      "accretion"
+    ],
+    "summary": "The study maps sandy beaches globally and estimates multidecadal shoreline change from satellite imagery.",
+    "findings": [
+      "The study maps sandy beaches globally and estimates multidecadal shoreline change from satellite imagery.",
+      "It identifies widespread erosion and accretion while mapping the geographic variation of those trends."
+    ],
+    "doi": "10.1038/s41598-018-24630-6",
+    "title": "The State of the World’s Beaches",
+    "journal": "Scientific Reports",
+    "year": 2018,
+    "authors": [
+      "Arjen Luijendijk",
+      "Gerben Hagenaars",
+      "Roshanka Ranasinghe",
+      "Fedor Baart",
+      "Gennadii Donchyts",
+      "Stefan Aarninkhof"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2018,
+      "quartile": "Q1",
+      "category": "Multidisciplinary",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100200805&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.414
+    },
+    "citations": {
+      "count": 987,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41598-018-24630-6"
+    }
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "WEPA",
+      "North Atlantic",
+      "winter wave activity",
+      "climate index"
+    ],
+    "summary": "The West Europe Pressure Anomaly is proposed as an index for winter wave activity along Atlantic Europe.",
+    "findings": [
+      "The West Europe Pressure Anomaly is proposed as an index for winter wave activity along Atlantic Europe.",
+      "It describes variability in exposed European areas that the NAO alone does not capture as well."
+    ],
+    "doi": "10.1002/2016gl072379",
+    "title": "A new climate index controlling winter wave activity along the Atlantic coast of Europe: The West Europe Pressure Anomaly",
+    "journal": "Geophysical Research Letters",
+    "year": 2017,
+    "authors": [
+      "Bruno Castelle",
+      "Guillaume Dodet",
+      "Gerd Masselink",
+      "Tim Scott"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2017,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.657
+    },
+    "citations": {
+      "count": 129,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2016gl072379"
+    }
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "bayesian-modelling"
+    ],
+    "keywords": [
+      "model calibration",
+      "GLUE",
+      "XBeach",
+      "equifinality"
+    ],
+    "summary": "Sampling the XBeach parameter space with GLUE improved skill compared with one-at-a-time trial and error.",
+    "findings": [
+      "Sampling the XBeach parameter space with GLUE improved skill compared with one-at-a-time trial and error.",
+      "The procedure exposed parameter-induced uncertainty and differences in skill across dune-impact processes."
+    ],
+    "doi": "10.1016/j.coastaleng.2017.04.005",
+    "title": "Calibrating and assessing uncertainty in coastal numerical models",
+    "journal": "Coastal Engineering",
+    "year": 2017,
+    "authors": [
+      "Joshua A. Simmons",
+      "Mitchell D. Harley",
+      "Lucy A. Marshall",
+      "Ian L. Turner",
+      "Kristen D. Splinter",
+      "Ronald J. Cox"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2017,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.767
+    },
+    "citations": {
+      "count": 68,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2017.04.005"
+    }
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "wave-climate",
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "climate impacts",
+      "sandy coasts",
+      "sea-level rise",
+      "local-scale assessment"
+    ],
+    "summary": "The review identifies first-order physical impacts of climate change on open sandy coasts.",
+    "findings": [
+      "The review identifies first-order physical impacts of climate change on open sandy coasts.",
+      "It proposes a framework for assessing those impacts at local scale, and identifies important research gaps."
+    ],
+    "doi": "10.1016/j.earscirev.2016.07.011",
+    "title": "Assessing climate change impacts on open sandy coasts: A review",
+    "journal": "Earth-Science Reviews",
+    "year": 2016,
+    "authors": [
+      "Roshanka Ranasinghe"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2016,
+      "quartile": "Q1",
+      "category": "Earth and Planetary Sciences (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=22580&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 3.306
+    },
+    "citations": {
+      "count": 363,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.earscirev.2016.07.011"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves"
+    ],
+    "keywords": [
+      "surf resources",
+      "local knowledge",
+      "coastal management"
+    ],
+    "summary": "Surveyed surfers reported local knowledge of wave conditions and changes at individual breaks.",
+    "findings": [
+      "Surveyed surfers reported local knowledge of wave conditions and changes at individual breaks.",
+      "The paper explains how to complement formal observations with local expertise in decisions affecting surf resources."
+    ],
+    "doi": "10.1016/j.marpol.2016.01.023",
+    "title": "The utility of surfers’ wave knowledge for coastal management",
+    "journal": "Marine Policy",
+    "year": 2016,
+    "authors": [
+      "Daniel R. Reineman"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2016,
+      "quartile": "Q1",
+      "category": "Environmental Science (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27851&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.376
+    },
+    "citations": {
+      "count": 33,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.marpol.2016.01.023"
+    }
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "storm cluster",
+      "dune erosion",
+      "megacusps",
+      "Atlantic coast"
+    ],
+    "summary": "Observations documented substantial erosion of a double-barred coast during the 2013–2014 storms.",
+    "findings": [
+      "Observations documented substantial erosion of a double-barred coast during the 2013–2014 storms.",
+      "Large cuspate embayments showed that local retreat was strongly variable alongshore."
+    ],
+    "doi": "10.1016/j.geomorph.2015.03.006",
+    "title": "Impact of the winter 2013–2014 series of severe Western Europe storms on a double-barred sandy coast: Beach and dune erosion and megacusp embayments",
+    "journal": "Geomorphology",
+    "year": 2015,
+    "authors": [
+      "Bruno Castelle",
+      "Vincent Marieu",
+      "Stéphane Bujan",
+      "Kristen D. Splinter",
+      "Arhur Robinet",
+      "Nadia Sénéchal",
+      "Sophie Ferreira"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2015,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=26979&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.385
+    },
+    "citations": {
+      "count": 354,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.geomorph.2015.03.006"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves",
+      "wave-climate"
+    ],
+    "keywords": [
+      "surfing wave climate",
+      "surf break",
+      "climate variability"
+    ],
+    "summary": "The study frames surfability as a wave climate distinct from bulk ocean-wave conditions.",
+    "findings": [
+      "The study frames surfability as a wave climate distinct from bulk ocean-wave conditions.",
+      "It examines how variability in wave conditions translates into changing opportunities at surf breaks."
+    ],
+    "doi": "10.1016/j.gloplacha.2014.06.006",
+    "title": "Surfing wave climate variability",
+    "journal": "Global and Planetary Change",
+    "year": 2014,
+    "authors": [
+      "Antonio Espejo",
+      "Iñigo J. Losada",
+      "Fernando J. Méndez"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2014,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27049&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.7
+    },
+    "citations": {
+      "count": 21,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.gloplacha.2014.06.006"
+    }
+  },
+  {
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "FUNWAVE-TVD",
+      "Boussinesq",
+      "coastal inundation",
+      "breaking waves"
+    ],
+    "summary": "The solver combines a high-order scheme with adaptive time stepping for nonlinear Boussinesq waves.",
+    "findings": [
+      "The solver combines a high-order scheme with adaptive time stepping for nonlinear Boussinesq waves.",
+      "Test cases assess breaking waves and coastal inundation."
+    ],
+    "doi": "10.1016/j.ocemod.2011.12.004",
+    "title": "A high-order adaptive time-stepping TVD solver for Boussinesq modeling of breaking waves and coastal inundation",
+    "journal": "Ocean Modelling",
+    "year": 2012,
+    "authors": [
+      "Fengyan Shi",
+      "James T. Kirby",
+      "Jeffrey C. Harris",
+      "Joseph D. Geiman",
+      "Stephan T. Grilli"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2012,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=28352&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.295
+    },
+    "citations": {
+      "count": 585,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.ocemod.2011.12.004"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "artificial surf reef",
+      "Leirosa",
+      "peel angle",
+      "Boussinesq"
+    ],
+    "summary": "The case uses numerical wave modelling to examine how an artificial reef modifies local breaking conditions.",
+    "findings": [
+      "The case uses numerical wave modelling to examine how an artificial reef modifies local breaking conditions.",
+      "Surfability is assessed using local breaking-wave quality indicators."
+    ],
+    "doi": "10.1061/(asce)ww.1943-5460.0000128",
+    "title": "Hydrodynamics around an Artificial Surfing Reef at Leirosa, Portugal",
+    "journal": "Journal of Waterway, Port, Coastal, and Ocean Engineering",
+    "year": 2012,
+    "authors": [
+      "Ana Mendonça",
+      "Conceição Juana Fortes",
+      "Rui Capitão",
+      "Maria Graça Neves",
+      "José Simão Antunes do Carmo",
+      "Theo Moura"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2012,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=50091&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.837
+    },
+    "citations": {
+      "count": 16,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1061/%28asce%29ww.1943-5460.0000128"
+    }
+  },
+  {
+    "topics": [
+      "bayesian-modelling",
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "Bayesian network",
+      "sea-level rise",
+      "coastal vulnerability"
+    ],
+    "summary": "A Bayesian network combines multiple observations to estimate probabilities of long-term shoreline change.",
+    "findings": [
+      "A Bayesian network combines multiple observations to estimate probabilities of long-term shoreline change.",
+      "The network quantifies how prediction uncertainty varies with available input information."
+    ],
+    "doi": "10.1029/2010jf001891",
+    "title": "A Bayesian network to predict coastal vulnerability to sea level rise",
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "year": 2011,
+    "authors": [
+      "Benjamin T. Gutierrez",
+      "Nathaniel G. Plant",
+      "E. Robert Thieler"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2011,
+      "quartile": "Q1",
+      "score": 2.296,
+      "category": "Best quartile (category not reported in archive)",
+      "source": "https://kobson.nb.rs/upload/documents/MNTR/Kategorizacija_casopisa/SJR/2011-SCImago_SJR_Q1-Q3.pdf#page=280"
+    },
+    "citations": {
+      "count": 135,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2010jf001891"
+    }
+  },
+  {
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "SWASH",
+      "non-hydrostatic",
+      "phase-resolving",
+      "wave breaking"
+    ],
+    "summary": "SWASH solves non-hydrostatic coastal flows in the time domain to resolve evolving wave fields.",
+    "findings": [
+      "SWASH solves non-hydrostatic coastal flows in the time domain to resolve evolving wave fields.",
+      "The paper demonstrates applications to wave transformation and rapidly varied nearshore flows."
+    ],
+    "doi": "10.1016/j.coastaleng.2011.05.015",
+    "title": "SWASH: An operational public domain code for simulating wave fields and rapidly varied flows in coastal waters",
+    "journal": "Coastal Engineering",
+    "year": 2011,
+    "authors": [
+      "Marcel Zijlema",
+      "Guus Stelling",
+      "Pieter Smit"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2011,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.522
+    },
+    "citations": {
+      "count": 661,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2011.05.015"
+    }
+  },
+  {
+    "topics": [
+      "bayesian-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "Bayesian network",
+      "cliff erosion",
+      "probabilistic forecast"
+    ],
+    "summary": "Observational data train a Bayesian network that predicts a distribution of coastal cliff erosion outcomes.",
+    "findings": [
+      "Observational data train a Bayesian network that predicts a distribution of coastal cliff erosion outcomes.",
+      "The probabilistic output represents uncertainty rather than giving only a single retreat estimate."
+    ],
+    "doi": "10.1016/j.margeo.2010.10.001",
+    "title": "Predicting coastal cliff erosion using a Bayesian probabilistic model",
+    "journal": "Marine Geology",
+    "year": 2010,
+    "authors": [
+      "Cheryl Hapke",
+      "Nathaniel Plant"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2010,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27847&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.733
+    },
+    "citations": {
+      "count": 113,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.margeo.2010.10.001"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "equilibrium shoreline",
+      "cross-shore",
+      "Torrey Pines",
+      "Yates model"
+    ],
+    "summary": "At Torrey Pines, energetic waves and lower-energy conditions corresponded to erosion and recovery, respectively.",
+    "findings": [
+      "At Torrey Pines, energetic waves and lower-energy conditions corresponded to erosion and recovery, respectively.",
+      "A four-parameter equilibrium model reproduced much observed variability and retained skill outside tuning periods."
+    ],
+    "doi": "10.1029/2009jc005359",
+    "title": "Equilibrium shoreline response: Observations and modeling",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "year": 2009,
+    "authors": [
+      "M. L. Yates",
+      "R. T. Guza",
+      "W. C. O'Reilly"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2009,
+      "quartile": "Q1",
+      "score": 2.424,
+      "category": "Best quartile (category not reported in archive)",
+      "source": "https://kobson.nb.rs/upload/documents/MNTR/Kategorizacija_casopisa/SJR/2009-SCImago_SJR_Q1-Q3.pdf#page=260"
+    },
+    "citations": {
+      "count": 260,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2009jc005359"
+    }
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "XBeach",
+      "storm impact",
+      "dune erosion",
+      "overwash",
+      "breaching"
+    ],
+    "summary": "XBeach couples nearshore waves and flows with sediment transport and morphology during storms.",
+    "findings": [
+      "XBeach couples nearshore waves and flows with sediment transport and morphology during storms.",
+      "The paper tests erosion, overwash and barrier breaching using analytical, laboratory and field cases."
+    ],
+    "doi": "10.1016/j.coastaleng.2009.08.006",
+    "title": "Modelling storm impacts on beaches, dunes and barrier islands",
+    "journal": "Coastal Engineering",
+    "year": 2009,
+    "authors": [
+      "Dano Roelvink",
+      "Ad Reniers",
+      "Ap van Dongeren",
+      "Jaap van Thiel de Vries",
+      "Robert McCall",
+      "Jamie Lescinski"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2009,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.007
+    },
+    "citations": {
+      "count": 1297,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2009.08.006"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves"
+    ],
+    "keywords": [
+      "surf management",
+      "peel angle",
+      "breaking intensity",
+      "section length"
+    ],
+    "summary": "The review identifies breaking-wave height, peel angle, breaking intensity and section length as core surfing parameters.",
+    "findings": [
+      "The review identifies breaking-wave height, peel angle, breaking intensity and section length as core surfing parameters.",
+      "It relates these parameters to the management of existing surf breaks and design of new ones."
+    ],
+    "doi": "10.2112/07-0958.1",
+    "title": "Research-Based Surfing Literature for Coastal Management and the Science of Surfing—A Review",
+    "journal": "Journal of Coastal Research",
+    "year": 2009,
+    "authors": [
+      "Bradley E. Scarfe",
+      "Terry R. Healy",
+      "Hamish G. Rennie"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2009,
+      "quartile": "Q2",
+      "category": "Water Science and Technology",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27374&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.486
+    },
+    "citations": {
+      "count": 49,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.2112/07-0958.1"
+    }
+  },
+  {
+    "topics": [
+      "surfing-waves",
+      "morphodynamics",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "artificial surfing reef",
+      "submerged structures",
+      "shoreline response"
+    ],
+    "summary": "Numerical simulations and physical modelling found that a submerged reef can promote either shoreline erosion or accretion, depending on its offshore distance.",
+    "findings": [
+      "Numerical simulations and physical modelling found that a submerged reef can promote either shoreline erosion or accretion, depending on its offshore distance.",
+      "Wave approach direction and structure crest level also influence the response."
+    ],
+    "doi": "10.1016/j.coastaleng.2005.12.004",
+    "title": "Shoreline response to multi-functional artificial surfing reefs: A numerical and physical modelling study",
+    "journal": "Coastal Engineering",
+    "year": 2006,
+    "authors": [
+      "Roshanka Ranasinghe",
+      "Ian L. Turner",
+      "Graham Symonds"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2006,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.106
+    },
+    "citations": {
+      "count": 73,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2005.12.004"
+    }
+  },
+  {
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "equilibrium shoreline",
+      "Miller–Dean",
+      "water level",
+      "wave forcing"
+    ],
+    "summary": "The model links shoreline displacement to wave and water-level forcing through dynamic equilibrium.",
+    "findings": [
+      "The model links shoreline displacement to wave and water-level forcing through dynamic equilibrium.",
+      "Applications reproduced large-scale shoreline response at several sites."
+    ],
+    "doi": "10.1016/j.coastaleng.2004.05.006",
+    "title": "A simple new shoreline change model",
+    "journal": "Coastal Engineering",
+    "year": 2004,
+    "authors": [
+      "Jon K. Miller",
+      "Robert G. Dean"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2004,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.108
+    },
+    "citations": {
+      "count": 200,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2004.05.006"
+    }
+  },
+  {
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "SWAN",
+      "spectral wave model",
+      "shoaling",
+      "refraction",
+      "wave–current interaction"
+    ],
+    "summary": "SWAN models random short-crested waves in shallow coastal waters with ambient currents.",
+    "findings": [
+      "SWAN models random short-crested waves in shallow coastal waters with ambient currents.",
+      "The model accounts for spectral propagation, wave growth, nonlinear interactions and shallow-water dissipation."
+    ],
+    "doi": "10.1029/98jc02622",
+    "title": "A third‐generation wave model for coastal regions: 1. Model description and validation",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "year": 1999,
+    "authors": [
+      "N. Booij",
+      "R. C. Ris",
+      "L. H. Holthuijsen"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 1999,
+      "quartile": "Q1",
+      "score": 2.921,
+      "category": "Best quartile (category not reported in archive)",
+      "source": "https://nainfo.nb.rs/upload/documents/MNTR/Kategorizacija_casopisa/SJR/1999-SCImago_SJR_Q1-Q3.pdf#page=183"
+    },
+    "citations": {
+      "count": 3885,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/98jc02622"
+    }
+  },
+  {
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "SWAN",
+      "verification",
+      "spectral wave model",
+      "nearshore observations"
+    ],
+    "summary": "The companion paper tests SWAN against observations in small-scale coastal regions.",
+    "findings": [
+      "The companion paper tests SWAN against observations in small-scale coastal regions.",
+      "The cases assess model performance in shallow and geometrically complex settings."
+    ],
+    "doi": "10.1029/1998jc900123",
+    "title": "A third‐generation wave model for coastal regions: 2. Verification",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "year": 1999,
+    "authors": [
+      "R. C. Ris",
+      "L. H. Holthuijsen",
+      "N. Booij"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 1999,
+      "quartile": "Q1",
+      "score": 2.921,
+      "category": "Best quartile (category not reported in archive)",
+      "source": "https://nainfo.nb.rs/upload/documents/MNTR/Kategorizacija_casopisa/SJR/1999-SCImago_SJR_Q1-Q3.pdf#page=183"
+    },
+    "citations": {
+      "count": 761,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/1998jc900123"
+    }
+  }
+]

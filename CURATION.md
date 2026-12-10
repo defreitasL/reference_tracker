@@ -1,0 +1,16 @@
+# Catalogue and monitoring
+
+This is an editorial collection, not an exhaustive systematic review. It starts with methods and benchmarks relevant to shoreline prediction, morphodynamics, nearshore waves and surfing, wave climate, monitoring, and Bayesian uncertainty. A paper can appear in more than one topic; DOI is its unique key.
+
+- **Eligibility:** journal articles with a publication-year SCImago Journal Rank (SJR) category quartile of Q1 or Q2. Use the issue/print year when supplied by Crossref, otherwise the recorded publication year; verify ambiguous dates with the publisher. Use the highest verified quartile and show its subject category. Never substitute a different year. Preprints, conference proceedings, chapters, and articles with unverified years are not displayed. Annual ranks are released after the year ends.
+- **Ranking data:** same-year journal ISSN match to the [1999–2025 journal/category panel on Zenodo](https://doi.org/10.5281/zenodo.22954453), derived from SCImago annual exports (Scopus data; panel CC BY 4.0). Records link to the journal SCImago profile or the specific archived annual table. For a legacy ISSN whose rank is unavailable in the panel, annual-overrides.json stores only directly verified same-year archival records. If an archive reports only the best quartile, the catalogue labels that explicitly. SJR is a journal metric, not a Journal Impact Factor or an article impact score.
+- **Citations:** Crossref counts references indexed by Crossref, not a comprehensive or Scopus citation total. See each paper's checked date.
+- **Findings:** brief paraphrases based on the paper or official publisher abstract. If only metadata is available, leave findings blank rather than infer a result from the title.
+- **Newsletter:** featuredAt is the first date a verified new paper is featured, not its publication date. Show it for two calendar months, then leave it in the searchable catalogue. Historical backfill is not newsletter content.
+
+## Repeatable curation
+
+1. Run tools/discover.py with Python 3.11+ and --since YYYY-MM-DD. This queries [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/) across the seven topics with overlap and deduplicates entries against the live catalogue. The index date is for discovery; qualification uses the actual publication year. Search matches are not verified references.
+2. Review exact DOI, scope and publisher findings. Save a JSON array with doi, topics, keywords, summary and findings. Keep a separate unresolved queue for candidates whose publication-year ranks are not yet available; revisit it when annual data arrives.
+3. With Python 3.11+ and pyarrow, run tools/enrich.py reviewed.json --output checked.json --pending deferred.json. This verifies the panel checksum, resolves Crossref metadata and adds qualified rankings and citation counts. Future publication years need a new verified annual source. A historic panel is not proof of current or future ranking.
+4. Merge verified items by DOI into docs/data/papers.json. Add feature notes and a feature date only for newly monitored papers. GitHub republishes changes on the Pages source branch once the owner enables Pages.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 540" preserveAspectRatio="xMidYMid slice">
+<defs><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8fd9c9" stroke-opacity=".14" stroke-width="1"/></pattern><linearGradient id="t" x1="0" x2="1"><stop stop-color="#90d5cb" stop-opacity=".05"/><stop offset="1" stop-color="#31d8ba" stop-opacity=".8"/></linearGradient></defs>
+<path fill="url(#grid)" d="M0 0h810v540H0z"/>
+<g fill="none" stroke="url(#t)" stroke-width="2">
+<path id="line" d="M-125 473c117 45 189 42 277-22 98-71 75-158 197-176 74-11 99 40 170 6 76-37 44-119 123-196 66-65 150-74 244-58"/>
+<use href="#line" transform="translate(0 22)"/><use href="#line" transform="translate(0 44)"/><use href="#line" transform="translate(0 66)"/><use href="#line" transform="translate(0 88)"/><use href="#line" transform="translate(0 110)"/><use href="#line" transform="translate(0 132)"/><use href="#line" transform="translate(0 154)"/><use href="#line" transform="translate(0 176)"/><use href="#line" transform="translate(0 -22)"/><use href="#line" transform="translate(0 -44)"/><use href="#line" transform="translate(0 -66)"/><use href="#line" transform="translate(0 -88)"/><use href="#line" transform="translate(0 -110)"/><use href="#line" transform="translate(0 -132)"/><use href="#line" transform="translate(0 -154)"/><use href="#line" transform="translate(0 -176)"/>
+</g></svg>
