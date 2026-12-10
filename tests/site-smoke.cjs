@@ -105,8 +105,55 @@ const library = [main,{...main,doi:'10.1234/shore.older',title:'An older accepte
         await page.locator('#status').filter({hasText:count+' paper'+(count===1?'':'s')+' found'}).waitFor();
       }
     }
+    const phone = await browser.newContext({viewport:{width:390,height:844},colorScheme:'dark'});
+    const themed = await phone.newPage();
+    await themed.goto(host+'/');
+    const toggle=themed.getByRole('button',{name:'Dark mode'});
+    const theme=()=>themed.locator('html').getAttribute('data-theme');
+    assert.equal(await theme(),'dark');
+    assert.equal(await toggle.getAttribute('aria-pressed'),'true');
+    assert.equal(await themed.evaluate(()=>getComputedStyle(document.body).backgroundColor),'rgb(10, 18, 25)');
+    await themed.emulateMedia({colorScheme:'light'});
+    await themed.waitForFunction(()=>document.documentElement.dataset.theme==='light');
+    await toggle.focus();
+    await themed.keyboard.press('Space');
+    assert.equal(await theme(),'dark');
+    await themed.goto(host+'/shoreline-monitoring/');
+    assert.equal(await theme(),'dark');
+    assert.equal(await toggle.getAttribute('aria-pressed'),'true');
+    if(live.length){
+      const p=live.find(x=>x.keywords.includes('CoastSat')) || live.find(x=>x.topics.includes('shoreline-monitoring'));
+      await themed.getByRole('searchbox').fill(p.doi);
+      await themed.getByRole('button',{name:p.title,exact:true}).click();
+      const dlg=themed.getByRole('dialog',{name:p.title,exact:true});
+      await dlg.waitFor();
+      assert.equal(await dlg.evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(18, 30, 39)');
+      assert(await themed.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
+      await themed.screenshot({path:'/tmp/coastal-dark-paper.png'});
+      await themed.keyboard.press('Escape');
+    }
+    await toggle.click();
+    await themed.reload();
+    assert.equal(await theme(),'light');
+    await themed.emulateMedia({colorScheme:'dark'});
+    assert.equal(await theme(),'light');
+    await themed.goto(host+'/newsletter/');
+    assert.equal(await theme(),'light');
+    await themed.setViewportSize({width:320,height:680});
+    assert(await themed.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
+    await themed.setViewportSize({width:390,height:844});
+    await themed.goto(host+'/');
+    if (live.length) await themed.locator('[data-total]').filter({hasText:String(live.length)}).waitFor();
+    await themed.screenshot({path:'/tmp/coastal-light-mobile.png'});
+    await toggle.click();
+    await themed.screenshot({path:'/tmp/coastal-dark-mobile.png'});
+    await themed.setViewportSize({width:1440,height:1040});
+    await themed.screenshot({path:'/tmp/coastal-dark-desktop.png'});
+    await toggle.click();
+    await themed.screenshot({path:'/tmp/coastal-light-desktop.png'});
+    await phone.close();
     assert.deepEqual(errors,[]);
-    console.log('PASS: subpath hosting, 7 topic pages, accent-insensitive author/DOI/keyword search, Q2 filter, metrics and findings, modal keyboard and close, newsletter expiry, 320px layout');
+    console.log('PASS: subpath hosting, 7 topic pages, accent-insensitive author/DOI/keyword search, Q2 filter, metrics and findings, modal keyboard and close, newsletter expiry, 320px layout, light/dark system default, keyboard toggle, cross-page persistence and modal colours');
   } finally {
     if(browser) await browser.close();
     server.close();

@@ -8,6 +8,10 @@ After reviewing the repository, open **Settings → Pages**. Under **Build and d
 
 For local preview, run `python3 -m http.server 8000 --directory docs`, then open `http://localhost:8000`. Opening the HTML directly via `file://` will not load the JSON catalogue.
 
+## Appearance
+
+The site follows the browser’s system theme until the sun/moon control is used. A manual light or dark choice is saved locally in that browser across the whole site.
+
 ## Data
 
 `docs/data/papers.json` is the canonical, DOI-deduplicated bibliography. Each record has a title, an author list, DOI, publication year, journal, topic slugs, keywords, a short summary, and publication-year ranking evidence in the shape `ranking: {system, year, quartile, category, source, score?}`. A record must have verified SJR Q1/Q2 in its own publication year to appear. Do not substitute current-year rankings, a different year, or Journal Impact Factor. When the evidence does not exist yet, leave the paper out of the public catalogue until verified.
