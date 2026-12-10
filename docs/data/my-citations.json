@@ -1,0 +1,2881 @@
+[
+  {
+    "title": "Assessing Shoreline Orientation Variation Across Diverse Coastal Environments",
+    "authors": [
+      "Abdulsalam, M.B.",
+      "Jaramillo, C.",
+      "de Freitas, L.",
+      "González, M.",
+      "Antolínez, J.A.Á."
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.coastaleng.2025.104770",
+    "citation": "Abdulsalam, M.B., Jaramillo, C., de Freitas, L., González, M., Antolínez, J.A.Á., 2025. Assessing Shoreline Orientation Variation Across Diverse Coastal Environments. Coastal Engineering 200, 104770. https://doi.org/10.1016/j.coastaleng.2025.104770",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling",
+      "shoreline-monitoring"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2025.104770",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.653
+    },
+    "citations": {
+      "count": 3,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104770"
+    },
+    "findings": [
+      "The study compares shoreline orientation across diverse coastal settings.",
+      "Sediment, tide regime, and site conditions influence the accuracy of estimating dynamic orientation."
+    ],
+    "summary": "The study compares shoreline orientation across diverse coastal settings.",
+    "keywords": [
+      "shoreline orientation",
+      "rotation",
+      "beach geometry"
+    ]
+  },
+  {
+    "title": "Improving parameter priors for data-scarce estimation problems",
+    "authors": [
+      "Almeida, S.",
+      "Bulygina, N.",
+      "McIntyre, N.",
+      "Wagener, T.",
+      "Buytaert, W."
+    ],
+    "year": 2013,
+    "doi": "10.1002/wrcr.20437",
+    "citation": "Almeida, S., Bulygina, N., McIntyre, N., Wagener, T., & Buytaert, W. (2013). Improving parameter priors for data-scarce estimation problems. Water Resources Research, 49(9), 6090–6095. https://doi.org/10.1002/wrcr.20437",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Water Resources Research",
+    "url": "https://doi.org/10.1002/wrcr.20437",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 7,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/wrcr.20437"
+    }
+  },
+  {
+    "title": "Modelling long-term shoreline evolution in highly anthropized coastal areas. Part 1: Model description and validation",
+    "authors": [
+      "Alvarez-Cuesta, M.",
+      "Toimil, A.",
+      "Losada, I. J."
+    ],
+    "year": 2021,
+    "doi": "10.1016/j.coastaleng.2021.103960",
+    "citation": "Alvarez-Cuesta, M., Toimil, A., & Losada, I. J. (2021). Modelling long-term shoreline evolution in highly anthropized coastal areas. Part 1: Model description and validation. Coastal Engineering, 169, 103960. https://doi.org/10.1016/J.COASTALENG.2021.103960",
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2021.103960",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 31,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2021.103960"
+    }
+  },
+  {
+    "title": "Downscaling Changing Coastlines in a Changing Climate: The Hybrid Approach",
+    "authors": [
+      "Antolínez, J. A. A.",
+      "Murray, A. B.",
+      "Méndez, F. J.",
+      "Moore, L. J.",
+      "Farley, G.",
+      "Wood, J."
+    ],
+    "year": 2018,
+    "doi": "10.1002/2017jf004367",
+    "citation": "Antolínez, J. A. A., Murray, A. B., Méndez, F. J., Moore, L. J., Farley, G., & Wood, J. (2018). Downscaling Changing Coastlines in a Changing Climate: The Hybrid Approach. Journal of Geophysical Research: Earth Surface, 123(2), 229–251. https://doi.org/10.1002/2017JF004367",
+    "topics": [
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1002/2017jf004367",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 43,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2017jf004367"
+    }
+  },
+  {
+    "title": "Predicting Climate-Driven Coastlines With a Simple and Efficient Multiscale Model",
+    "authors": [
+      "Antolínez, J. A. A.",
+      "Méndez, F. J.",
+      "Anderson, D.",
+      "Ruggiero, P.",
+      "Kaminsky, G. M."
+    ],
+    "year": 2019,
+    "doi": "10.1029/2018jf004790",
+    "citation": "Antolínez, J. A. A., Méndez, F. J., Anderson, D., Ruggiero, P., & Kaminsky, G. M. (2019). Predicting Climate-Driven Coastlines With a Simple and Efficient Multiscale Model. Journal of Geophysical Research: Earth Surface, 124(6), 1596–1624. https://doi.org/10.1029/2018JF004790",
+    "topics": [
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1029/2018jf004790",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 82,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2018jf004790"
+    }
+  },
+  {
+    "title": "Satellite-derived equilibrium shoreline modelling at a high-energy meso-macrotidal beach",
+    "authors": [
+      "Azorakos, G.",
+      "Castelle, B.",
+      "Marieu, V.",
+      "Idier, D."
+    ],
+    "year": 2024,
+    "doi": "10.1016/j.coastaleng.2024.104536",
+    "citation": "Azorakos, G., Castelle, B., Marieu, V., & Idier, D. (2024). Satellite-derived equilibrium shoreline modelling at a high-energy meso-macrotidal beach. Coastal Engineering, 191, 104536. https://doi.org/10.1016/J.COASTALENG.2024.104536",
+    "topics": [
+      "shoreline-modelling",
+      "shoreline-monitoring"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2024.104536",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 16,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2024.104536"
+    }
+  },
+  {
+    "title": "Investigating the potential of time-varying free parameters in equilibrium shoreline change models through data assimilation",
+    "authors": [
+      "Azorakos, G.",
+      "Castelle, B.",
+      "Idier, D.",
+      "Marieu, V.",
+      "Ibaceta, R.",
+      "Splinter, K. D.",
+      "Bertin, S.",
+      "Masselink, G.",
+      "Scott, T."
+    ],
+    "year": 2025,
+    "doi": "10.1002/esp.70221",
+    "citation": "Azorakos, G., Castelle, B., Idier, D., Marieu, V., Ibaceta, R., Splinter, K. D., Bertin, S., Masselink, G., & Scott, T. (2025). Investigating the potential of time-varying free parameters in equilibrium shoreline change models through data assimilation. Earth Surface Processes and Landforms, 50(15), e70221. https://doi.org/10.1002/ESP.70221",
+    "topics": [
+      "bayesian-modelling",
+      "shoreline-modelling"
+    ],
+    "journal": "Earth Surface Processes and Landforms",
+    "url": "https://doi.org/10.1002/esp.70221",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 1,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/esp.70221"
+    }
+  },
+  {
+    "title": "Shore and Bar Cross-Shore Migration, Rotation, and Breathing Processes at an Embayed Beach",
+    "authors": [
+      "Blossier, B.",
+      "Bryan, K.R.",
+      "Daly, C.J.",
+      "Winter, C."
+    ],
+    "year": 2017,
+    "doi": "10.1002/2017jf004227",
+    "citation": "Blossier, B., Bryan, K.R., Daly, C.J., Winter, C., 2017. Shore and Bar Cross-Shore Migration, Rotation, and Breathing Processes at an Embayed Beach. J. Geophys. Res. Earth Surf. 122, 1745–1770. https://doi.org/10.1002/2017JF004227",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1002/2017jf004227",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 48,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2017jf004227"
+    }
+  },
+  {
+    "title": "Shoreline Definition and Detection: A Review",
+    "authors": [
+      "Boak, E.H.",
+      "Turner, I.L."
+    ],
+    "year": 2005,
+    "doi": "10.2112/03-0071.1",
+    "citation": "Boak, E.H., Turner, I.L., 2005. Shoreline Definition and Detection: A Review. J. Coast. Res. 21, 688–703. https://doi.org/10.2112/03-0071.1",
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "journal": "Journal of Coastal Research",
+    "url": "https://doi.org/10.2112/03-0071.1",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 1198,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.2112/03-0071.1"
+    }
+  },
+  {
+    "title": "Learning about physical parameters: the importance of model discrepancy",
+    "authors": [
+      "Brynjarsdóttir, J.",
+      "O’Hagan, A."
+    ],
+    "year": 2014,
+    "doi": "10.1088/0266-5611/30/11/114007",
+    "citation": "Brynjarsdóttir, J., & O’Hagan, A. (2014). Learning about physical parameters: the importance of model discrepancy. Inverse Problems, 30(11), 114007. https://doi.org/10.1088/0266-5611/30/11/114007",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Inverse Problems",
+    "url": "https://doi.org/10.1088/0266-5611/30/11/114007",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 453,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1088/0266-5611/30/11/114007"
+    }
+  },
+  {
+    "title": "Role of the forcing sources in morphodynamic modelling of an embayed beach",
+    "authors": [
+      "Carrion-Bertran, N.",
+      "Falqués, A.",
+      "Ribas, F.",
+      "Calvete, D.",
+      "de Swart, R.",
+      "Durán, R.",
+      "Marco-Peretó, C.",
+      "Marcos, M.",
+      "Amores, A.",
+      "Toomey, T.",
+      "Fernández-Mora, À.",
+      "Guillén, J."
+    ],
+    "year": 2024,
+    "doi": "10.5194/esurf-12-819-2024",
+    "citation": "Carrion-Bertran, N., Falqués, A., Ribas, F., Calvete, D., de Swart, R., Durán, R., Marco-Peretó, C., Marcos, M., Amores, A., Toomey, T., Fernández-Mora, À., Guillén, J., 2024. Role of the forcing sources in morphodynamic modelling of an embayed beach. Earth Surface Dynamics 12, 819–839. https://doi.org/10.5194/ESURF-12-819-2024",
+    "topics": [
+      "morphodynamics"
+    ],
+    "journal": "Earth Surface Dynamics",
+    "url": "https://doi.org/10.5194/esurf-12-819-2024",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 12,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.5194/esurf-12-819-2024"
+    }
+  },
+  {
+    "title": "Equilibrium shoreline modelling of a high-energy meso-macrotidal multiple-barred beach",
+    "authors": [
+      "Castelle, B.",
+      "Marieu, V.",
+      "Bujan, S.",
+      "Ferreira, S.",
+      "Parisot, J. P.",
+      "Capo, S.",
+      "Sénéchal, N.",
+      "Chouzenoux, T."
+    ],
+    "year": 2014,
+    "doi": "10.1016/j.margeo.2013.11.003",
+    "citation": "Castelle, B., Marieu, V., Bujan, S., Ferreira, S., Parisot, J. P., Capo, S., Sénéchal, N., & Chouzenoux, T. (2014). Equilibrium shoreline modelling of a high-energy meso-macrotidal multiple-barred beach. Marine Geology, 347, 85–94. https://doi.org/10.1016/J.MARGEO.2013.11.003",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Marine Geology",
+    "url": "https://doi.org/10.1016/j.margeo.2013.11.003",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 113,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.margeo.2013.11.003"
+    }
+  },
+  {
+    "title": "Modelling of Embayed Beach Equilibrium Planform and Rotation Signal",
+    "authors": [
+      "Castelle, B.",
+      "Robinet, A.",
+      "Idier, D.",
+      "D’Anna, M."
+    ],
+    "year": 2020,
+    "doi": "10.1016/j.geomorph.2020.107367",
+    "citation": "Castelle, B., Robinet, A., Idier, D., D’Anna, M., 2020. Modelling of Embayed Beach Equilibrium Planform and Rotation Signal. Geomorphology 369, 107367. https://doi.org/10.1016/j.geomorph.2020.107367",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Geomorphology",
+    "url": "https://doi.org/10.1016/j.geomorph.2020.107367",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 32,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.geomorph.2020.107367"
+    }
+  },
+  {
+    "title": "Satellite-derived shoreline detection at a high-energy meso-macrotidal beach",
+    "authors": [
+      "Castelle, B.",
+      "Masselink, G.",
+      "Scott, T.",
+      "Stokes, C.",
+      "Konstantinou, A.",
+      "Marieu, V.",
+      "Bujan, S."
+    ],
+    "year": 2021,
+    "doi": "10.1016/j.geomorph.2021.107707",
+    "citation": "Castelle, B., Masselink, G., Scott, T., Stokes, C., Konstantinou, A., Marieu, V., & Bujan, S. (2021). Satellite-derived shoreline detection at a high-energy meso-macrotidal beach. Geomorphology, 383, 107707. https://doi.org/10.1016/J.GEOMORPH.2021.107707",
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "journal": "Geomorphology",
+    "url": "https://doi.org/10.1016/j.geomorph.2021.107707",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 135,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.geomorph.2021.107707"
+    }
+  },
+  {
+    "title": "Morphodynamics of wave-dominated beaches",
+    "authors": [
+      "Castelle, B.",
+      "Masselink, G."
+    ],
+    "year": 2023,
+    "doi": "10.1017/cft.2022.2",
+    "citation": "Castelle, B., & Masselink, G. (2023). Morphodynamics of wave-dominated beaches. Cambridge Prisms: Coastal Futures, 1, 1. https://doi.org/10.1017/cft.2022.2",
+    "topics": [
+      "morphodynamics"
+    ],
+    "journal": "Cambridge Prisms: Coastal Futures",
+    "url": "https://doi.org/10.1017/cft.2022.2",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 67,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1017/cft.2022.2"
+    }
+  },
+  {
+    "title": "Equilibrium shoreline change model with non-stationary free parameters at Hasaki Beach, Japan",
+    "authors": [
+      "Chen, X.",
+      "Banno, M.",
+      "Mori, N."
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.coastaleng.2025.104761",
+    "citation": "Chen, X., Banno, M., Mori, N. (2025). Equilibrium shoreline change model with non-stationary free parameters at Hasaki Beach, Japan, Coastal Engineering, 200, 104761, https://doi.org/10.1016/j.coastaleng.2025.104761.",
+    "topics": [
+      "bayesian-modelling",
+      "shoreline-modelling"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2025.104761",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 8,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104761"
+    }
+  },
+  {
+    "title": "Scripps Nearshore, California, Station 201 (NDBC 46254): Wave observations",
+    "authors": [
+      "Coastal Data Information Program (CDIP)."
+    ],
+    "year": 2026,
+    "doi": "10.18437/c7wc72",
+    "citation": "Coastal Data Information Program (CDIP). (2026). Scripps Nearshore, California, Station 201 (NDBC 46254): Wave observations [Data set]. Scripps Institution of Oceanography, University of California San Diego. https://doi.org/10.18437/C7WC72",
+    "topics": [
+      "research-tools",
+      "wave-climate",
+      "wave-propagation"
+    ],
+    "journal": "Scripps Institution of Oceanography, University of California San Diego",
+    "url": "https://doi.org/10.18437/c7wc72",
+    "kind": "dataset",
+    "citationStyle": "AGU-like"
+  },
+  {
+    "title": "Global Ocean Waves Reanalysis",
+    "authors": [
+      "Copernicus Marine Service"
+    ],
+    "year": null,
+    "doi": "10.48670/moi-00022",
+    "citation": "Global Ocean Waves Reanalysis. E.U. Copernicus Marine Service Information (CMEMS), Marine Data Store. Product ID: GLOBAL_MULTIYEAR_WAV_001_032. doi:10.48670/moi-00022.",
+    "topics": [
+      "research-tools",
+      "wave-climate",
+      "wave-propagation"
+    ],
+    "journal": "Copernicus Marine Service",
+    "url": "https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_WAV_001_032/description",
+    "kind": "dataset",
+    "citationStyle": "AGU-like"
+  },
+  {
+    "title": "Wave Energy Distribution and Morphological Development in and Around the Shadow Zone of an Embayed Beach",
+    "authors": [
+      "Daly, C.J.",
+      "Bryan, K.R.",
+      "Winter, C."
+    ],
+    "year": 2014,
+    "doi": "10.1016/j.coastaleng.2014.08.003",
+    "citation": "Daly, C.J., Bryan, K.R., Winter, C., 2014. Wave Energy Distribution and Morphological Development in and Around the Shadow Zone of an Embayed Beach. Coastal Engineering 93, 40–54. https://doi.org/10.1016/j.coastaleng.2014.08.003",
+    "topics": [
+      "morphodynamics",
+      "wave-propagation"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2014.08.003",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 51,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2014.08.003"
+    }
+  },
+  {
+    "title": "Impact of model free parameters and sea-level rise uncertainties on 20-years shoreline hindcast: the case of Truc Vert beach (SW France)",
+    "authors": [
+      "D’Anna, M.",
+      "Idier, D.",
+      "Castelle, B.",
+      "Le Cozannet, G.",
+      "Rohmer, J.",
+      "Robinet, A."
+    ],
+    "year": 2020,
+    "doi": "10.1002/esp.4854",
+    "citation": "D’Anna, M., Idier, D., Castelle, B., Le Cozannet, G., Rohmer, J., & Robinet, A. (2020). Impact of model free parameters and sea-level rise uncertainties on 20-years shoreline hindcast: the case of Truc Vert beach (SW France). Earth Surface Processes and Landforms, 45(8), 1895–1907. https://doi.org/10.1002/ESP.4854",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling"
+    ],
+    "journal": "Earth Surface Processes and Landforms",
+    "url": "https://doi.org/10.1002/esp.4854",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 31,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/esp.4854"
+    }
+  },
+  {
+    "title": "Uncertainties in Shoreline Projections to 2100 at Truc Vert Beach (France): Role of Sea-Level Rise and Equilibrium Model Assumptions",
+    "authors": [
+      "D’Anna, M.",
+      "Castelle, B.",
+      "Idier, D.",
+      "Rohmer, J.",
+      "Le Cozannet, G.",
+      "Thieblemont, R.",
+      "Bricheno, L."
+    ],
+    "year": 2021,
+    "doi": "10.1029/2021jf006160",
+    "citation": "D’Anna, M., Castelle, B., Idier, D., Rohmer, J., Le Cozannet, G., Thieblemont, R., & Bricheno, L. (2021). Uncertainties in Shoreline Projections to 2100 at Truc Vert Beach (France): Role of Sea-Level Rise and Equilibrium Model Assumptions. Journal of Geophysical Research: Earth Surface, 126(8), e2021JF006160. https://doi.org/10.1029/2021JF006160",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1029/2021jf006160",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 25,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2021jf006160"
+    }
+  },
+  {
+    "title": "Effects of stochastic wave forcing on probabilistic equilibrium shoreline response across the 21st century including sea-level rise",
+    "authors": [
+      "D’Anna, M.",
+      "Idier, D.",
+      "Castelle, B.",
+      "Rohmer, J.",
+      "Cagigal, L.",
+      "Mendez, F. J."
+    ],
+    "year": 2022,
+    "doi": "10.1016/j.coastaleng.2022.104149",
+    "citation": "D’Anna, M., Idier, D., Castelle, B., Rohmer, J., Cagigal, L., & Mendez, F. J. (2022). Effects of stochastic wave forcing on probabilistic equilibrium shoreline response across the 21st century including sea-level rise. Coastal Engineering, 175, 104149. https://doi.org/10.1016/J.COASTALENG.2022.104149",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2022.104149",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 31,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2022.104149"
+    }
+  },
+  {
+    "title": "A simple equilibrium model for predicting shoreline change",
+    "authors": [
+      "Davidson, M. A.",
+      "Splinter, K. D.",
+      "Turner, I. L."
+    ],
+    "year": 2013,
+    "doi": "10.1016/j.coastaleng.2012.11.002",
+    "citation": "Davidson, M. A., Splinter, K. D., & Turner, I. L. (2013). A simple equilibrium model for predicting shoreline change. Coastal Engineering, 73, 191–202. https://doi.org/10.1016/J.COASTALENG.2012.11.002",
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2012.11.002",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 229,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2012.11.002"
+    }
+  },
+  {
+    "title": "A fast and elitist multiobjective genetic algorithm: NSGA-II",
+    "authors": [
+      "Deb, K.",
+      "Pratap, A.",
+      "Agarwal, S.",
+      "Meyarivan, T."
+    ],
+    "year": 2002,
+    "doi": "10.1109/4235.996017",
+    "citation": "Deb, K., Pratap, A., Agarwal, S., & Meyarivan, T. (2002). A fast and elitist multiobjective genetic algorithm: NSGA-II. IEEE Transactions on Evolutionary Computation, 6(2), 182–197. https://doi.org/10.1109/4235.996017",
+    "topics": [
+      "optimization",
+      "statistics"
+    ],
+    "journal": "IEEE Transactions on Evolutionary Computation",
+    "url": "https://doi.org/10.1109/4235.996017",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 46048,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1109/4235.996017"
+    }
+  },
+  {
+    "title": "slmcal: Bayesian calibration workflow for shoreline models",
+    "authors": [
+      "de Freitas Pereira, L."
+    ],
+    "year": 2026,
+    "doi": "10.5281/zenodo.22002659",
+    "citation": "de Freitas Pereira, L. (2026). slmcal: Bayesian calibration workflow for shoreline models (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.22002659",
+    "topics": [
+      "bayesian-modelling",
+      "research-tools",
+      "shoreline-modelling"
+    ],
+    "journal": "Zenodo",
+    "url": "https://doi.org/10.5281/zenodo.22002659",
+    "kind": "software",
+    "citationStyle": "AGU-like"
+  },
+  {
+    "title": "The New South Wales nearshore wave tool – an interactive platform integrating high-resolution wave data for enhanced coastal science and management",
+    "authors": [
+      "Doyle, T. B.",
+      "Bradford, A.",
+      "Garber, S.",
+      "Ibaceta, R.",
+      "Morris, B. D.",
+      "Kinsela, M. A.",
+      "Ingleton, T. C.",
+      "Jizan, I.",
+      "Taylor, D.",
+      "Hanslow, D. J.",
+      "Bilham, K."
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.envsoft.2025.106686",
+    "citation": "Doyle, T. B., Bradford, A., Garber, S., Ibaceta, R., Morris, B. D., Kinsela, M. A., Ingleton, T. C., Jizan, I., Taylor, D., Hanslow, D. J., & Bilham, K. (2025). The New South Wales nearshore wave tool – an interactive platform integrating high-resolution wave data for enhanced coastal science and management. Environmental Modelling & Software, 194, 106686. https://doi.org/10.1016/J.ENVSOFT.2025.106686",
+    "topics": [
+      "research-tools",
+      "wave-climate",
+      "wave-propagation"
+    ],
+    "journal": "Environmental Modelling & Software",
+    "url": "https://doi.org/10.1016/j.envsoft.2025.106686",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 4,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.envsoft.2025.106686"
+    }
+  },
+  {
+    "title": "Revisiting the concept of a symmetric index of agreement for continuous datasets",
+    "authors": [
+      "Duveiller, G.",
+      "Fasbender, D.",
+      "Meroni, M."
+    ],
+    "year": 2016,
+    "doi": "10.1038/srep19401",
+    "citation": "Duveiller, G., Fasbender, D., Meroni, M., 2016. Revisiting the concept of a symmetric index of agreement for continuous datasets. Sci. Rep. 6, 19401. https://doi.org/10.1038/srep19401",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/srep19401",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 109,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/srep19401"
+    }
+  },
+  {
+    "title": "Pitfalls and improvements in the joint inference of heteroscedasticity and autocorrelation in hydrological model calibration",
+    "authors": [
+      "Evin, G.",
+      "Kavetski, D.",
+      "Thyer, M.",
+      "Kuczera, G."
+    ],
+    "year": 2013,
+    "doi": "10.1002/wrcr.20284",
+    "citation": "Evin, G., Kavetski, D., Thyer, M., Kuczera, G., 2013. Pitfalls and improvements in the joint inference of heteroscedasticity and autocorrelation in hydrological model calibration. Water Resour. Res. 49, 4518–4524. https://doi.org/10.1002/WRCR.20284",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Water Resources Research",
+    "url": "https://doi.org/10.1002/wrcr.20284",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 117,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/wrcr.20284"
+    }
+  },
+  {
+    "title": "Inference from Iterative Simulation Using Multiple Sequences",
+    "authors": [
+      "Gelman, A.",
+      "Rubin, D.B."
+    ],
+    "year": 1992,
+    "doi": "10.1214/ss/1177011136",
+    "citation": "Gelman, A., Rubin, D.B., 1992. Inference from Iterative Simulation Using Multiple Sequences. Statistical Science 7, 457–472. https://doi.org/10.1214/ss/1177011136",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Statistical Science",
+    "url": "https://doi.org/10.1214/ss/1177011136",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 13923,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1214/ss/1177011136"
+    }
+  },
+  {
+    "title": "Bayesian Data Analysis",
+    "authors": [
+      "Gelman, A.",
+      "Carlin, J.",
+      "Stern, H.",
+      "Dunson, D.",
+      "Vehtari, A.",
+      "Rubin, D."
+    ],
+    "year": 2013,
+    "doi": null,
+    "citation": "Gelman, A., Carlin, J., Stern, H., Dunson, D., Vehtari, A., & Rubin, D. (2015). Bayesian Data Analysis (Third edition). CRC Press.",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "CRC Press",
+    "url": "https://www.routledge.com/Bayesian-Data-Analysis/Gelman-Carlin-Stern-Dunson-Vehtari-Rubin/p/book/9781439840955",
+    "kind": "book",
+    "citationStyle": "AGU-like"
+  },
+  {
+    "title": "Introduction to Markov Chain Monte Carlo",
+    "authors": [
+      "Geyer, C.J."
+    ],
+    "year": 2011,
+    "doi": "10.1201/b10905-2",
+    "citation": "Geyer, C.J., 2011. Introduction to Markov Chain Monte Carlo, in: Handbook of Markov Chain Monte Carlo. CRC Press, pp. 3–48. https://doi.org/10.1201/b10905-2",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "CRC Press",
+    "url": "https://doi.org/10.1201/b10905-2",
+    "kind": "book-chapter",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 216,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1201/b10905-2"
+    }
+  },
+  {
+    "title": "Probabilistic Forecasts, Calibration and Sharpness",
+    "authors": [
+      "Gneiting, T.",
+      "Balabdaoui, F.",
+      "Raftery, A. E."
+    ],
+    "year": 2007,
+    "doi": "10.1111/j.1467-9868.2007.00587.x",
+    "citation": "Gneiting, T., Balabdaoui, F., & Raftery, A. E. (2007). Probabilistic Forecasts, Calibration and Sharpness. Journal of the Royal Statistical Society Series B: Statistical Methodology, 69(2), 243–268. https://doi.org/10.1111/J.1467-9868.2007.00587.X",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "url": "https://doi.org/10.1111/j.1467-9868.2007.00587.x",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 1510,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1111/j.1467-9868.2007.00587.x"
+    }
+  },
+  {
+    "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+    "authors": [
+      "Gneiting, T.",
+      "Raftery, A. E."
+    ],
+    "year": 2007,
+    "doi": "10.1198/016214506000001437",
+    "citation": "Gneiting, T., & Raftery, A. E. (2007). Strictly Proper Scoring Rules, Prediction, and Estimation. Journal of the American Statistical Association, 102(477), 359–378. https://doi.org/10.1198/016214506000001437",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Journal of the American Statistical Association",
+    "url": "https://doi.org/10.1198/016214506000001437",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 5216,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1198/016214506000001437"
+    }
+  },
+  {
+    "title": "Decomposition of the mean squared error and NSE performance criteria: Implications for improving hydrological modelling",
+    "authors": [
+      "Gupta, H. V.",
+      "Kling, H.",
+      "Yilmaz, K. K.",
+      "Martinez, G. F."
+    ],
+    "year": 2009,
+    "doi": "10.1016/j.jhydrol.2009.08.003",
+    "citation": "Gupta, H. V., Kling, H., Yilmaz, K. K., & Martinez, G. F. (2009). Decomposition of the mean squared error and NSE performance criteria: Implications for improving hydrological modelling. Journal of Hydrology, 377(1–2), 80–91. https://doi.org/10.1016/J.JHYDROL.2009.08.003",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Journal of Hydrology",
+    "url": "https://doi.org/10.1016/j.jhydrol.2009.08.003",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 5869,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.jhydrol.2009.08.003"
+    }
+  },
+  {
+    "title": "A reevaluation of coastal embayment rotation: The dominance of cross-shore versus alongshore sediment transport processes, Collaroy-Narrabeen Beach, southeast Australia",
+    "authors": [
+      "Harley, M. D.",
+      "Turner, I. L.",
+      "Short, A. D.",
+      "Ranasinghe, R."
+    ],
+    "year": 2011,
+    "doi": "10.1029/2011jf001989",
+    "citation": "Harley, M. D., Turner, I. L., Short, A. D., & Ranasinghe, R. (2011). A reevaluation of coastal embayment rotation: The dominance of cross-shore versus alongshore sediment transport processes, Collaroy-Narrabeen Beach, southeast Australia. Journal of Geophysical Research: Earth Surface, 116(4). https://doi.org/10.1029/2011JF001989",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1029/2011jf001989",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 139,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2011jf001989"
+    }
+  },
+  {
+    "title": "New Insights into Embayed Beach Rotation: The Importance of Wave Exposure and Cross-Shore Processes",
+    "authors": [
+      "Harley, M.D.",
+      "Turner, I.L.",
+      "Short, A.D."
+    ],
+    "year": 2015,
+    "doi": "10.1002/2014jf003390",
+    "citation": "Harley, M.D., Turner, I.L., Short, A.D., 2015. New Insights into Embayed Beach Rotation: The Importance of Wave Exposure and Cross-Shore Processes. J. Geophys. Res. Earth Surf. 120, 1470–1484. https://doi.org/10.1002/2014JF003390",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1002/2014jf003390",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 128,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2014jf003390"
+    }
+  },
+  {
+    "title": "Calibration of hydrological model GR2M using Bayesian uncertainty analysis",
+    "authors": [
+      "Huard, D.",
+      "Mailhot, A."
+    ],
+    "year": 2008,
+    "doi": "10.1029/2007wr005949",
+    "citation": "Huard, D., & Mailhot, A. (2008). Calibration of hydrological model GR2M using Bayesian uncertainty analysis. Water Resources Research, 44(2), 2424. https://doi.org/10.1029/2007WR005949",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Water Resources Research",
+    "url": "https://doi.org/10.1029/2007wr005949",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 94,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2007wr005949"
+    }
+  },
+  {
+    "title": "Shoreline modelling on timescales of days to decades",
+    "authors": [
+      "Hunt, E.",
+      "Davidson, M.",
+      "Steele, E. C. C.",
+      "Amies, J. D.",
+      "Scott, T.",
+      "Russell, P."
+    ],
+    "year": 2023,
+    "doi": "10.1017/cft.2023.5",
+    "citation": "Hunt, E., Davidson, M., Steele, E. C. C., Amies, J. D., Scott, T., & Russell, P. (2023). Shoreline modelling on timescales of days to decades. Cambridge Prisms: Coastal Futures, 1, e16. https://doi.org/10.1017/CFT.2023.5",
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "journal": "Cambridge Prisms: Coastal Futures",
+    "url": "https://doi.org/10.1017/cft.2023.5",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 22,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1017/cft.2023.5"
+    }
+  },
+  {
+    "title": "Enhanced Coastal Shoreline Modeling Using an Ensemble Kalman Filter to Include Nonstationarity in Future Wave Climates",
+    "authors": [
+      "Ibaceta, R.",
+      "Splinter, K. D.",
+      "Harley, M. D.",
+      "Turner, I. L."
+    ],
+    "year": 2020,
+    "doi": "10.1029/2020gl090724",
+    "citation": "Ibaceta, R., Splinter, K. D., Harley, M. D., & Turner, I. L. (2020). Enhanced Coastal Shoreline Modeling Using an Ensemble Kalman Filter to Include Nonstationarity in Future Wave Climates. Geophysical Research Letters, 47(22), e2020GL090724. https://doi.org/10.1029/2020GL090724",
+    "topics": [
+      "bayesian-modelling",
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "journal": "Geophysical Research Letters",
+    "url": "https://doi.org/10.1029/2020gl090724",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 48,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2020gl090724"
+    }
+  },
+  {
+    "title": "Interannual variability in dominant shoreline behaviour at an embayed beach",
+    "authors": [
+      "Ibaceta, R.",
+      "Harley, M.D.",
+      "Turner, I.L.",
+      "Splinter, K.D."
+    ],
+    "year": 2023,
+    "doi": "10.1016/j.geomorph.2023.108706",
+    "citation": "Ibaceta, R., Harley, M.D., Turner, I.L., Splinter, K.D., 2023. Interannual variability in dominant shoreline behaviour at an embayed beach. Geomorphology 433, 108706. https://doi.org/10.1016/J.GEOMORPH.2023.108706",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Geomorphology",
+    "url": "https://doi.org/10.1016/j.geomorph.2023.108706",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 19,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.geomorph.2023.108706"
+    }
+  },
+  {
+    "title": "An equilibrium-based shoreline rotation model",
+    "authors": [
+      "Jaramillo, C.",
+      "González, M.",
+      "Medina, R.",
+      "Turki, I."
+    ],
+    "year": 2021,
+    "doi": "10.1016/j.coastaleng.2020.103789",
+    "citation": "Jaramillo, C., González, M., Medina, R., & Turki, I. (2021). An equilibrium-based shoreline rotation model. Coastal Engineering, 163, 103789. https://doi.org/10.1016/J.COASTALENG.2020.103789",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2020.103789",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.677
+    },
+    "citations": {
+      "count": 30,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2020.103789"
+    },
+    "findings": [
+      "An equilibrium formulation represents beach rotation in response to incident wave direction.",
+      "Model applications were compared with an existing semi-empirical approach."
+    ],
+    "summary": "An equilibrium formulation represents beach rotation in response to incident wave direction.",
+    "keywords": [
+      "beach rotation",
+      "equilibrium",
+      "embayment"
+    ]
+  },
+  {
+    "title": "Shoreline evolution model from a dynamic equilibrium beach profile",
+    "authors": [
+      "Jara, M. S.",
+      "González, M.",
+      "Medina, R."
+    ],
+    "year": 2015,
+    "doi": "10.1016/j.coastaleng.2015.02.006",
+    "citation": "Jara, M. S., González, M., & Medina, R. (2015). Shoreline evolution model from a dynamic equilibrium beach profile. Coastal Engineering, 99, 1–14. https://doi.org/10.1016/J.COASTALENG.2015.02.006",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2015.02.006",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 39,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2015.02.006"
+    }
+  },
+  {
+    "title": "Bayesian calibration of computer models",
+    "authors": [
+      "Kennedy, M. C.",
+      "O’Hagan, A."
+    ],
+    "year": 2001,
+    "doi": "10.1111/1467-9868.00294",
+    "citation": "Kennedy, M. C., & O’Hagan, A. (2001). Bayesian calibration of computer models. Journal of the Royal Statistical Society. Series B: Statistical Methodology, 63(3), 425–464. https://doi.org/10.1111/1467-9868.00294",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Journal of the Royal Statistical Society. Series B: Statistical Methodology",
+    "url": "https://doi.org/10.1111/1467-9868.00294",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 3672,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1111/1467-9868.00294"
+    }
+  },
+  {
+    "title": "Short-Term Beach Rotation Processes in Distinct Headland Bay Beach Systems",
+    "authors": [
+      "Klein, A.H.F.",
+      "Benedet Filho, L.",
+      "Schumacher, D.H."
+    ],
+    "year": 2002,
+    "doi": null,
+    "citation": "Klein, A.H.F., Benedet Filho, L., Schumacher, D.H., 2002. Short-Term Beach Rotation Processes in Distinct Headland Bay Beach Systems. J. Coast. Res. 18, 442–458.",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Coastal Research",
+    "url": "https://agris.fao.org/search/en/providers/125814/records/6942757af2f3b97244067d2f",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date"
+  },
+  {
+    "title": "Technical note: Inherent benchmark or not? Comparing Nash–Sutcliffe and Kling–Gupta efficiency scores",
+    "authors": [
+      "Knoben, W. J. M.",
+      "Freer, J. E.",
+      "Woods, R. A."
+    ],
+    "year": 2019,
+    "doi": "10.5194/hess-23-4323-2019",
+    "citation": "Knoben, W. J. M., Freer, J. E., & Woods, R. A. (2019). Technical note: Inherent benchmark or not? Comparing Nash–Sutcliffe and Kling–Gupta efficiency scores. Hydrology and Earth System Sciences, 23(10), 4323–4331. https://doi.org/10.5194/hess-23-4323-2019",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Hydrology and Earth System Sciences",
+    "url": "https://doi.org/10.5194/hess-23-4323-2019",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 1220,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.5194/hess-23-4323-2019"
+    }
+  },
+  {
+    "title": "Convolution Method for Time‐Dependent Beach‐Profile Response",
+    "authors": [
+      "Kriebel, D. L.",
+      "Dean, R. G."
+    ],
+    "year": 1993,
+    "doi": "10.1061/(asce)0733-950x(1993)119:2(204)",
+    "citation": "Kriebel, D. L., & Dean, R. G. (1993). Convolution Method for Time‐Dependent Beach‐Profile Response. Journal of Waterway, Port, Coastal, and Ocean Engineering, 119(2), 204–226. https://doi.org/10.1061/(ASCE)0733-950X(1993)119:2(204)",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Waterway, Port, Coastal, and Ocean Engineering",
+    "url": "https://doi.org/10.1061/(asce)0733-950x(1993)119:2(204)",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 151,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1061/%28asce%290733-950x%281993%29119%3A2%28204%29"
+    }
+  },
+  {
+    "title": "Ranking uncertainty: Wave climate variability versus model uncertainty in probabilistic assessment of coastline change",
+    "authors": [
+      "Kroon, A.",
+      "de Schipper, M. A.",
+      "van Gelder, P. H. A. J. M.",
+      "Aarninkhof, S. G. J."
+    ],
+    "year": 2020,
+    "doi": "10.1016/j.coastaleng.2020.103673",
+    "citation": "Kroon, A., de Schipper, M. A., van Gelder, P. H. A. J. M., & Aarninkhof, S. G. J. (2020). Ranking uncertainty: Wave climate variability versus model uncertainty in probabilistic assessment of coastline change. Coastal Engineering, 158, 103673. https://doi.org/10.1016/J.COASTALENG.2020.103673",
+    "topics": [
+      "bayesian-modelling",
+      "shoreline-modelling",
+      "statistics",
+      "wave-climate"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2020.103673",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 42,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2020.103673"
+    }
+  },
+  {
+    "title": "Parameter uncertainty in medium-term coastal morphodynamic modeling",
+    "authors": [
+      "Kroon, A.",
+      "Christiaanse, J. C.",
+      "Luijendijk, A. P.",
+      "Schipper, M. A. de, & Ranasinghe, R."
+    ],
+    "year": 2025,
+    "doi": "10.1038/s41598-025-02300-8",
+    "citation": "Kroon, A., Christiaanse, J. C., Luijendijk, A. P., Schipper, M. A. de, & Ranasinghe, R. (2025). Parameter uncertainty in medium-term coastal morphodynamic modeling. Scientific Reports, 15(1), 1–15. https://doi.org/10.1038/S41598-025-02300-8",
+    "topics": [
+      "bayesian-modelling",
+      "morphodynamics",
+      "statistics"
+    ],
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-025-02300-8",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Multidisciplinary",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100200805&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.893
+    },
+    "citations": {
+      "count": 12,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41598-025-02300-8"
+    },
+    "findings": [
+      "Varying key parameters quantified medium-term morphodynamic uncertainty in Delft3D.",
+      "Parameter-induced uncertainty was comparable to that associated with interannual wave-climate variation."
+    ],
+    "summary": "Varying key parameters quantified medium-term morphodynamic uncertainty in Delft3D.",
+    "keywords": [
+      "Delft3D",
+      "parameter uncertainty",
+      "GLUE",
+      "nourishment"
+    ]
+  },
+  {
+    "title": "Simulating cross-shore material exchange at decadal scale. Theory and model component validation",
+    "authors": [
+      "Larson, M.",
+      "Palalane, J.",
+      "Fredriksson, C.",
+      "Hanson, H."
+    ],
+    "year": 2016,
+    "doi": "10.1016/j.coastaleng.2016.05.009",
+    "citation": "Larson, M., Palalane, J., Fredriksson, C., & Hanson, H. (2016). Simulating cross-shore material exchange at decadal scale. Theory and model component validation. Coastal Engineering, 116, 57–66. https://doi.org/10.1016/J.COASTALENG.2016.05.009",
+    "topics": [
+      "morphodynamics"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2016.05.009",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 55,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2016.05.009"
+    }
+  },
+  {
+    "title": "Uncertainties in sandy shorelines evolution under the bruun rule assumption",
+    "authors": [
+      "Le Cozannet, G.",
+      "Oliveros, C.",
+      "Castelle, B.",
+      "Garcin, M.",
+      "Idier, D.",
+      "Pedreros, R.",
+      "Rohmer, J."
+    ],
+    "year": 2016,
+    "doi": "10.3389/fmars.2016.00049",
+    "citation": "Le Cozannet, G., Oliveros, C., Castelle, B., Garcin, M., Idier, D., Pedreros, R., & Rohmer, J. (2016). Uncertainties in sandy shorelines evolution under the bruun rule assumption. Frontiers in Marine Science, 3(APR), 181313. https://doi.org/10.3389/FMARS.2016.00049",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling",
+      "statistics"
+    ],
+    "journal": "Frontiers in Marine Science",
+    "url": "https://doi.org/10.3389/fmars.2016.00049",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 43,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.3389/fmars.2016.00049"
+    }
+  },
+  {
+    "title": "Quantifying uncertainties of sandy shoreline change projections as sea level rises",
+    "authors": [
+      "Le Cozannet, G.",
+      "Bulteau, T.",
+      "Castelle, B.",
+      "Ranasinghe, R.",
+      "Wöppelmann, G.",
+      "Rohmer, J.",
+      "Bernon, N.",
+      "Idier, D.",
+      "Louisor, J.",
+      "Salas-y-Mélia, D."
+    ],
+    "year": 2019,
+    "doi": "10.1038/s41598-018-37017-4",
+    "citation": "Le Cozannet, G., Bulteau, T., Castelle, B., Ranasinghe, R., Wöppelmann, G., Rohmer, J., Bernon, N., Idier, D., Louisor, J., & Salas-y-Mélia, D. (2019). Quantifying uncertainties of sandy shoreline change projections as sea level rises. Scientific Reports 2019 9:1. https://doi.org/10.1038/s41598-018-37017-4",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling",
+      "statistics"
+    ],
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-018-37017-4",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 92,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41598-018-37017-4"
+    }
+  },
+  {
+    "title": "Geologically Constrained Morphological Variability and Boundary Effects on Embayed Beaches",
+    "authors": [
+      "Loureiro, C.",
+      "Ferreira, Ó.",
+      "Cooper, J.A.G."
+    ],
+    "year": 2012,
+    "doi": "10.1016/j.margeo.2012.09.010",
+    "citation": "Loureiro, C., Ferreira, Ó., Cooper, J.A.G., 2012. Geologically Constrained Morphological Variability and Boundary Effects on Embayed Beaches. Mar. Geol. 329–331, 1–15. https://doi.org/10.1016/j.margeo.2012.09.010",
+    "topics": [
+      "morphodynamics"
+    ],
+    "journal": "Marine Geology",
+    "url": "https://doi.org/10.1016/j.margeo.2012.09.010",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 89,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.margeo.2012.09.010"
+    }
+  },
+  {
+    "title": "Mechanisms and Timescales of Beach Rotation",
+    "authors": [
+      "Loureiro, C.",
+      "Ferreira, Ó."
+    ],
+    "year": 2020,
+    "doi": "10.1016/b978-0-08-102927-5.00024-2",
+    "citation": "Loureiro, C., Ferreira, Ó., 2020. Mechanisms and Timescales of Beach Rotation, in: Sandy Beach Morphodynamics: Form and Process. Elsevier, pp. 593–614. https://doi.org/10.1016/B978-0-08-102927-5.00024-2",
+    "topics": [
+      "morphodynamics",
+      "statistics"
+    ],
+    "journal": "Elsevier",
+    "url": "https://doi.org/10.1016/b978-0-08-102927-5.00024-2",
+    "kind": "book-chapter",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 8,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/b978-0-08-102927-5.00024-2"
+    }
+  },
+  {
+    "title": "A new barotropic tide model for global ocean: FES2022",
+    "authors": [
+      "Lyard, F.",
+      "Cancet, M.",
+      "Allain, D.",
+      "Dabat, M.-L.",
+      "Fouchet, E.",
+      "Sahuc, E.",
+      "Faugere, Y.",
+      "Dibarboure, G.",
+      "Picot, N."
+    ],
+    "year": 2022,
+    "doi": null,
+    "citation": "Lyard, F., Cancet, M., Allain, D., Dabat, M.-L., Fouchet, E., Sahuc, E., Faugere, Y., Dibarboure, G., & Picot, N. (2022). A new barotropic tide model for global ocean: FES2022. 2022 Ocean Surface Topography Science Team Meeting. https://ostst.aviso.altimetry.fr/programs/abstracts-details.html?tx_ausyclsseminar_pi2[objAbstracte]=3287&cHash=X",
+    "topics": [
+      "research-tools",
+      "wave-climate",
+      "wave-propagation"
+    ],
+    "journal": "2022 Ocean Surface Topography Science Team Meeting",
+    "url": "https://ostst.aviso.altimetry.fr/fileadmin/documents/OSTST2022/OSTST2022_preliminary_program_V20221007.pdf#page=19",
+    "kind": "conference",
+    "citationStyle": "AGU-like"
+  },
+  {
+    "title": "Benchmarking shoreline prediction models over multi-decadal timescales",
+    "authors": [
+      "Mao, Y.",
+      "Coco, G.",
+      "Vitousek, S.",
+      "Antolinez, J. A. A.",
+      "Azorakos, G.",
+      "Banno, M.",
+      "Bouvier, C.",
+      "Bryan, K. R.",
+      "Cagigal, L.",
+      "Calcraft, K.",
+      "Castelle, B.",
+      "Chen, X.",
+      "D’Anna, M.",
+      "de Freitas Pereira, L.",
+      "de Santiago, I.",
+      "Deshmukh, A. N.",
+      "Dong, B.",
+      "Elghandour, A.",
+      "Gohari, A.",
+      "Splinter, K. D."
+    ],
+    "year": 2025,
+    "doi": "10.1038/s43247-025-02550-4",
+    "citation": "Mao, Y., Coco, G., Vitousek, S., Antolinez, J. A. A., Azorakos, G., Banno, M., Bouvier, C., Bryan, K. R., Cagigal, L., Calcraft, K., Castelle, B., Chen, X., D’Anna, M., de Freitas Pereira, L., de Santiago, I., Deshmukh, A. N., Dong, B., Elghandour, A., Gohari, A., … Splinter, K. D. (2025). Benchmarking shoreline prediction models over multi-decadal timescales. Communications Earth and Environment, 6(1), 1–15. https://doi.org/10.1038/S43247-025-02550-4",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Communications Earth and Environment",
+    "url": "https://doi.org/10.1038/s43247-025-02550-4",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Environmental Science (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101065239&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 3.168
+    },
+    "citations": {
+      "count": 16,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s43247-025-02550-4"
+    },
+    "findings": [
+      "The intercomparison tested multiple shoreline models on multidecadal records.",
+      "The shared test setup reveals strengths and limitations at different timescales rather than assuming one universally best model."
+    ],
+    "summary": "The intercomparison tested multiple shoreline models on multidecadal records.",
+    "keywords": [
+      "ShoreShop2.0",
+      "benchmark",
+      "hindcast",
+      "multi-decadal"
+    ]
+  },
+  {
+    "title": "A simple new shoreline change model",
+    "authors": [
+      "Miller, J. K.",
+      "Dean, R. G."
+    ],
+    "year": 2004,
+    "doi": "10.1016/j.coastaleng.2004.05.006",
+    "citation": "Miller, J. K., & Dean, R. G. (2004). A simple new shoreline change model. Coastal Engineering, 51(7), 531–556. https://doi.org/10.1016/J.COASTALENG.2004.05.006",
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2004.05.006",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2004,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.108
+    },
+    "citations": {
+      "count": 200,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2004.05.006"
+    },
+    "findings": [
+      "The model links shoreline displacement to wave and water-level forcing through dynamic equilibrium.",
+      "Applications reproduced large-scale shoreline response at several sites."
+    ],
+    "summary": "The model links shoreline displacement to wave and water-level forcing through dynamic equilibrium.",
+    "keywords": [
+      "equilibrium shoreline",
+      "Miller–Dean",
+      "water level",
+      "wave forcing"
+    ]
+  },
+  {
+    "title": "Directional calibration of wave reanalysis databases using instrumental data",
+    "authors": [
+      "Mínguez, R.",
+      "Espejo, A.",
+      "Tomás, A.",
+      "Méndez, F. J.",
+      "Losada, I. J."
+    ],
+    "year": 2011,
+    "doi": "10.1175/jtech-d-11-00008.1",
+    "citation": "Mínguez, R., Espejo, A., Tomás, A., Méndez, F. J., & Losada, I. J. (2011). Directional calibration of wave reanalysis databases using instrumental data. Journal of Atmospheric and Oceanic Technology, 28(11), 1466–1485. https://doi.org/10.1175/JTECH-D-11-00008.1",
+    "topics": [
+      "wave-climate",
+      "wave-propagation"
+    ],
+    "journal": "Journal of Atmospheric and Oceanic Technology",
+    "url": "https://doi.org/10.1175/jtech-d-11-00008.1",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 70,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1175/jtech-d-11-00008.1"
+    }
+  },
+  {
+    "title": "Blind testing of shoreline evolution models",
+    "authors": [
+      "Montaño, J.",
+      "Coco, G.",
+      "Antolínez, J. A. A.",
+      "Beuzen, T.",
+      "Bryan, K. R.",
+      "Cagigal, L.",
+      "Castelle, B.",
+      "Davidson, M. A.",
+      "Goldstein, E. B.",
+      "Ibaceta, R.",
+      "Idier, D.",
+      "Ludka, B. C.",
+      "Masoud-Ansari, S.",
+      "Méndez, F. J.",
+      "Murray, A. B.",
+      "Plant, N. G.",
+      "Ratliff, K. M.",
+      "Robinet, A.",
+      "Rueda, A.",
+      "Vos, K."
+    ],
+    "year": 2020,
+    "doi": "10.1038/s41598-020-59018-y",
+    "citation": "Montaño, J., Coco, G., Antolínez, J. A. A., Beuzen, T., Bryan, K. R., Cagigal, L., Castelle, B., Davidson, M. A., Goldstein, E. B., Ibaceta, R., Idier, D., Ludka, B. C., Masoud-Ansari, S., Méndez, F. J., Murray, A. B., Plant, N. G., Ratliff, K. M., Robinet, A., Rueda, A., … Vos, K. (2020). Blind testing of shoreline evolution models. Scientific Reports, 10(1), 1–10. https://doi.org/10.1038/S41598-020-59018-Y",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-020-59018-y",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2020,
+      "quartile": "Q1",
+      "category": "Multidisciplinary",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100200805&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.24
+    },
+    "citations": {
+      "count": 148,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41598-020-59018-y"
+    },
+    "findings": [
+      "An independent blind test compared empirical, process-inspired and data-driven shoreline predictions.",
+      "Several models fit calibration data, but predictions diverged in blind periods and at different frequencies."
+    ],
+    "summary": "An independent blind test compared empirical, process-inspired and data-driven shoreline predictions.",
+    "keywords": [
+      "ShoreShop",
+      "blind test",
+      "machine learning",
+      "hybrid model"
+    ]
+  },
+  {
+    "title": "Impacts of enhanced central Pacific ENSO on wave climate and headland-bay beach morphology",
+    "authors": [
+      "Mortlock, T.R.",
+      "Goodwin, I.D."
+    ],
+    "year": 2016,
+    "doi": "10.1016/j.csr.2016.03.007",
+    "citation": "Mortlock, T.R., Goodwin, I.D., 2016. Impacts of enhanced central Pacific ENSO on wave climate and headland-bay beach morphology. Cont. Shelf Res. 120, 14–25. https://doi.org/10.1016/J.CSR.2016.03.007",
+    "topics": [
+      "morphodynamics",
+      "wave-climate"
+    ],
+    "journal": "Continental Shelf Research",
+    "url": "https://doi.org/10.1016/j.csr.2016.03.007",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 42,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.csr.2016.03.007"
+    }
+  },
+  {
+    "title": "Future Coastal Population Growth and Exposure to Sea-Level Rise and Coastal Flooding - A Global Assessment",
+    "authors": [
+      "Neumann, B.",
+      "Vafeidis, A. T.",
+      "Zimmermann, J.",
+      "Nicholls, R. J."
+    ],
+    "year": 2015,
+    "doi": "10.1371/journal.pone.0118571",
+    "citation": "Neumann, B., Vafeidis, A. T., Zimmermann, J., & Nicholls, R. J. (2015). Future Coastal Population Growth and Exposure to Sea-Level Rise and Coastal Flooding - A Global Assessment. PLOS ONE, 10(3), e0118571. https://doi.org/10.1371/JOURNAL.PONE.0118571",
+    "topics": [
+      "coastal-hazards"
+    ],
+    "journal": "PLOS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0118571",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 2418,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0118571"
+    }
+  },
+  {
+    "title": "Sea-level rise and its impact on coastal zones",
+    "authors": [
+      "Nicholls, R. J.",
+      "Cazenave, A."
+    ],
+    "year": 2010,
+    "doi": "10.1126/science.1185782",
+    "citation": "Nicholls, R. J., & Cazenave, A. (2010). Sea-level rise and its impact on coastal zones. Science, 328(5985), 1517–1520. https://doi.org/10.1126/SCIENCE.1185782",
+    "topics": [
+      "coastal-hazards"
+    ],
+    "journal": "Science",
+    "url": "https://doi.org/10.1126/science.1185782",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 2344,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1126/science.1185782"
+    }
+  },
+  {
+    "title": "Shoreline Dynamics and Beach Rotation of Artificial Embayed Beaches",
+    "authors": [
+      "Ojeda, E.",
+      "Guillén, J."
+    ],
+    "year": 2008,
+    "doi": "10.1016/j.margeo.2008.03.010",
+    "citation": "Ojeda, E., Guillén, J., 2008. Shoreline Dynamics and Beach Rotation of Artificial Embayed Beaches. Mar. Geol. 253, 51–62. https://doi.org/10.1016/j.margeo.2008.03.010",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Marine Geology",
+    "url": "https://doi.org/10.1016/j.margeo.2008.03.010",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 144,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.margeo.2008.03.010"
+    }
+  },
+  {
+    "title": "On Shapley Value for Measuring Importance of Dependent Inputs",
+    "authors": [
+      "Owen, A.B.",
+      "Prieur, C."
+    ],
+    "year": 2017,
+    "doi": "10.1137/16m1097717",
+    "citation": "Owen, A.B., Prieur, C., 2017. On Shapley Value for Measuring Importance of Dependent Inputs. SIAM/ASA Journal on Uncertainty Quantification 5, 986–1002. https://doi.org/10.1137/16M1097717",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "SIAM/ASA Journal on Uncertainty Quantification",
+    "url": "https://doi.org/10.1137/16m1097717",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 152,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1137/16m1097717"
+    }
+  },
+  {
+    "title": "Morphodynamics of Intermediate Beaches: A Video Imaging and Numerical Modelling Study",
+    "authors": [
+      "Ranasinghe, R.",
+      "Symonds, G.",
+      "Black, K.",
+      "Holman, R."
+    ],
+    "year": 2004,
+    "doi": "10.1016/j.coastaleng.2004.07.018",
+    "citation": "Ranasinghe, R., Symonds, G., Black, K., Holman, R., 2004b. Morphodynamics of Intermediate Beaches: A Video Imaging and Numerical Modelling Study. Coastal Engineering 51, 629–655. https://doi.org/10.1016/j.coastaleng.2004.07.018",
+    "topics": [
+      "morphodynamics"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2004.07.018",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 141,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2004.07.018"
+    }
+  },
+  {
+    "title": "The Southern Oscillation Index, Wave Climate, and Beach Rotation",
+    "authors": [
+      "Ranasinghe, R.",
+      "McLoughlin, R.",
+      "Short, A.D.",
+      "Symonds, G."
+    ],
+    "year": 2004,
+    "doi": "10.1016/s0025-3227(04)00002-7",
+    "citation": "Ranasinghe, R., McLoughlin, R., Short, A.D., Symonds, G., 2004a. The Southern Oscillation Index, Wave Climate, and Beach Rotation. Mar. Geol. 204, 273–287. https://doi.org/10.1016/S0025-3227(04)00002-7",
+    "topics": [
+      "morphodynamics",
+      "wave-climate"
+    ],
+    "journal": "Marine Geology",
+    "url": "https://doi.org/10.1016/s0025-3227(04)00002-7",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 243,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/s0025-3227%2804%2900002-7"
+    }
+  },
+  {
+    "title": "On the need for a new generation of coastal change models for the 21st century",
+    "authors": [
+      "Ranasinghe, R."
+    ],
+    "year": 2020,
+    "doi": "10.1038/s41598-020-58376-x",
+    "citation": "Ranasinghe, R. (2020). On the need for a new generation of coastal change models for the 21st century. Scientific Reports, 10(1), 1–6. https://doi.org/10.1038/S41598-020-58376-X",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling"
+    ],
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-020-58376-x",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 126,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41598-020-58376-x"
+    }
+  },
+  {
+    "title": "Modes and Emergent Time Scales of Embayed Beach Dynamics",
+    "authors": [
+      "Ratliff, K.M.",
+      "Murray, A.B."
+    ],
+    "year": 2014,
+    "doi": "10.1002/2014gl061680",
+    "citation": "Ratliff, K.M., Murray, A.B., 2014. Modes and Emergent Time Scales of Embayed Beach Dynamics. Geophys. Res. Lett. 41, 7270–7275. https://doi.org/10.1002/2014GL061680",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Geophysical Research Letters",
+    "url": "https://doi.org/10.1002/2014gl061680",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 37,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2014gl061680"
+    }
+  },
+  {
+    "title": "Controls of Local Geology and Cross-Shore/Longshore Processes on Embayed Beach Shoreline Variability",
+    "authors": [
+      "Robinet, A.",
+      "Castelle, B.",
+      "Idier, D.",
+      "Harley, M.D.",
+      "Splinter, K.D."
+    ],
+    "year": 2020,
+    "doi": "10.1016/j.margeo.2020.106118",
+    "citation": "Robinet, A., Castelle, B., Idier, D., Harley, M.D., Splinter, K.D., 2020. Controls of Local Geology and Cross-Shore/Longshore Processes on Embayed Beach Shoreline Variability. Mar. Geol. 422, 106118. https://doi.org/10.1016/j.margeo.2020.106118",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Marine Geology",
+    "url": "https://doi.org/10.1016/j.margeo.2020.106118",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 53,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.margeo.2020.106118"
+    }
+  },
+  {
+    "title": "Predictive uncertainty of a nearshore bed evolution model",
+    "authors": [
+      "Ruessink, B. G."
+    ],
+    "year": 2005,
+    "doi": "10.1016/j.csr.2004.12.007",
+    "citation": "Ruessink, B. G. (2005). Predictive uncertainty of a nearshore bed evolution model. Continental Shelf Research, 25(9), 1053–1069. https://doi.org/10.1016/J.CSR.2004.12.007",
+    "topics": [
+      "bayesian-modelling",
+      "morphodynamics",
+      "statistics"
+    ],
+    "journal": "Continental Shelf Research",
+    "url": "https://doi.org/10.1016/j.csr.2004.12.007",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 29,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.csr.2004.12.007"
+    }
+  },
+  {
+    "title": "Applied Stochastic Differential Equations",
+    "authors": [
+      "Särkkä, S.",
+      "Solin, A."
+    ],
+    "year": 2019,
+    "doi": "10.1017/9781108186735",
+    "citation": "Särkkä, S., Solin, A., 2019. Applied Stochastic Differential Equations. Cambridge University Press. https://doi.org/10.1017/9781108186735",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/9781108186735",
+    "kind": "book",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 336,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1017/9781108186735"
+    }
+  },
+  {
+    "title": "Correlation coefficients: Appropriate use and interpretation",
+    "authors": [
+      "Schober, P.",
+      "Boer, C.",
+      "Schwarte, L. A."
+    ],
+    "year": 2018,
+    "doi": "10.1213/ane.0000000000002864",
+    "citation": "Schober, P., Boer, C., & Schwarte, L. A. (2018). Correlation coefficients: Appropriate use and interpretation. Anesthesia & Analgesia, 126(5), 1763–1768. https://doi.org/10.1213/ANE.0000000000002864",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Anesthesia & Analgesia",
+    "url": "https://doi.org/10.1213/ane.0000000000002864",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 10521,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1213/ane.0000000000002864"
+    }
+  },
+  {
+    "title": "A Formal Likelihood Function for Parameter and Predictive Inference of Hydrologic Models with Correlated, Heteroscedastic, and Non-Gaussian Errors",
+    "authors": [
+      "Schoups, G.",
+      "Vrugt, J.A."
+    ],
+    "year": 2010,
+    "doi": "10.1029/2009wr008933",
+    "citation": "Schoups, G., Vrugt, J.A., 2010. A Formal Likelihood Function for Parameter and Predictive Inference of Hydrologic Models with Correlated, Heteroscedastic, and Non-Gaussian Errors. Water Resour. Res. 46, W10531. https://doi.org/10.1029/2009WR008933",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Water Resources Research",
+    "url": "https://doi.org/10.1029/2009wr008933",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 483,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2009wr008933"
+    }
+  },
+  {
+    "title": "A Value for n-Person Games",
+    "authors": [
+      "Shapley, L.S."
+    ],
+    "year": 1953,
+    "doi": "10.1515/9781400881970-018",
+    "citation": "Shapley, L.S., 1953. A Value for n-Person Games, in: Kuhn, H.W., Tucker, A.W. (Eds.), Contributions to the Theory of Games, Volume II. Princeton University Press, pp. 307–318. https://doi.org/10.1515/9781400881970-018",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "Princeton University Press",
+    "url": "https://doi.org/10.1515/9781400881970-018",
+    "kind": "book-chapter",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 4039,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1515/9781400881970-018"
+    },
+    "keywords": [
+      "Shapley value",
+      "cooperative game theory",
+      "marginal contribution",
+      "uncertainty attribution"
+    ],
+    "findings": [
+      "The paper characterizes a unique way to assign a value to each participant in a cooperative game under its stated axioms.",
+      "The resulting value is the average marginal contribution of a participant over all possible orders of joining the coalition."
+    ]
+  },
+  {
+    "title": "Decadal Scale Patterns in Beach Oscillation and Rotation Narrabeen Beach, Australia—Time Series, PCA and Wavelet Analysis",
+    "authors": [
+      "Short, A.D.",
+      "Trembanis, A.C."
+    ],
+    "year": 2004,
+    "doi": "10.2112/1551-5036(2004)020[0523:dspibo]2.0.co;2",
+    "citation": "Short, A.D., Trembanis, A.C., 2004. Decadal Scale Patterns in Beach Oscillation and Rotation Narrabeen Beach, Australia—Time Series, PCA and Wavelet Analysis. J. Coast. Res. 20, 523–532. https://doi.org/10.2112/1551-5036(2004)020[0523:DSPIBO]2.0.CO;2",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Coastal Research",
+    "url": "https://doi.org/10.2112/1551-5036(2004)020%5B0523:dspibo%5D2.0.co%3B2",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 105,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.2112/1551-5036%282004%29020%5B0523%3Adspibo%5D2.0.co%3B2"
+    }
+  },
+  {
+    "title": "Calibrating and assessing uncertainty in coastal numerical models",
+    "authors": [
+      "Simmons, J. A.",
+      "Harley, M. D.",
+      "Marshall, L. A.",
+      "Turner, I. L.",
+      "Splinter, K. D.",
+      "Cox, R. J."
+    ],
+    "year": 2017,
+    "doi": "10.1016/j.coastaleng.2017.04.005",
+    "citation": "Simmons, J. A., Harley, M. D., Marshall, L. A., Turner, I. L., Splinter, K. D., & Cox, R. J. (2017). Calibrating and assessing uncertainty in coastal numerical models. Coastal Engineering, 125, 28–41. https://doi.org/10.1016/J.COASTALENG.2017.04.005",
+    "topics": [
+      "bayesian-modelling",
+      "morphodynamics",
+      "statistics"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2017.04.005",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2017,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.767
+    },
+    "citations": {
+      "count": 68,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2017.04.005"
+    },
+    "findings": [
+      "Sampling the XBeach parameter space with GLUE improved skill compared with one-at-a-time trial and error.",
+      "The procedure exposed parameter-induced uncertainty and differences in skill across dune-impact processes."
+    ],
+    "summary": "Sampling the XBeach parameter space with GLUE improved skill compared with one-at-a-time trial and error.",
+    "keywords": [
+      "model calibration",
+      "GLUE",
+      "XBeach",
+      "equifinality"
+    ]
+  },
+  {
+    "title": "Data-driven shoreline modelling at timescales of days to years",
+    "authors": [
+      "Simmons, J. A.",
+      "Splinter, K. D."
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.coastaleng.2024.104685",
+    "citation": "Simmons, J. A., & Splinter, K. D. (2025). Data-driven shoreline modelling at timescales of days to years. Coastal Engineering, 197, 104685. https://doi.org/10.1016/J.COASTALENG.2024.104685",
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "journal": "Coastal Engineering",
+    "url": "https://doi.org/10.1016/j.coastaleng.2024.104685",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 18,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2024.104685"
+    }
+  },
+  {
+    "title": "Shapley Effects for Global Sensitivity Analysis: Theory and Computation",
+    "authors": [
+      "Song, E.",
+      "Nelson, B.L.",
+      "Staum, J."
+    ],
+    "year": 2016,
+    "doi": "10.1137/15m1048070",
+    "citation": "Song, E., Nelson, B.L., Staum, J., 2016. Shapley Effects for Global Sensitivity Analysis: Theory and Computation. SIAM/ASA Journal on Uncertainty Quantification 4, 1060–1083. https://doi.org/10.1137/15M1048070",
+    "topics": [
+      "statistics"
+    ],
+    "journal": "SIAM/ASA Journal on Uncertainty Quantification",
+    "url": "https://doi.org/10.1137/15m1048070",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 219,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1137/15m1048070"
+    }
+  },
+  {
+    "title": "A Behavior-Oriented Dynamic Model for Sandbar Migration and 2DH Evolution",
+    "authors": [
+      "Splinter, K.D.",
+      "Holman, R.A.",
+      "Plant, N.G."
+    ],
+    "year": 2011,
+    "doi": "10.1029/2010jc006382",
+    "citation": "Splinter, K.D., Holman, R.A., Plant, N.G., 2011. A Behavior-Oriented Dynamic Model for Sandbar Migration and 2DH Evolution. J. Geophys. Res. Oceans 116, C01020. https://doi.org/10.1029/2010JC006382",
+    "topics": [
+      "morphodynamics"
+    ],
+    "journal": "Journal of Geophysical Research: Oceans",
+    "url": "https://doi.org/10.1029/2010jc006382",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 49,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2010jc006382"
+    }
+  },
+  {
+    "title": "A generalized equilibrium model for predicting daily to interannual shoreline response",
+    "authors": [
+      "Splinter, K. D.",
+      "Turner, I. L.",
+      "Davidson, M. A.",
+      "Barnard, P.",
+      "Castelle, B.",
+      "Oltman-Shay, J."
+    ],
+    "year": 2014,
+    "doi": "10.1002/2014jf003106",
+    "citation": "Splinter, K. D., Turner, I. L., Davidson, M. A., Barnard, P., Castelle, B., & Oltman-Shay, J. (2014). A generalized equilibrium model for predicting daily to interannual shoreline response. Journal of Geophysical Research: Earth Surface, 119(9), 1936–1958. https://doi.org/10.1002/2014JF003106",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1002/2014jf003106",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 203,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2014jf003106"
+    }
+  },
+  {
+    "title": "A Markov Chain Monte Carlo Version of the Genetic Algorithm Differential Evolution: Easy Bayesian Computing for Real Parameter Spaces",
+    "authors": [
+      "ter Braak, C.J.F."
+    ],
+    "year": 2006,
+    "doi": "10.1007/s11222-006-8769-1",
+    "citation": "ter Braak, C.J.F., 2006. A Markov Chain Monte Carlo Version of the Genetic Algorithm Differential Evolution: Easy Bayesian Computing for Real Parameter Spaces. Stat. Comput. 16, 239–249. https://doi.org/10.1007/s11222-006-8769-1",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Statistics and Computing",
+    "url": "https://doi.org/10.1007/s11222-006-8769-1",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 822,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1007/s11222-006-8769-1"
+    }
+  },
+  {
+    "title": "Differential Evolution Markov Chain with snooker updater and fewer chains",
+    "authors": [
+      "Ter Braak, C. J. F.",
+      "Vrugt, J. A."
+    ],
+    "year": 2008,
+    "doi": "10.1007/s11222-008-9104-9",
+    "citation": "Ter Braak, C. J. F., & Vrugt, J. A. (2008). Differential Evolution Markov Chain with snooker updater and fewer chains. Statistics and Computing, 18(4), 435–446. https://doi.org/10.1007/S11222-008-9104-9",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Statistics and Computing",
+    "url": "https://doi.org/10.1007/s11222-008-9104-9",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 534,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1007/s11222-008-9104-9"
+    }
+  },
+  {
+    "title": "Deep uncertainties in shoreline change projections: An extra-probabilistic approach applied to sandy beaches",
+    "authors": [
+      "Thiéblemont, R.",
+      "Le Cozannet, G.",
+      "Rohmer, J.",
+      "Toimil, A.",
+      "Álvarez-Cuesta, M.",
+      "Losada, I. J."
+    ],
+    "year": 2021,
+    "doi": "10.5194/nhess-21-2257-2021",
+    "citation": "Thiéblemont, R., Le Cozannet, G., Rohmer, J., Toimil, A., Álvarez-Cuesta, M., & Losada, I. J. (2021). Deep uncertainties in shoreline change projections: An extra-probabilistic approach applied to sandy beaches. Natural Hazards and Earth System Sciences, 21(7), 2257–2276. https://doi.org/10.5194/NHESS-21-2257-2021",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling",
+      "statistics"
+    ],
+    "journal": "Natural Hazards and Earth System Sciences",
+    "url": "https://doi.org/10.5194/nhess-21-2257-2021",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 21,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.5194/nhess-21-2257-2021"
+    }
+  },
+  {
+    "title": "Short-Term Beach Rotation, Wave Climate and the North Atlantic Oscillation (NAO)",
+    "authors": [
+      "Thomas, T.",
+      "Phillips, M.R.",
+      "Williams, A.T.",
+      "Jenkins, R.E."
+    ],
+    "year": 2011,
+    "doi": "10.1177/0309133310397415",
+    "citation": "Thomas, T., Phillips, M.R., Williams, A.T., Jenkins, R.E., 2011. Short-Term Beach Rotation, Wave Climate and the North Atlantic Oscillation (NAO). Prog. Phys. Geogr. 35, 333–352. https://doi.org/10.1177/0309133310397415",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "journal": "Progress in Physical Geography",
+    "url": "https://doi.org/10.1177/0309133310397415",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 38,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1177/0309133310397415"
+    }
+  },
+  {
+    "title": "Visualising the Uncertainty Cascade in Multi-Ensemble Probabilistic Coastal Erosion Projections",
+    "authors": [
+      "Toimil, A.",
+      "Camus, P.",
+      "Losada, I. J.",
+      "Alvarez-Cuesta, M."
+    ],
+    "year": 2021,
+    "doi": "10.3389/fmars.2021.683535",
+    "citation": "Toimil, A., Camus, P., Losada, I. J., & Alvarez-Cuesta, M. (2021). Visualising the Uncertainty Cascade in Multi-Ensemble Probabilistic Coastal Erosion Projections. Frontiers in Marine Science, 8, 683535. https://doi.org/10.3389/FMARS.2021.683535",
+    "topics": [
+      "bayesian-modelling",
+      "coastal-hazards",
+      "shoreline-modelling",
+      "statistics"
+    ],
+    "journal": "Frontiers in Marine Science",
+    "url": "https://doi.org/10.3389/fmars.2021.683535",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 39,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.3389/fmars.2021.683535"
+    }
+  },
+  {
+    "title": "An Equilibrium Model to Predict Shoreline Rotation of Pocket Beaches",
+    "authors": [
+      "Turki, I.",
+      "Medina, R.",
+      "Coco, G.",
+      "González, M."
+    ],
+    "year": 2013,
+    "doi": "10.1016/j.margeo.2013.08.002",
+    "citation": "Turki, I., Medina, R., Coco, G., González, M., 2013a. An Equilibrium Model to Predict Shoreline Rotation of Pocket Beaches. Mar. Geol. 346, 220–232. https://doi.org/10.1016/j.margeo.2013.08.002",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Marine Geology",
+    "url": "https://doi.org/10.1016/j.margeo.2013.08.002",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 63,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.margeo.2013.08.002"
+    }
+  },
+  {
+    "title": "Natural Variability of Shoreline Position: Observations at Three Pocket Beaches",
+    "authors": [
+      "Turki, I.",
+      "Medina, R.",
+      "González, M.",
+      "Coco, G."
+    ],
+    "year": 2013,
+    "doi": "10.1016/j.margeo.2012.10.007",
+    "citation": "Turki, I., Medina, R., González, M., Coco, G., 2013b. Natural Variability of Shoreline Position: Observations at Three Pocket Beaches. Mar. Geol. 338, 76–89. https://doi.org/10.1016/j.margeo.2012.10.007",
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "journal": "Marine Geology",
+    "url": "https://doi.org/10.1016/j.margeo.2012.10.007",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 67,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.margeo.2012.10.007"
+    }
+  },
+  {
+    "title": "Rank-Normalization, Folding, and Localization: An Improved R-hat for Assessing Convergence of MCMC",
+    "authors": [
+      "Vehtari, A.",
+      "Gelman, A.",
+      "Simpson, D.",
+      "Carpenter, B.",
+      "Bürkner, P.-C."
+    ],
+    "year": 2021,
+    "doi": "10.1214/20-ba1221",
+    "citation": "Vehtari, A., Gelman, A., Simpson, D., Carpenter, B., Bürkner, P.-C., 2021. Rank-Normalization, Folding, and Localization: An Improved  R for Assessing Convergence of MCMC. Bayesian Anal. 16, 667–718. https://doi.org/10.1214/20-BA1221",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Bayesian Analysis",
+    "url": "https://doi.org/10.1214/20-ba1221",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 1864,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1214/20-ba1221"
+    }
+  },
+  {
+    "title": "A model integrating longshore and cross-shore processes for predicting long-term shoreline response to climate change",
+    "authors": [
+      "Vitousek, S.",
+      "Barnard, P. L.",
+      "Limber, P.",
+      "Erikson, L.",
+      "Cole, B."
+    ],
+    "year": 2017,
+    "doi": "10.1002/2016jf004065",
+    "citation": "Vitousek, S., Barnard, P. L., Limber, P., Erikson, L., & Cole, B. (2017). A model integrating longshore and cross-shore processes for predicting long-term shoreline response to climate change. Journal of Geophysical Research: Earth Surface, 122(4), 782–806. https://doi.org/10.1002/2016JF004065",
+    "topics": [
+      "coastal-hazards",
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1002/2016jf004065",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 288,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/2016jf004065"
+    }
+  },
+  {
+    "title": "The Application of Ensemble Wave Forcing to Quantify Uncertainty of Shoreline Change Predictions",
+    "authors": [
+      "Vitousek, S.",
+      "Cagigal, L.",
+      "Montaño, J.",
+      "Rueda, A.",
+      "Mendez, F.",
+      "Coco, G.",
+      "Barnard, P. L."
+    ],
+    "year": 2021,
+    "doi": "10.1029/2019jf005506",
+    "citation": "Vitousek, S., Cagigal, L., Montaño, J., Rueda, A., Mendez, F., Coco, G., & Barnard, P. L. (2021). The Application of Ensemble Wave Forcing to Quantify Uncertainty of Shoreline Change Predictions. Journal of Geophysical Research: Earth Surface, 126(7), e2019JF005506. https://doi.org/10.1029/2019JF005506",
+    "topics": [
+      "bayesian-modelling",
+      "shoreline-modelling",
+      "wave-climate"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1029/2019jf005506",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2021,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.444
+    },
+    "citations": {
+      "count": 49,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2019jf005506"
+    },
+    "findings": [
+      "Ensemble wave forcing was propagated through a shoreline model at Tairua to estimate wave-driven prediction uncertainty.",
+      "An ensemble Kalman filter combined the model ensemble with shoreline observations."
+    ],
+    "summary": "Ensemble wave forcing was propagated through a shoreline model at Tairua to estimate wave-driven prediction uncertainty.",
+    "keywords": [
+      "ensemble Kalman filter",
+      "wave forcing",
+      "prediction uncertainty",
+      "Tairua"
+    ]
+  },
+  {
+    "title": "A Model Integrating Satellite-Derived Shoreline Observations for Predicting Fine-Scale Shoreline Response to Waves and Sea-Level Rise Across Large Coastal Regions",
+    "authors": [
+      "Vitousek, S.",
+      "Vos, K.",
+      "Splinter, K. D.",
+      "Erikson, L.",
+      "Barnard, P. L."
+    ],
+    "year": 2023,
+    "doi": "10.1029/2022jf006936",
+    "citation": "Vitousek, S., Vos, K., Splinter, K. D., Erikson, L., & Barnard, P. L. (2023). A Model Integrating Satellite-Derived Shoreline Observations for Predicting Fine-Scale Shoreline Response to Waves and Sea-Level Rise Across Large Coastal Regions. Journal of Geophysical Research: Earth Surface, 128(7), e2022JF006936. https://doi.org/10.1029/2022JF006936",
+    "topics": [
+      "bayesian-modelling",
+      "shoreline-modelling",
+      "shoreline-monitoring"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1029/2022jf006936",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2023,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.317
+    },
+    "citations": {
+      "count": 98,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2022jf006936"
+    },
+    "findings": [
+      "A littoral-cell model assimilates satellite-derived shoreline positions alongside wave and sea-level forcing.",
+      "The formulation estimates fine-scale shoreline change and uncertainty over long coastal stretches."
+    ],
+    "summary": "A littoral-cell model assimilates satellite-derived shoreline positions alongside wave and sea-level forcing.",
+    "keywords": [
+      "ensemble Kalman filter",
+      "CoSMoS-COAST",
+      "sea-level rise",
+      "satellite data assimilation"
+    ]
+  },
+  {
+    "title": "Are Equilibrium Shoreline Models Just Convolutions?",
+    "authors": [
+      "Vitousek, S.",
+      "Buscombe, D.D.",
+      "la Peña, E.",
+      "Calcraft, K.",
+      "Lundine, M.A.",
+      "Splinter, K.D.",
+      "Coco, G.",
+      "Barnard, P.L."
+    ],
+    "year": 2025,
+    "doi": "10.1029/2025jf008452",
+    "citation": "Vitousek, S., Buscombe, D.D., la Peña, E., Calcraft, K., Lundine, M.A., Splinter, K.D., Coco, G., Barnard, P.L., 2025. Are Equilibrium Shoreline Models Just Convolutions? J. Geophys. Res. Earth Surf. 130, e2025JF008452. https://doi.org/10.1029/2025JF008452",
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "url": "https://doi.org/10.1029/2025jf008452",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.437
+    },
+    "citations": {
+      "count": 8,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2025jf008452"
+    },
+    "findings": [
+      "Several equilibrium shoreline formulations correspond to convolutions.",
+      "That equivalence can help interpret data-driven coastal models and design physics-informed alternatives."
+    ],
+    "summary": "Several equilibrium shoreline formulations correspond to convolutions.",
+    "keywords": [
+      "convolution",
+      "equilibrium shoreline",
+      "machine learning",
+      "cross-shore"
+    ]
+  },
+  {
+    "title": "CoastSat: A Google Earth Engine-Enabled Python Toolkit to Extract Shorelines from Publicly Available Satellite Imagery",
+    "authors": [
+      "Vos, K.",
+      "Splinter, K. D.",
+      "Harley, M. D.",
+      "Simmons, J. A.",
+      "Turner, I. L."
+    ],
+    "year": 2019,
+    "doi": "10.1016/j.envsoft.2019.104528",
+    "citation": "Vos, K., Splinter, K. D., Harley, M. D., Simmons, J. A., & Turner, I. L. (2019). CoastSat: A Google Earth Engine-Enabled Python Toolkit to Extract Shorelines from Publicly Available Satellite Imagery. Environmental Modelling & Software, 122, 104528. https://doi.org/10.1016/j.envsoft.2019.104528",
+    "topics": [
+      "research-tools",
+      "shoreline-monitoring"
+    ],
+    "journal": "Environmental Modelling & Software",
+    "url": "https://doi.org/10.1016/j.envsoft.2019.104528",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2019,
+      "quartile": "Q1",
+      "category": "Ecological Modeling",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=23295&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.896
+    },
+    "citations": {
+      "count": 600,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.envsoft.2019.104528"
+    },
+    "findings": [
+      "CoastSat combines publicly available satellite imagery with automated coastline classification and extraction.",
+      "It provides reusable Python tools for multi-decadal sandy shoreline-position time series."
+    ],
+    "summary": "CoastSat combines publicly available satellite imagery with automated coastline classification and extraction.",
+    "keywords": [
+      "CoastSat",
+      "Google Earth Engine",
+      "Landsat",
+      "Sentinel-2",
+      "Python"
+    ]
+  },
+  {
+    "title": "Beach Slopes from Satellite-Derived Shorelines",
+    "authors": [
+      "Vos, K.",
+      "Harley, M.D.",
+      "Splinter, K.D.",
+      "Walker, A.",
+      "Turner, I.L."
+    ],
+    "year": 2020,
+    "doi": "10.1029/2020gl088365",
+    "citation": "Vos, K., Harley, M.D., Splinter, K.D., Walker, A., Turner, I.L., 2020. Beach Slopes from Satellite-Derived Shorelines. Geophys. Res. Lett. 47, e2020GL088365. https://doi.org/10.1029/2020GL088365",
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "journal": "Geophysical Research Letters",
+    "url": "https://doi.org/10.1029/2020gl088365",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "ranking": {
+      "system": "SJR",
+      "year": 2020,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.007
+    },
+    "citations": {
+      "count": 169,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2020gl088365"
+    },
+    "findings": [
+      "The authors estimate characteristic beach-face slope from satellite shoreline time series and modeled tides.",
+      "The approach supports deriving coastal slope where dense field surveys are unavailable."
+    ],
+    "summary": "The authors estimate characteristic beach-face slope from satellite shoreline time series and modeled tides.",
+    "keywords": [
+      "beach slope",
+      "tidal correction",
+      "CoastSat",
+      "remote sensing"
+    ]
+  },
+  {
+    "title": "Benchmarking satellite-derived shoreline mapping algorithms",
+    "authors": [
+      "Vos, K.",
+      "Splinter, K. D.",
+      "Palomar-Vázquez, J.",
+      "Pardo-Pascual, J. E.",
+      "Almonacid-Caballer, J.",
+      "Cabezas-Rabadán, C.",
+      "Kras, E. C.",
+      "Luijendijk, A. P.",
+      "Calkoen, F.",
+      "Almeida, L. P.",
+      "Pais, D.",
+      "Klein, A. H. F.",
+      "Mao, Y.",
+      "Harris, D.",
+      "Castelle, B.",
+      "Buscombe, D.",
+      "Vitousek, S."
+    ],
+    "year": 2023,
+    "doi": "10.1038/s43247-023-01001-2",
+    "citation": "Vos, K., Splinter, K. D., Palomar-Vázquez, J., Pardo-Pascual, J. E., Almonacid-Caballer, J., Cabezas-Rabadán, C., Kras, E. C., Luijendijk, A. P., Calkoen, F., Almeida, L. P., Pais, D., Klein, A. H. F., Mao, Y., Harris, D., Castelle, B., Buscombe, D., & Vitousek, S. (2023). Benchmarking satellite-derived shoreline mapping algorithms. Communications Earth & Environment 2023 4:1, 345-. https://doi.org/10.1038/s43247-023-01001-2",
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "journal": "Communications Earth & Environment",
+    "url": "https://doi.org/10.1038/s43247-023-01001-2",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2023,
+      "quartile": "Q1",
+      "category": "Environmental Science (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101065239&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 2.835
+    },
+    "citations": {
+      "count": 137,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s43247-023-01001-2"
+    },
+    "findings": [
+      "The study compares several satellite-derived shoreline tools using common inputs and field validation data.",
+      "Performance varies by site conditions, motivating site-specific attention to uncertainty and quality control."
+    ],
+    "summary": "The study compares several satellite-derived shoreline tools using common inputs and field validation data.",
+    "keywords": [
+      "ShorelineMonitor",
+      "CoastSat",
+      "benchmark",
+      "satellite-derived shoreline"
+    ]
+  },
+  {
+    "title": "Pacific shoreline erosion and accretion patterns controlled by El Niño/Southern Oscillation",
+    "authors": [
+      "Vos, K.",
+      "Harley, M.D.",
+      "Turner, I.L.",
+      "Splinter, K.D."
+    ],
+    "year": 2023,
+    "doi": "10.1038/s41561-022-01117-8",
+    "citation": "Vos, K., Harley, M.D., Turner, I.L., Splinter, K.D., 2023a. Pacific shoreline erosion and accretion patterns controlled by El Niño/Southern Oscillation. Nature Geoscience 2023 16:2 16, 140–146. https://doi.org/10.1038/s41561-022-01117-8",
+    "topics": [
+      "morphodynamics",
+      "shoreline-monitoring",
+      "wave-climate"
+    ],
+    "journal": "Nature Geoscience",
+    "url": "https://doi.org/10.1038/s41561-022-01117-8",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 153,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1038/s41561-022-01117-8"
+    }
+  },
+  {
+    "title": "Satellite-Derived Time-Series of Shoreline Change along the Pacific Rim",
+    "authors": [
+      "Vos, K."
+    ],
+    "year": 2025,
+    "doi": "10.5281/zenodo.15614554",
+    "citation": "Vos, K., 2025. Satellite-Derived Time-Series of Shoreline Change along the Pacific Rim. https://doi.org/10.5281/zenodo.15614554",
+    "topics": [
+      "research-tools",
+      "shoreline-monitoring"
+    ],
+    "journal": "Zenodo",
+    "url": "https://doi.org/10.5281/zenodo.15614554",
+    "kind": "dataset",
+    "citationStyle": "Elsevier author–date"
+  },
+  {
+    "title": "Seasonal rotation of California pocket beaches",
+    "authors": [
+      "Warrick, J.A.",
+      "Buscombe, D.",
+      "Vos, K.",
+      "Ritchie, A.C.",
+      "Battalio, B."
+    ],
+    "year": 2025,
+    "doi": "10.1002/esp.70115",
+    "citation": "Warrick, J.A., Buscombe, D., Vos, K., Ritchie, A.C., Battalio, B., 2025. Seasonal rotation of California pocket beaches. Earth Surf. Process. Landf. 50, e70115. https://doi.org/10.1002/ESP.70115",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Earth Surface Processes and Landforms",
+    "url": "https://doi.org/10.1002/esp.70115",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 4,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1002/esp.70115"
+    }
+  },
+  {
+    "title": "Coastal Embayment Rotation: Response to Extreme Events and Climate Control, Using Full Embayment Surveys",
+    "authors": [
+      "Wiggins, M.",
+      "Scott, T.",
+      "Masselink, G.",
+      "Russell, P.",
+      "McCarroll, R.J."
+    ],
+    "year": 2019,
+    "doi": "10.1016/j.geomorph.2018.11.014",
+    "citation": "Wiggins, M., Scott, T., Masselink, G., Russell, P., McCarroll, R.J., 2019. Coastal Embayment Rotation: Response to Extreme Events and Climate Control, Using Full Embayment Surveys. Geomorphology 327, 385–403. https://doi.org/10.1016/j.geomorph.2018.11.014",
+    "topics": [
+      "morphodynamics",
+      "shoreline-modelling"
+    ],
+    "journal": "Geomorphology",
+    "url": "https://doi.org/10.1016/j.geomorph.2018.11.014",
+    "kind": "journal-article",
+    "citationStyle": "Elsevier author–date",
+    "citations": {
+      "count": 60,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1016/j.geomorph.2018.11.014"
+    }
+  },
+  {
+    "title": "Searching for efficient Markov chain Monte Carlo proposal kernels",
+    "authors": [
+      "Yang, Z.",
+      "Rodríguez, C. E."
+    ],
+    "year": 2013,
+    "doi": "10.1073/pnas.1311790110",
+    "citation": "Yang, Z., & Rodríguez, C. E. (2013). Searching for efficient Markov chain Monte Carlo proposal kernels. Proceedings of the National Academy of Sciences of the United States of America, 110(48), 19307–19312. https://doi.org/10.1073/PNAS.1311790110",
+    "topics": [
+      "bayesian-modelling",
+      "statistics"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "url": "https://doi.org/10.1073/pnas.1311790110",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "citations": {
+      "count": 64,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1073/pnas.1311790110"
+    }
+  },
+  {
+    "title": "Equilibrium shoreline response: Observations and modeling",
+    "authors": [
+      "Yates, M. L.",
+      "Guza, R. T.",
+      "O’Reilly, W. C."
+    ],
+    "year": 2009,
+    "doi": "10.1029/2009jc005359",
+    "citation": "Yates, M. L., Guza, R. T., & O’Reilly, W. C. (2009). Equilibrium shoreline response: Observations and modeling. Journal of Geophysical Research: Oceans, 114(C9), 9014. https://doi.org/10.1029/2009JC005359",
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "journal": "Journal of Geophysical Research: Oceans",
+    "url": "https://doi.org/10.1029/2009jc005359",
+    "kind": "journal-article",
+    "citationStyle": "AGU-like",
+    "ranking": {
+      "system": "SJR",
+      "year": 2009,
+      "quartile": "Q1",
+      "score": 2.424,
+      "category": "Best quartile (category not reported in archive)",
+      "source": "https://kobson.nb.rs/upload/documents/MNTR/Kategorizacija_casopisa/SJR/2009-SCImago_SJR_Q1-Q3.pdf#page=260"
+    },
+    "citations": {
+      "count": 260,
+      "source": "Crossref",
+      "asOf": "2026-12-10",
+      "url": "https://api.crossref.org/works/10.1029/2009jc005359"
+    },
+    "findings": [
+      "At Torrey Pines, energetic waves and lower-energy conditions corresponded to erosion and recovery, respectively.",
+      "A four-parameter equilibrium model reproduced much observed variability and retained skill outside tuning periods."
+    ],
+    "summary": "At Torrey Pines, energetic waves and lower-energy conditions corresponded to erosion and recovery, respectively.",
+    "keywords": [
+      "equilibrium shoreline",
+      "cross-shore",
+      "Torrey Pines",
+      "Yates model"
+    ]
+  }
+]

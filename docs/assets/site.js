@@ -8,6 +8,7 @@ const topics = new Map([
   ['wave-propagation','Wave propagation'],['surfing-waves','Surfing waves'],
   ['wave-climate','Wave climate'],['shoreline-monitoring','Shoreline monitoring'],
   ['bayesian-modelling','Bayesian modelling'],
+  ['statistics','Statistics'],['optimization','Optimization'],['research-tools','Research tools'],['coastal-hazards','Coastal hazards'],
 ]);
 const status = document.getElementById('status');
 const results = document.getElementById('results');
@@ -29,16 +30,25 @@ const validHttps = (value) => {
   } catch { return null; }
 };
 const link = (text, href) => {const a = node('a',text); a.href = href; return a;};
+const hasDoi = (doi) => typeof doi === 'string' && /^10\.\d{4,9}\/\S+$/i.test(doi);
 const doiHref = (doi) => 'https://doi.org/' + doi.split('/').map(encodeURIComponent).join('/');
-const isEligible = (p) => p && typeof p.title === 'string' && typeof p.doi === 'string' && /^10\.\d{4,9}\/\S+$/i.test(p.doi)
+const isEligible = (p) => p && typeof p.title === 'string' && hasDoi(p.doi)
   && Number.isInteger(p.year) && p.ranking?.year === p.year && /^Q[12]$/.test(p.ranking.quartile) && p.ranking.system === 'SJR' && validHttps(p.ranking.source);
+const isPersonal = (p) => p && typeof p.title === 'string' && p.title.trim() && typeof p.citation === 'string' && p.citation.trim();
+const personalMatches = (p,key) => stringList(p.topics).includes(key) || stringList(p.parentTags).includes(key);
+let citationText = {};
+const paperSource = (p) => hasDoi(p.doi) ? doiHref(p.doi) : validHttps(p.url);
+const sourceLabel = (p) => hasDoi(p.doi) ? 'DOI: '+p.doi : 'Publication source ↗';
+const publicationLine = (p) => [p.journal,p.year || 'n.d.'].filter(Boolean).join(' · ');
 const pluralize = (n, term) => n + ' ' + term + (n === 1 ? '' : 's');
 const metricNumber = (num) => typeof num === 'number' && Number.isFinite(num) && num >= 0;
-const sortDate = (p) => isoDay.test(p.publishedAt || '') ? p.publishedAt : String(p.year);
+const sortDate = (p) => isoDay.test(p.publishedAt || '') ? p.publishedAt : String(p.year || '');
+const citationCount = (p) => metricNumber(p.citations?.count) ? p.citations.count : -1;
+const byTitle = (a,b) => a.title.localeCompare(b.title) || String(a.doi || a.citation || '').localeCompare(String(b.doi || b.citation || ''));
 const searchTerms = (paper) => normalize([
-  paper.title,paper.doi,paper.journal,paper.summary,paper.year,paper.ranking.category,
+  paper.title,paper.doi,paper.journal,paper.summary,paper.year,paper.ranking?.category,paper.kind,paper.citation,
   ...stringList(paper.authors),...stringList(paper.keywords),...stringList(paper.findings),
-  ...stringList(paper.topics).map(key=>topics.get(key)),
+  ...stringList(paper.topics).map(key=>topics.get(key) || key),...stringList(paper.parentTags).map(key=>topics.get(key) || key),
 ].join(' '));
 
 function addMonths(date, months) {
@@ -60,7 +70,70 @@ function showEmpty(msg,destination){
   results.replaceChildren(block);
 }
 
-function renderDialog(p, invoker) {
+function citationFor(p) {
+  const exact = p.citation || (hasDoi(p.doi) ? citationText[p.doi.toLowerCase()] : '');
+  if (typeof exact === 'string' && exact.trim()) return {value:exact.trim(),fallback:false};
+  const authors = stringList(p.authors).join(', ');
+  const year = p.year || 'n.d.';
+  const title = p.title.trim().replace(/\.$/,'');
+  const venue = typeof p.journal === 'string' ? p.journal.trim().replace(/\.$/,'') : '';
+  return {value:[authors ? authors + ' (' + year + ').' : '(' + year + ').',title + '.',venue ? venue + '.' : '',paperSource(p)].filter(Boolean).join(' '),fallback:true};
+}
+
+function selectText(span) {
+  const selection = window.getSelection?.();
+  if (!selection || !document.createRange) return;
+  const range = document.createRange();
+  range.selectNodeContents(span);
+  selection.removeAllRanges();
+  selection.addRange(range);
+}
+
+async function copyText(value,span,dialog,invoker) {
+  try {
+    if (navigator.clipboard?.writeText) {await navigator.clipboard.writeText(value);return true;}
+  } catch { /* fall back on DOM-based copying */ }
+  const input = node('textarea',undefined,'clipboard-proxy');
+  input.value = value;
+  input.setAttribute('readonly','');
+  dialog.append(input);
+  let copied = false;
+  try {
+    input.focus({preventScroll:true});
+    input.select();
+    copied = document.execCommand('copy');
+  } catch { /* selection remains available for manual copy */ }
+  finally {input.remove();invoker.focus({preventScroll:true});}
+  if (!copied) selectText(span);
+  return copied;
+}
+
+function citationBlock(p,dialog,personal) {
+  const citation = citationFor(p);
+  const section = node('section',undefined,'citation-block');
+  const heading = node('div',undefined,'citation-head');
+  const copy = node('button','Copy citation','subtle citation-copy');
+  copy.type = 'button';
+  copy.setAttribute('aria-describedby','citation-status');
+  const label = node('div');
+  label.append(node('h3','Full citation'));
+  if (!personal && !citation.fallback) label.append(node('small','AGU style','citation-style'));
+  heading.append(label,copy);
+  const value = node('blockquote',citation.value,'citation-text');
+  const notice = node('p',undefined,'citation-status');
+  notice.id='citation-status';
+  notice.setAttribute('role','status');
+  copy.addEventListener('click',async ()=>{
+    const copied = await copyText(citation.value,value,dialog,copy);
+    notice.textContent = copied ? 'Citation copied.' : 'Citation selected. Use your device’s Copy command.';
+  });
+  section.append(heading,value);
+  if (citation.fallback) section.append(node('p','Generated from available bibliographic fields; some details may be missing.','citation-note'));
+  section.append(notice);
+  return section;
+}
+
+function renderDialog(p, invoker, personal=false) {
   const dialog = node('dialog',undefined,'paper-dialog');
   dialog.setAttribute('aria-labelledby','detail-title');
   const panel = node('div',undefined,'detail-panel');
@@ -73,7 +146,7 @@ function renderDialog(p, invoker) {
   const title = node('h2',p.title);
   title.id = 'detail-title';
   const by = node('p',stringList(p.authors).join(', '),'detail-byline');
-  const journal = node('p',p.journal + ' · ' + p.year,'detail-journal');
+  const journal = node('p',publicationLine(p),'detail-journal');
   const metrics = node('div',undefined,'metric-grid');
   function metric(label,value,caption,source,sourceLabel){
     const elem = node('section',undefined,'metric');
@@ -82,7 +155,8 @@ function renderDialog(p, invoker) {
     return elem;
   }
   const citAvailable = metricNumber(p.citations?.count);
-  const rankAvailable = metricNumber(p.ranking.score);
+  const rankAvailable = metricNumber(p.ranking?.score);
+  const journalApplicable = !personal || !p.kind || /^journal/i.test(p.kind);
   const measured = formatDay(p.citations?.asOf);
   const citationSource = typeof p.citations?.source === 'string' && !validHttps(p.citations.source) ? p.citations.source : '';
   const citationUrl = validHttps(p.citations?.url) || validHttps(p.citations?.source);
@@ -90,9 +164,9 @@ function renderDialog(p, invoker) {
     metric('Citations',citAvailable ? p.citations.count.toLocaleString('en') : 'Not available',
       citAvailable ? (measured ? 'Snapshot as of ' + measured : 'Snapshot date not recorded') : 'No verified citation count yet.',
       citationUrl,(citationSource || 'Citation source') + ' ↗'),
-    metric('Journal impact · SJR',rankAvailable ? p.ranking.score.toLocaleString('en',{maximumFractionDigits:4}) : 'Score not available',
-      p.ranking.quartile + ' in ' + p.ranking.year + ' · ' + (p.ranking.category || 'SJR') + '. Journal metric, not Journal Impact Factor.',
-      p.ranking.source,'Ranking source ↗')
+    metric('Journal impact · SJR',rankAvailable ? p.ranking.score.toLocaleString('en',{maximumFractionDigits:4}) : (journalApplicable ? 'Score not available' : 'Not applicable'),
+      p.ranking ? p.ranking.quartile + ' in ' + p.ranking.year + ' · ' + (p.ranking.category || 'SJR') + '. Journal metric, not Journal Impact Factor.' : (journalApplicable ? 'This personal reference has no verified SJR ranking in the tracker.' : 'SJR is a journal metric, not a measure for this type of reference.'),
+      p.ranking?.source,'Ranking source ↗')
   );
   const findings = node('section',undefined,'detail-findings');
   findings.append(node('h3','Main findings'));
@@ -106,10 +180,17 @@ function renderDialog(p, invoker) {
   }
   if (p.summary && !bullets.includes(p.summary)) findings.append(node('p',p.summary,'detail-summary'));
   const foot = node('div',undefined,'detail-foot');
-  const doi = link('Open paper ↗',doiHref(p.doi));
-  doi.className = 'button';
-  foot.append(doi,node('small',p.doi));
-  panel.append(top,title,by,journal,metrics,findings,foot);
+  const source = paperSource(p);
+  if (source) {
+    const sourceLink = link(personal ? 'Open publication ↗' : 'Open paper ↗',source);
+    sourceLink.className = 'button';
+    foot.append(sourceLink);
+    if (hasDoi(p.doi)) foot.append(node('small',p.doi));
+  }
+  panel.append(top,title,by,journal,metrics);
+  if (!personal || bullets.length || p.summary) panel.append(findings);
+  if (foot.childElementCount) panel.append(foot);
+  panel.append(citationBlock(p,dialog,personal));
   dialog.append(panel);
   document.body.append(dialog);
   close.addEventListener('click',()=>dialog.close());
@@ -120,17 +201,22 @@ function renderDialog(p, invoker) {
   close.focus();
 }
 
-function makeCard(p) {
+function makeCard(p, personal=false) {
   const card = node('article',undefined,'paper');
   const meta = node('div',undefined,'paper-meta');
-  meta.append(node('span',p.ranking.quartile,'badge '+p.ranking.quartile.toLowerCase()),node('span',p.journal+' · '+p.year));
+  if (personal) {
+    const kind = {'journal-article':'Journal article','book-chapter':'Book chapter','book':'Book','dataset':'Dataset','software':'Software','conference':'Conference reference'};
+    meta.append(node('span',kind[p.kind] || p.kind || 'Personal bibliography','badge personal-badge'));
+  }
+  else meta.append(node('span',p.ranking.quartile,'badge '+p.ranking.quartile.toLowerCase()));
+  meta.append(node('span',publicationLine(p)));
   if (mode === 'newsletter') meta.append(node('span','Featured '+formatDay(p.featuredAt)));
   const heading = node('h2');
   const trigger = node('button',p.title,'paper-trigger');
   trigger.type = 'button';
   trigger.setAttribute('aria-haspopup','dialog');
   trigger.setAttribute('aria-label',p.title);
-  trigger.addEventListener('click',()=>renderDialog(p,trigger));
+  trigger.addEventListener('click',()=>renderDialog(p,trigger,personal));
   heading.append(trigger);
   card.append(meta,heading);
   const authors = stringList(p.authors);
@@ -142,44 +228,51 @@ function makeCard(p) {
     card.append(why);
   }
   const links = node('div',undefined,'paper-links');
-  links.append(link('DOI: '+p.doi,doiHref(p.doi)));
-  links.append(link('SJR '+p.year+' ↗',validHttps(p.ranking.source)));
-  card.append(links);
+  if (paperSource(p)) links.append(link(sourceLabel(p),paperSource(p)));
+  if (!personal) links.append(link('SJR '+p.year+' ↗',validHttps(p.ranking.source)));
+  if (links.childElementCount) card.append(links);
   const tags = node('div',undefined,'tags');
-  for (const id of stringList(p.topics)) if(topics.has(id)) tags.append(link(topics.get(id),base+id+'/index.html'));
+  for (const id of new Set([...stringList(p.topics),...stringList(p.parentTags)])) {
+    if (topics.has(id)) tags.append(link(topics.get(id),personal ? base+'my-citations/index.html?topic='+encodeURIComponent(id) : base+id+'/index.html'));
+  }
   if(tags.childElementCount > 0) card.append(tags);
   return card;
 }
 
-function renderPapers(papers) {
+function renderPapers(papers, personal=false) {
   if (mode==='newsletter') {
     const featured = papers.filter(p=>featureIsActive(p.featuredAt)).sort((a,b)=>b.featuredAt.localeCompare(a.featuredAt));
     status.textContent = pluralize(featured.length,'current highlight');
     if (!featured.length) return showEmpty('No new highlights in the current two-month window.',true);
-    results.replaceChildren(...featured.map(makeCard));
+    results.replaceChildren(...featured.map(p=>makeCard(p)));
     return;
   }
-  const filtered = mode==='topic' ? papers.filter(p=>p.topics?.includes(topic)) : papers;
+  const filtered = mode==='personal-topic' ? papers.filter(p=>personalMatches(p,topic)) : mode==='topic' ? papers.filter(p=>p.topics?.includes(topic)) : papers;
   const index = filtered.map(p=> ({p, text:searchTerms(p)}));
   const form = document.getElementById('filters');
   const input = document.getElementById('q');
   const select = document.getElementById('sort');
   const quartile = document.getElementById('quartile');
+  const topicFilter = document.getElementById('topic-filter');
   const params = new URLSearchParams(location.search);
   input.value = params.get('q') || '';
-  if (['recent','oldest','title'].includes(params.get('sort'))) select.value = params.get('sort');
-  if (['Q1','Q2'].includes(params.get('quartile'))) quartile.value = params.get('quartile');
+  if (['recent','oldest','title','citations'].includes(params.get('sort'))) select.value = params.get('sort');
+  if (quartile && ['Q1','Q2'].includes(params.get('quartile'))) quartile.value = params.get('quartile');
+  if (topicFilter && topics.has(params.get('topic'))) topicFilter.value = params.get('topic');
   function redraw() {
     const words = normalize(input.value).trim().split(/\s+/).filter(Boolean).map(x=>x.replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/^doi:/,'')).filter(Boolean);
-    const matches = index.filter(x=>words.every(w=>x.text.includes(w)) && (!quartile.value || x.p.ranking.quartile===quartile.value)).map(x=>x.p);
-    matches.sort((a,b)=>select.value === 'title' ? a.title.localeCompare(b.title) :
-      select.value === 'oldest' ? sortDate(a).localeCompare(sortDate(b)) : sortDate(b).localeCompare(sortDate(a)));
-    status.textContent = pluralize(matches.length,'paper') + ' found';
-    if (matches.length) results.replaceChildren(...matches.map(makeCard));
-    else showEmpty(filtered.length ? 'No papers match those filters. Try a surname, DOI, or a shorter search.' : 'No verified references in this collection yet.',!filtered.length && mode==='topic');
+    const matches = index.filter(x=>words.every(w=>x.text.includes(w)) && (!quartile?.value || x.p.ranking?.quartile===quartile.value) && (!topicFilter?.value || personalMatches(x.p,topicFilter.value))).map(x=>x.p);
+    const newest = (a,b) => sortDate(b).localeCompare(sortDate(a)) || byTitle(a,b);
+    matches.sort((a,b)=>select.value === 'title' ? byTitle(a,b) :
+      select.value === 'oldest' ? sortDate(a).localeCompare(sortDate(b)) || byTitle(a,b) :
+      select.value === 'citations' ? citationCount(b)-citationCount(a) || newest(a,b) : newest(a,b));
+    status.textContent = pluralize(matches.length,personal?'reference':'paper') + ' found';
+    if (matches.length) results.replaceChildren(...matches.map(p=>makeCard(p,personal)));
+    else showEmpty(filtered.length ? 'No references match those filters. Try a surname, title, DOI, or a shorter search.' : personal ? 'No references in the personal bibliography yet.' : 'No verified references in this collection yet.',!filtered.length && mode==='topic');
     if (input.value.trim()) params.set('q',input.value); else params.delete('q');
     if (select.value !== 'recent') params.set('sort',select.value); else params.delete('sort');
-    if (quartile.value) params.set('quartile',quartile.value); else params.delete('quartile');
+    if (quartile?.value) params.set('quartile',quartile.value); else params.delete('quartile');
+    if (topicFilter?.value) params.set('topic',topicFilter.value); else params.delete('topic');
     history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash);
   }
   form.addEventListener('submit',e=> {e.preventDefault();redraw();});
@@ -188,12 +281,26 @@ function renderPapers(papers) {
   redraw();
 }
 
+async function load(path) {
+  const res = await fetch(base+'data/'+path,{cache:'no-cache'});
+  if (!res.ok) throw Error('HTTP '+res.status);
+  return res.json();
+}
+
 async function setup() {
   if (mode==='methods') return;
   try {
-    const res = await fetch(base+'data/papers.json',{cache:'no-cache'});
-    if (!res.ok) throw Error('HTTP '+res.status);
-    const data = await res.json();
+    if (mode==='personal' || mode==='personal-topic') {
+      const personal = await load('my-citations.json');
+      if (!Array.isArray(personal)) throw Error('Unexpected bibliography data');
+      renderPapers(personal.filter(isPersonal),true);
+      return;
+    }
+    const [data,citations] = await Promise.all([
+      load('papers.json'),
+      mode==='home' ? Promise.resolve({}) : load('citation-text.json').catch(()=>({})),
+    ]);
+    if (citations && typeof citations === 'object' && !Array.isArray(citations)) citationText = citations;
     if (!Array.isArray(data)) throw Error('Unexpected library data');
     const seen = new Set();
     const papers = data.filter(p=>{
@@ -204,6 +311,13 @@ async function setup() {
       return true;
     });
     if (mode==='home') {
+      load('my-citations.json').then(data=>{
+        if(!Array.isArray(data))return;
+        document.querySelectorAll('[data-personal-topic-count]').forEach(x=>{
+          const count=data.filter(p=>isPersonal(p)&&personalMatches(p,x.dataset.personalTopicCount)).length;
+          x.textContent=pluralize(count,'reference');
+        });
+      }).catch(()=>{});
       document.querySelector('[data-total]').textContent = String(papers.length).padStart(2,'0');
       document.querySelectorAll('[data-topic-count]').forEach(x=> {
         const n = papers.filter(p=>p.topics?.includes(x.dataset.topicCount)).length;
@@ -211,7 +325,10 @@ async function setup() {
       });
     } else renderPapers(papers);
   } catch (_) {
-    if (status) {status.textContent = 'Catalogue unavailable';showEmpty('Could not load the reference catalogue. Please reload this page to try again.');}
+    if (status) {
+      status.textContent = mode.startsWith('personal') ? 'Bibliography unavailable' : 'Catalogue unavailable';
+      showEmpty(mode.startsWith('personal') ? 'Could not load the personal bibliography. Please reload this page to try again.' : 'Could not load the reference catalogue. Please reload this page to try again.');
+    }
   }
 }
 setup();

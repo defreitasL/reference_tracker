@@ -25,3 +25,9 @@ Topic IDs: `shoreline-modelling`, `morphodynamics`, `wave-propagation`, `surfing
 ## UI test
 
 With Node.js, Playwright, and Chromium available, run `node tests/site-smoke.cjs`. Set `CHROME_BIN` if Chromium is not at `/usr/bin/chromium`. Uses a bibliographic fixture in the test browser only, not in deployed data.
+
+## My list of citations
+
+The personal bibliography in `docs/data/my-citations.json` contains public references cited by the owner's manuscripts; it contains no manuscript text or unpublished results. It retains the author–date formatting from the source bibliography and includes cited books, datasets, and software, so this collection is explicitly exempt from the tracked catalogue's Q1/Q2 gate. It is not maintained by the publication watch.
+
+The verified catalogue's full citation strings live in `docs/data/citation-text.json` (DOI keys) or in each paper's optional `citation` field. To format missing entries from Crossref metadata in the default AGU-style, run `python3 tools/format_citations.py docs/data/papers.json docs/data/citation-text.json`. Every searchable collection can sort by the Crossref count in descending order; missing counts sort last.
