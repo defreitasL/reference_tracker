@@ -1037,27 +1037,27 @@
   },
   "10.1038/s41598-025-02300-8": {
     "scope": "full-text",
-    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12116752/",
+    "source": "https://www.nature.com/articles/s41598-025-02300-8.pdf",
     "sections": [
       {
         "heading": "Introduction",
-        "text": "A model can match past observations for several different combinations of parameters. The paper asks whether that ambiguity matters for medium-term predictions of coastal bed levels at a large nourishment, rather than treating a good calibration score as proof that future changes are well constrained."
+        "text": "Kroon and colleagues test how much uncertainty remains after calibration of a two-dimensional morphodynamic model. The Sand Engine is a demanding but well-observed test: different parameter sets can produce plausible spreading of the nourishment while disagreeing on local changes."
       },
       {
         "heading": "Methods",
-        "text": "The authors simulated the first 14 months of the Dutch Sand Engine with Delft3D. They varied five influential parameters across 1,024 simulations, rated the runs against morphological observations and used GLUE to estimate the spread in the predicted bed changes."
+        "text": "A Delft3D ensemble simulates the first 14 months of the Dutch mega-nourishment. The authors run 1,024 systematically chosen combinations of five parameters and use GLUE to weight simulations by agreement with morphological observations."
       },
       {
         "heading": "Results",
-        "text": "The runs broadly reproduced alongshore sediment redistribution, but differed most where the bed changed fastest, particularly around the spit. Parameter sets with similar overall performance could still produce quite different local bed levels, so one skill score did not describe uncertainty at all locations."
+        "text": "Suspended-sediment scaling and the wave-breaking index were among the most influential parameters. Runs with similar skill could still differ locally by amounts comparable to the 90% ensemble interval. A good overall score therefore does not identify a unique bed-level forecast."
       },
       {
         "heading": "Discussion",
-        "text": "The effects of parameters depend on one another, so tuning each one in isolation can hide combinations that fit equally well. The uncertainty pattern is specific to a well-surveyed nourishment and its wave forcing: the same balance should not be assumed for another beach or a longer period."
+        "text": "The spread reflects the chosen parameter ranges, model and observations. It was comparable in magnitude to uncertainty from interannual wave variation, so improving calibration alone would not eliminate the forecast spread."
       },
       {
         "heading": "Conclusions",
-        "text": "Prefer an ensemble of defensible calibrations to a single best fit when the decision depends on local bed changes. At this site, uncertainty from parameter choice and differences in wave forcing were of comparable magnitude, so neglecting either can give a misleading sense of precision."
+        "text": "Retain several credible parameter sets when local evolution matters for a decision. The finding is not that every medium-term application needs 1,024 runs, but that reliance on one optimum can hide consequential alternatives."
       }
     ]
   },
@@ -1093,23 +1093,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "ShoreShop2.0 asks how substantially different shoreline models perform against withheld records over timescales extending from storms to decades."
+        "text": "ShoreShop2.0 asks whether models can predict shoreline evolution over years and decades when observations for the test periods are withheld. It puts different model families through the same blind exercise, rather than comparing locally tuned studies."
       },
       {
-        "heading": "Methods",
-        "text": "Teams worked with an anonymised embayed beach and a shared set of shoreline, bathymetry, water-level and directional wave inputs. Five- and fifty-year holdouts allowed independent comparison along transects at the ends and in the central part of the beach."
-      },
-      {
-        "heading": "Results",
-        "text": "Several blind entries performed well at both horizons, while others changed rank substantially. The end transects had clearer, larger signals and generally proved easier to reproduce than the more irregular centre."
+        "heading": "Results: blind predictions",
+        "text": "Thirty-four groups submitted for an anonymised site later identified as Curl Curl, Australia. The best models achieved errors of roughly 10 m, near the accuracy of the satellite data. Individual models sometimes beat the ensemble; many underrepresented extreme positions, and no one entry won every task."
       },
       {
         "heading": "Discussion",
-        "text": "High-skill models included both data-driven and physics-informed hybrid approaches. The single embayment and accuracy limits of satellite-derived positions constrain the inference; good performance here is not a blanket recommendation for other sites."
+        "text": "Both data-driven and hybrid models ranked highly. The beach’s rotation and the different signals across transects matter for interpreting rankings. The benchmark does not establish skill at coasts with engineering or sediment-supply changes; there were no detailed process-based submissions to compare."
+      },
+      {
+        "heading": "Methods",
+        "text": "The shared forcing includes waves downscaled to the 10 m contour. Tide-corrected CoastSat shorelines and historical photogrammetry provide observations over different windows. Site checks found satellite-position RMSE below 7 m for transects 1–8 but up to 15 m at transect 9 near the headland."
       },
       {
         "heading": "Data and code",
-        "text": "The workshop archive makes the inputs, predictions and evaluation materials available so later models can be tested using the same splits."
+        "text": "The archived inputs and evaluation materials let new models repeat the benchmark. Distinguish blind submissions from later runs that had access to previously hidden shorelines."
       }
     ]
   },
@@ -1162,24 +1162,24 @@
     "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1562504/full",
     "sections": [
       {
-        "heading": "Introduction",
-        "text": "The study asks whether a learned surrogate can reproduce complex shoreline changes from a process model quickly enough for probabilistic forecasts."
+        "heading": "1. Introduction",
+        "text": "The study tests a fast surrogate for probabilistic shoreline prediction. The challenge is to retain planform changes such as spit growth that are difficult to represent as a single displacement at each location."
       },
       {
-        "heading": "Methodology",
-        "text": "ShorelineS generates one-year synthetic coastal evolution cases. The authors compare dense, convolutional, recurrent and convolutional-recurrent networks, using coordinate, image and gridded representations."
+        "heading": "2. Methodology",
+        "text": "ShorelineS produces synthetic one-year trajectories. The authors test dense, convolutional, recurrent and convolutional-recurrent networks, comparing coordinate, image and gridded representations. Training and evaluation targets come from the numerical model, not field observations."
       },
       {
-        "heading": "Results",
-        "text": "The gridded ConvLSTM most faithfully captured complex modelled features such as spits and enclosed water; simpler coordinate-based networks were more competitive for straightforward evolution."
+        "heading": "3. Results",
+        "text": "Simpler networks can reproduce uncomplicated movement. Gridded ConvLSTM can retain more complex features, including spits and enclosed water. Architecture choice also depends on representation artefacts, resolution and training cost, not just the raw error scores."
       },
       {
-        "heading": "Probabilistic application",
-        "text": "A selector interpolates between pre-trained directional models under sampled wave-direction sequences. For the 1,000-run comparison, the workflow reproduced the broad pattern of the numerical probability maps in roughly 5.5 hours versus 105 hours, with local disagreement."
+        "heading": "4. Probabilistic forecasting",
+        "text": "An adaptive selector combines pretrained directional models for sampled wave-direction sequences. For 1,000 runs, the surrogate took roughly 5.5 hours versus 105 hours for ShorelineS and recovered broad probability patterns, with some local differences."
       },
       {
-        "heading": "Discussion and conclusions",
-        "text": "The exercise demonstrates surrogate efficiency in a synthetic setting. The speed-up depends on the setup and hardware, and agreement with ShorelineS is not validation against field observations."
+        "heading": "5–6. Discussion and conclusions",
+        "text": "Fast inference trades against up-front training and dependence on the simulator’s behaviour. The measured speed-up depends on the hardware and setup; the study demonstrates emulation of wave-driven variability, not field-validated forecast probabilities."
       }
     ]
   },
