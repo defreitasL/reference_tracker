@@ -121,19 +121,23 @@
   },
   "10.1016/j.coastaleng.2017.04.005": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2017.04.005",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0378383916303234",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "When many parameter sets give acceptable coastal simulations, selecting parameters one at a time can conceal uncertainty and interactions."
+        "heading": "Question addressed",
+        "text": "A single best-fit parameter set can hide the fact that different parameter combinations produce similarly credible coastal change. The authors ask whether a systematic calibration can improve XBeach predictions while showing how much of their spread is attributable to parameter choices."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The study applies Generalised Likelihood Uncertainty Estimation (GLUE) to XBeach. Multiple plausible parameter combinations are run and evaluated against measured dune response rather than improving one trial run by hand."
+        "heading": "Method reported",
+        "text": "The case study applies Generalized Likelihood Uncertainty Estimation (GLUE) and contrasts it with trial-and-error tuning one parameter at a time. The distinction is that GLUE considers an ensemble of plausible responses, rather than taking one calibrated simulation as the whole prediction."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "GLUE costs far more computation than one-at-a-time trials, but in this case improved predictive skill and revealed sensitivities that depended on the dune-impact regime. It provides uncertainty estimates for the modelled case, not a set of universally optimal values."
+        "heading": "Findings reported",
+        "text": "The authors report better predictive skill and a clearer picture of parameter sensitivity. They distinguish performance by dune impact process and show how the ensemble can be used to characterise parameter-induced uncertainty."
+      },
+      {
+        "heading": "Limits of this guide",
+        "text": "The abstract identifies a substantial computational trade-off: the ensemble costs orders of magnitude more than manual tuning. The reported uncertainty concerns model parameters, not a complete budget for forcing, observations and model structure."
       }
     ]
   },
@@ -290,20 +294,28 @@
     ]
   },
   "10.1016/j.earscirev.2016.07.011": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.earscirev.2016.07.011",
+    "scope": "full-text",
+    "source": "https://ris.utwente.nl/ws/files/6963841/1-s2.0-S0012825216301969-main.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Which changes must be considered when estimating the local impact of climate change on an open sandy coast?"
+        "heading": "1. Introduction",
+        "text": "The review focuses on physical impacts on open sandy coasts at the scale of local decisions, typically under 10 km. It explains why global or regional assessments cannot directly substitute for a site-specific hazard estimate."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The review organises first-order responses to changes in sea level, waves, surge and river flow, and identifies the modelling steps and evidence gaps that affect local impact assessments."
+        "heading": "2. Physical impacts",
+        "text": "Sea-level rise, changes in average waves, storms and surge, and river discharge act on different timescales. The paper separates event-scale erosion and flooding from beach realignment and chronic recession. Where an inlet interrupts the shore, the adjoining basin can draw sand from the coastal sediment budget."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "It recommends a consistent modelling framework and distinguishes tools that can support near-term assessments from improvements still needed. It is guidance for selecting methods, not a local retreat model or a set of universal erosion rates."
+        "heading": "3. Local assessment framework",
+        "text": "Run multiple emissions scenarios through global and regional climate models, then convert the downscaled output into coastal forcing. Check the forcing and impact models against present-day observations before projecting future effects. Propagate uncertainty through the chain rather than using a single trajectory."
+      },
+      {
+        "heading": "4. Available models",
+        "text": "Choose the method by process: inundation needs water levels, runup and topography; storm erosion needs a calibrated profile model; longer-term recession depends on sediment-budget and shoreline processes. At inlet-interrupted shores, a profile-retreat rule alone misses exchange with the basin."
+      },
+      {
+        "heading": "5. Next steps",
+        "text": "The review calls for models that link processes across timescales and for practical ensemble methods. Standalone models can support a first assessment but omit some cross-scale feedbacks. When area-wide morphodynamic simulations make brute-force Monte Carlo impractical, the author suggests more efficient sampling."
       }
     ]
   },
@@ -389,19 +401,23 @@
   },
   "10.1016/j.marpol.2016.01.023": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.marpol.2016.01.023",
+    "source": "https://west.stanford.edu/works/utility-surfers-wave-knowledge-coastal-management",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "A coastal decision can affect where and how waves break even when generic wave observations do not cover the spot. What can experienced surfers contribute?"
+        "heading": "Question addressed",
+        "text": "Surf breaks are coastal resources, but observations made by people who repeatedly surf them may not be represented in management decisions. Reineman asks what surfers know about those waves and how that knowledge might inform decisions affecting a break."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The study used a first online survey to document wave knowledge and invited experienced respondents back to provide more focused information about specific spots."
+        "heading": "Method reported",
+        "text": "Two surveys involved more than a thousand California surfers. The follow-up targeted respondents who reported substantial experience at particular breaks, giving the study a way to examine knowledge tied to a place rather than asking only about surfing in general."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The results support using place-specific knowledge to identify valued wave conditions and guide further investigation. It complements field measurements and modelling rather than substituting for them, especially where a project requires predicting changes in bathymetry or waves."
+        "heading": "Findings reported",
+        "text": "The paper develops the concept of wave knowledge: familiarity with changing local conditions that informs where and when surfers choose to go. The proposed management use is to bring those observations into assessments of coastal decisions that could affect surfable waves."
+      },
+      {
+        "heading": "Limits of this guide",
+        "text": "This account uses the published abstract and Stanford research summary. The evidence comes from survey responses in California, not an instrument-based validation of surfers’ forecasts or a universal measure of wave quality."
       }
     ]
   },
