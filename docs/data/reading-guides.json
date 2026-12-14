@@ -589,23 +589,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "An ensemble of model parameters driven with one prescribed wave sequence cannot represent variability in future storm timing and ordering. The authors distinguish this forcing-related contribution from uncertainty in estimates and model noise."
+        "text": "Varying model parameters while giving every ensemble member the same future wave series cannot represent uncertainty about when storms occur or how they cluster. The paper distinguishes this forcing contribution from the spread associated with model parameters and prescribed noise."
       },
       {
         "heading": "Methods",
-        "text": "The shoreline model uses an ensemble Kalman filter for assimilation and stochastic wave realisations for projections. Idealised forcing–damping–noise systems give analytical tests against simulated ensemble variance."
+        "text": "The authors use an ensemble Kalman filter to assimilate shoreline observations at Tairua, New Zealand. They model alongshore-averaged position with a modified Yates cross-shore equilibrium formulation. After calibration and validation, they compare projections with one shared wave history against projections with a separate stochastic wave history for each member."
       },
       {
         "heading": "Results",
-        "text": "At Tairua, ensemble forcing produced roughly 2.5 times the shoreline-position variance of the uniform-forcing projection. The modelled variance depends on the forcing’s temporal dependence, not simply its distribution of individual wave heights."
+        "text": "During projection, the ensemble with different wave histories produced roughly 2.5 times the shoreline-position variance of the shared-forcing ensemble. This ratio describes variance, not confidence-band width. The projection begins in 2017, when observations are unavailable for testing interval coverage."
       },
       {
         "heading": "Discussion",
-        "text": "The analytical uncertainty approached a plateau for the examined damped Yates-type forms, but the same result did not carry over to ShoreFor."
+        "text": "The idealised analysis explains why storm sequencing matters: correlated forcing can build up shoreline anomalies before equilibrium damping removes them. In the Yates-type examples the variance tends towards a plateau. The paper does not find the same behaviour for ShoreFor."
       },
       {
-        "heading": "Conclusions",
-        "text": "Propagate different plausible wave histories explicitly. The 2.5 factor is a case result, not a transferable correction for arbitrary beaches."
+        "heading": "Conclusions and appendix",
+        "text": "For probabilistic projections, retain separate, plausible wave sequences as well as parameter and model-noise spread. The appendix shows how forcing, damping and additive noise affect variance under different process assumptions. Neither the 2.5 ratio nor the plateau is a general correction for other sites or models."
       }
     ]
   },
@@ -685,23 +685,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "The first paper develops measurements of how individual waves change shape at breaking onset, which bulk wave statistics generally do not resolve."
+        "text": "Matching wave heights across the surf zone does not guarantee that a model starts individual breakers in the right place. This paper develops a way to observe the onset, geometry and type of breaking together."
       },
       {
-        "heading": "Field setup and methods",
-        "text": "A scanning lidar and two thermal cameras monitored the surf zone at Duck, North Carolina. A peak tracker tied cross-shore wave geometry to candidate breakers from infrared imagery, which were visually reviewed and classified."
+        "heading": "Field experiment",
+        "text": "At Duck, North Carolina, a cross-shore scanning lidar measured surface profiles. Two thermal cameras supplied a broad view to flag candidate waves and a close view to inspect onset. The mobile setup kept onset in view as conditions changed, requiring correction for the changing instrument position."
       },
       {
-        "heading": "Results",
-        "text": "More than 4,200 waves were tracked, with 413 spilling and 111 plunging breakers classified. Tracking multiple positions through time stabilised noisy point-to-point estimates of wave speed."
+        "heading": "Methods",
+        "text": "The tracker follows each crest across successive profiles. It pairs the spatial crest with a trough from a time series when the trough lies outside the scanned line. Thermal images distinguish first foam at a spilling crest from the overturning lip of a plunging wave. Events with onset outside the close view were left untyped."
       },
       {
-        "heading": "Discussion",
-        "text": "The sensor combination estimates active foam coverage along the front face. Plunging events showed more extensive coverage around onset than spilling events; fixed foam coverage assumptions may bias dissipation estimates."
+        "heading": "Results and discussion",
+        "text": "Of 4,290 waves, 413 were classified as spilling and 111 as plunging; another 1,139 broke but could not be typed. Smoothing crest trajectories reduced noise in celerity estimates. Linear fits to the upper face gave median slopes of about 12° for spilling and 16° for plunging, but a curved fit can better represent a steepening lip."
       },
       {
         "heading": "Conclusions",
-        "text": "The workflow and archived data support phase-resolving model checks. The paper does not directly measure the volume of entrained air or establish a universal roller parameter."
+        "text": "Plunging waves showed more extensive active foam at onset, so a fixed fraction can misrepresent early dissipation. The observations did not resolve the entire transition to a steady bore or the volume of entrained air."
       }
     ]
   },
@@ -711,23 +711,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "The companion study asks what distinguishes a wave nearing the start of breaking from a non-breaker, and a spilling breaker from a plunging one."
+        "text": "The companion paper tests rules for identifying onset and breaker type. When a model starts dissipating wave energy too early or too late, it shifts where the energy is lost across the surf zone."
       },
       {
         "heading": "Methods",
-        "text": "Lidar and infrared classifications were combined with local depth estimates to compare wave-face slope and height-to-depth ratio on individual wave tracks around the measured breakpoint."
+        "text": "The authors combine the lidar and infrared wave tracks from Duck with local water depth. They track crest-to-trough height divided by depth and the steepest fitted part of the front face, aligning events on the observed breakpoint rather than comparing them at a fixed cross-shore position."
       },
       {
         "heading": "Results",
-        "text": "Plunging breakers reached higher height-to-depth ratios and steeper faces than spilling breakers. For classifying onset, a 20° face-slope rule performed about as well as a joint criterion and outperformed a single depth-ratio threshold in this dataset. A joint criterion performed best for identifying plunging."
+        "text": "Near onset, plunging breakers reached a height-to-depth ratio about 15% higher than spilling breakers and face angles 18–36% steeper. For distinguishing breaking from non-breaking, a 20° face-angle threshold performed about as well as a joint criterion and better than a single depth-ratio threshold. The joint criterion worked best for identifying plunging."
       },
       {
         "heading": "Discussion",
-        "text": "A universal depth-ratio threshold can place dissipation too early or too late when breaker types vary; the conventional Miche limit missed many measured events."
+        "text": "A single depth-ratio threshold can place spilling events too far shoreward while locating plunging events more accurately. The conventional Miche limit correctly ruled out almost all non-breakers but missed many observed breakers. A rule can look accurate for abundant non-breaking waves and still miss the events of interest."
       },
       {
-        "heading": "Conclusions",
-        "text": "These are field constraints for model parameterisation and evaluation. The numerical thresholds come from the Duck conditions and should not be assumed valid for every beach or reef."
+        "heading": "Conclusions and limits",
+        "text": "Treat these values as field benchmarks for the Duck conditions, rather than constants for all bathymetries. Front-face slope is measured in the cross-shore profile: it is not the plan-view peel angle used in surfability studies."
       }
     ]
   },
