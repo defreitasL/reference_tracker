@@ -1088,24 +1088,28 @@
     "source": "https://www.mdpi.com/2071-1050/14/14/8496",
     "sections": [
       {
-        "heading": "Introduction and literature review",
-        "text": "An offshore wave climatology cannot by itself tell surf schools when conditions suit beginners or when destinations can offer other sports. The paper frames surf climatology as a climate service designed with the people who will use it."
+        "heading": "1. Introduction",
+        "text": "Somo is the test case for a local climate service: the question is when the coast offers usable conditions, and for whom, rather than whether it is generally a surfing destination."
       },
       {
-        "heading": "Study area, data and methods",
-        "text": "The team worked with the surfing community to turn wind and wave conditions into indicators for surf days, skill levels, alternative activities, and hazards for surfers and swimmers. They demonstrated the approach at Somo, Cantabria, downscaling 30 years of wave data to a 100 m grid."
+        "heading": "2. Literature review",
+        "text": "Previous indicators focused on either tourism weather or wave potential. The authors make the case for linking local sea conditions to skill levels and management needs, including safety."
       },
       {
-        "heading": "Results",
-        "text": "Somo averaged about 230 potential surf days a year, but not for the same people year-round. Beginner conditions peaked in summer (around 18 days in July), while advanced conditions were more frequent in winter (around 15 days in January). Hazard indicators also varied seasonally."
+        "heading": "3. Study area, data and methods",
+        "text": "A global wave hindcast feeds regional SWAN simulations and local downscaling to roughly 100 m. Daylight wave height, period and wind are screened with activity-specific thresholds. Fractions of qualifying hours become equivalent days, not counts of dates with at least one usable hour."
       },
       {
-        "heading": "Discussion",
-        "text": "A single annual total misses information that matters to surf schools, tourism managers and lifeguards. For instance, the months with more challenging surf do not necessarily suit beginners or swimmers, even when the destination remains active."
+        "heading": "4. Results",
+        "text": "For 1985–2015, the authors estimate 229.5 surf-day equivalents per year. Beginners peak in July; advanced surfers in January. Wave SUP and wind sports offer different seasonal windows. The trend tests found no significant changes in the indices."
       },
       {
-        "heading": "Conclusions and perspectives",
-        "text": "The indicator framework can inform planning at other sandy beaches, with local thresholds and enough spatial detail. Point breaks and estuaries may require different wave-propagation methods, and establishing a climatology does not validate a day-to-day forecast."
+        "heading": "5. Discussion",
+        "text": "A year-round destination still needs seasonal programming: a winter swell can benefit experienced surfers while making swimming less suitable."
+      },
+      {
+        "heading": "6. Conclusions and perspectives",
+        "text": "The indicator framework can travel to other beaches, but thresholds and propagation models need local adaptation. Evaluating a historical climatology does not validate live forecasts."
       }
     ]
   }
