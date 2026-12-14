@@ -5,23 +5,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "The NAO explains much of the northern Atlantic winter wave signal, but a complementary index is needed to represent energetic winters farther south along the European coast."
+        "text": "The North Atlantic Oscillation helps explain winter waves in northern Europe, but is a weaker description of energetic winters farther south. The authors seek an index tuned to coastal wave variability from Portugal to the UK rather than to basin-scale atmospheric variance."
       },
       {
-        "heading": "Methods",
-        "text": "The authors search a 66-year weather and wave hindcast for a pressure gradient associated with coastal winter wave height. The resulting WEPA is a normalised sea-level pressure difference between Valentia, Ireland, and Santa Cruz de Tenerife."
+        "heading": "Data and methods",
+        "text": "The team uses 66 years of weather and wave hindcast to compare normalised winter sea-level pressure differences between candidate station pairs. The selected index, WEPA, uses Valentia in Ireland and Santa Cruz de Tenerife. Its purpose is to explain winter mean and extreme wave conditions, not day-to-day storm timing."
       },
       {
         "heading": "Results",
-        "text": "South of about 52°N, the index explained 40–90% of observed winter mean significant-wave-height variability at the studied locations. It captured the exceptional 2013–14 winter and complemented rather than duplicated the more northern NAO relationship."
+        "text": "At the study locations south of about 52°N, WEPA accounted for roughly 40–90% of variability in winter mean significant wave height. It picked up the exceptional winter of 2013–14 more clearly than the other tested indices. The NAO remained informative farther north, so the two indices are complementary."
       },
       {
         "heading": "Discussion",
-        "text": "Positive WEPA reflects a circulation pattern favouring stronger west-to-southwesterly winds and storm trajectories that send energetic waves towards western Europe. Some other pressure pairings work better at individual locations."
+        "text": "A positive index corresponds to a stronger, more southerly pressure gradient that steers energetic storms and waves towards western Europe. Some station pairs are better for individual locations; a regional index deliberately trades local optimality for broad explanatory power."
       },
       {
-        "heading": "Conclusions",
-        "text": "The reproducible index is useful for diagnosing historical winter forcing, but local impacts also depend on exposure and morphology; the paper does not establish a universal beach-response predictor."
+        "heading": "Implications",
+        "text": "WEPA can help interpret why some winters deliver much more wave energy than others. Turning that signal into a prediction of beach erosion or surf conditions still requires local exposure, morphology and nearshore transformation."
       }
     ]
   },
@@ -537,23 +537,23 @@
     "sections": [
       {
         "heading": "Introduction and observations",
-        "text": "Repeated California beach surveys and incident waves show seasonal shoreline retreat and recovery, but the same forcing does not always produce the same movement because starting beach state matters."
+        "text": "Repeated Southern California surveys show winter retreat, summer recovery and shorter departures from that seasonal pattern. The model asks why an energetic wave does not produce the same shoreline response at all times: the starting shoreline position matters."
       },
       {
         "heading": "Equilibrium formulation",
-        "text": "The model compares incident wave energy with a shoreline-position-dependent equilibrium energy and uses distinct coefficients for erosion and accretion. It is a cross-shore change model, not an explicit alongshore sediment budget."
+        "text": "The model sets an equilibrium wave energy for each shoreline position. Incident energy above that value drives erosion and energy below it drives accretion; separate response coefficients allow the two processes to act at different rates. This is a reduced cross-shore model, not an explicit alongshore sediment budget."
       },
       {
-        "heading": "Results",
-        "text": "The model reproduces seasonal change at Torrey Pines and nearby Cardiff and Camp Pendleton. At one Torrey Pines section, two years used for tuning gave 2.8 m RMSE and the subsequent three-year prediction with observed waves gave 4.7 m RMSE."
+        "heading": "Calibration and prediction",
+        "text": "At the central Torrey Pines example, the model had 2.8 m RMSE over two tuning years and 4.7 m RMSE over three later years forced with observed waves. Tests at Cardiff and Camp Pendleton show how the formulation handles other Southern California sites. The later-period test is a prediction conditional on wave inputs, not evidence that the waves themselves were forecast."
       },
       {
         "heading": "Discussion",
-        "text": "Model estimates were more sensitive to the erosion coefficient than the accretion coefficient in this case. Calibration needs contrasting seasonal conditions; some unusual events, including strong September 2008 accretion, were not captured."
+        "text": "The fit was more sensitive to the erosion coefficient than the accretion coefficient in this case. Contrasting erosion and recovery conditions help constrain the model. An unusually strong September 2008 advance was not captured, illustrating what a good seasonal fit can miss."
       },
       {
-        "heading": "Application",
-        "text": "Use it as a clearly specified baseline for forced cross-shore change, and test its parameters on withheld observations. A fitted shoreline response does not demonstrate a complete coastal model."
+        "heading": "Implications",
+        "text": "Use the model as a transparent baseline for forced cross-shore change. Reassess parameters and event-scale errors on withheld observations before using it where alongshore redistribution or unusual recovery episodes may matter."
       }
     ]
   },

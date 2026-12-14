@@ -71,6 +71,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/wrcr.20437"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/wrcr.20437",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A uniform prior over model parameters can give very uneven weight to model outputs. In a data-scarce problem that imbalance may dominate useful but uncertain observations. The paper shows how to diagnose this on hydrological response signatures rather than considering the parameters in isolation."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors simulate the response signatures induced by uniform parameter sampling, then reweight the parameter distribution so that the chosen signature has a flat marginal prior over the modelled range. They compare the two priors using regionalised signatures as uncertain observations. A leave-one-out analysis treats each of 84 catchments in turn as ungauged."
+        },
+        {
+          "heading": "Results",
+          "text": "For the example catchment in Maine, uniform parameter sampling produced skewed response priors that could conflict with the regional likelihood, notably for runoff ratio and streamflow elasticity. Across catchments, transforming the prior improved agreement between predicted distributions and observations overall, though skill varied by signature."
+        },
+        {
+          "heading": "Discussion and conclusions",
+          "text": "The five signatures were evaluated individually rather than imposing a joint prior across them. What counts as weak prior information depends on the output of interest; a prior that looks neutral in parameter space may not be neutral for peak flows, water balance or another target. The analogous shoreline check would be to simulate what a proposed parameter prior implies for observable shoreline behaviour."
+        }
+      ]
     }
   },
   {

@@ -337,8 +337,20 @@ async function setup() {
   if (mode==='methods') return;
   try {
     if (mode==='personal' || mode==='personal-topic') {
-      const personal = await load('my-citations.json');
+      const [personal, guides, ranked] = await Promise.all([
+        load('my-citations.json'),
+        load('reading-guides.json').catch(()=>({})),
+        load('papers.json').catch(()=>[]),
+      ]);
       if (!Array.isArray(personal)) throw Error('Unexpected bibliography data');
+      if (guides && typeof guides === 'object' && !Array.isArray(guides)) readingGuides = guides;
+      if (Array.isArray(ranked)) {
+        for (const paper of ranked) {
+          if (hasDoi(paper?.doi) && paper.readingGuide) {
+            readingGuides[paper.doi.toLowerCase()] = paper.readingGuide;
+          }
+        }
+      }
       renderPapers(personal.filter(isPersonal),true);
       return;
     }
