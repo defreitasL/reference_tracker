@@ -708,20 +708,20 @@
       "source": "https://www.tandfonline.com/doi/full/10.1080/21664250.2026.2732511",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "The authors ask whether a general image-segmentation model can extract a useful coastal waterline when waves, swash and image clutter make single frames hard to interpret."
+          "heading": "1. Introduction",
+          "text": "At Kuta Beach, foam, glint and objects on the sand can make a correct waterline hard to distinguish from an edge in a single frame. The study tests whether foundation segmentation models can supply a stable signal for estimating total water level."
         },
         {
-          "heading": "Methods",
-          "text": "They use fixed-camera records at Kuta Beach, Bali, and compare segmentation variants at one cross-shore transect. SAM2_T works on temporally arranged imagery to estimate a representative waterline and derive total water level."
+          "heading": "2. Methods",
+          "text": "A rectified fixed camera produced 90-second clips at hourly daylight intervals. The analysis uses four months of observations and one cross-shore transect. It compares edge detection and segmentation methods, including SAM2 applied to a static space–time image versus sequential video tracking. Manually traced boundaries test shoreline extraction."
         },
         {
-          "heading": "Results",
-          "text": "Temporal stacking produced more stable waterlines than the tested baselines. Offshore significant wave height and tide explained much of the derived water-level signal, with a combined regression R² of 0.88 and a residual RMSE of 0.24 m."
+          "heading": "3. Results and discussion",
+          "text": "The static timestack approach follows coherent swash patterns more consistently when individual frames are noisy. Regressing the derived total water level against tide and offshore wave height yields R² of 0.88 and a residual RMSE of 0.24 m. These are regression diagnostics, not the positional error of the detected shoreline."
         },
         {
-          "heading": "Discussion",
-          "text": "Those statistics describe a regression on derived water level, not the positional accuracy of the detected shoreline. Validation on multiple transects and beaches would be necessary before treating the approach as a general monitoring product."
+          "heading": "4. Conclusion",
+          "text": "Processing a segment took under a second in the reported workflow. Residual changes can flag slower environmental shifts worth investigating, but the single cross-shore line does not establish model transferability or prove a morphological cause."
         }
       ]
     },
@@ -1304,20 +1304,20 @@
       "source": "https://www.sciencedirect.com/science/article/pii/S0272771426000788",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "Single-date imagery can entangle persistent land change with tides, storms or temporary changes in image contrast. The study aims to make comparisons over a common interval."
+          "heading": "1. Introduction",
+          "text": "A shoreline drawn from one satellite image can shift with water level or imagery conditions even if the coast has not moved. This study targets persistent multi-year erosion and deposition rather than individual observed waterlines."
         },
         {
-          "heading": "Methods",
-          "text": "Pixel-level NDWI series from roughly 3 m PlanetScope imagery are fitted and extrapolated to common start and end dates. The maps are compared with surveys at eight U.S. National Park Service sites and examined at four other sites."
+          "heading": "2. Data and methods",
+          "text": "The pipeline fits each pixel's Normalized Difference Water Index through time using dense PlanetScope imagery. From the fitted values it delineates shorelines at common start and end dates, rather than subtracting two chosen scenes. Eight U.S. National Park Service sites have survey references, while four further sites test application without field benchmarks."
         },
         {
-          "heading": "Results",
-          "text": "For 2017–2021, spatial patterns generally agreed with the surveyed benchmarks and the estimated areas of change were within about ±20% of the field comparisons."
+          "heading": "3. Results",
+          "text": "For 2017–2021, spatial patterns generally agree with surveys, and the estimated change areas are within about ±20% of the field benchmarks. The study flags weak detection of subtle lateral changes and misclassification where vegetation floods periodically."
         },
         {
-          "heading": "Discussion",
-          "text": "Subtle changes below the pixel scale and periodic vegetation inundation can be missed or misclassified. This is a screening method for multi-year change rather than a way to resolve individual storms."
+          "heading": "4. Discussion and conclusion",
+          "text": "This is a way to screen broad reaches and target field surveys, not to recover storm response or metre-scale movement. The imagery is commercial, with a full annual record only from 2017, and the latitude-based water threshold may need adjustment in new settings."
         }
       ]
     },
