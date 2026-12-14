@@ -349,23 +349,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "CoastSat makes it practical to extract dated shoreline records from Landsat and Sentinel imagery without downloading and manually processing full satellite scenes."
+        "text": "CoastSat turns historical Landsat and Sentinel imagery into dated shoreline vectors that can be used to investigate beach change. It targets sandy land–water interfaces, not every possible shoreline indicator, and uses Google Earth Engine to retrieve the area of interest rather than whole scenes."
       },
       {
         "heading": "Methods",
-        "text": "Google Earth Engine supplies cropped multispectral imagery. Cloud masking and image enhancement precede classification, then a subpixel contour is traced around the sandy land–water interface and intersected with shore-normal transects."
+        "text": "A pixel classifier separates sand, water, whitewater and other land. An adaptive threshold on a water index is then fitted near the sand–water boundary while excluding whitewater and unrelated land pixels. The resulting subpixel contour is intersected with transects to produce cross-shore position series."
       },
       {
-        "heading": "Results and discussion",
-        "text": "At Narrabeen–Collaroy, 502 satellite shorelines spanning 1987–2018 yielded a tidally corrected transect series with 7.2 m RMSE and R² of 0.80 against field observations. It resolved both seasonal change and a major erosion event."
+        "heading": "Post-processing",
+        "text": "The workflow lets users inspect and reject poor contours and keeps the original observation times. Moving a raw waterline to a reference elevation requires water-level information and a local beach-face slope; contouring below pixel spacing does not by itself remove tidal or runup bias."
       },
       {
-        "heading": "Practical guidance",
-        "text": "Extractions can be visually accepted or rejected and exported with their image timestamps. Water-level and beach-face slope corrections depend on the site; a raw satellite waterline is not a fixed-elevation datum."
+        "heading": "Validation",
+        "text": "At Narrabeen–Collaroy, 502 satellite shorelines spanning 1987–2018 supported a transect-scale comparison with field surveys. The tidally corrected series had 7.2 m RMSE and R² of 0.80 and captured seasonal variability and a major erosion event. This accuracy is a case result, not a guarantee for every mission or beach."
       },
       {
         "heading": "Conclusions",
-        "text": "The toolkit supports reproducible long records from public imagery. The showcased error is a validation result at one site, not a guarantee under different tides, beach slopes or image quality."
+        "text": "The reproducible workflow can extend observations where surveys are sparse. Check foam, clouds, image alignment and the tidal correction before attributing metre-scale differences to erosion or weighting satellite and field observations equally in a calibration."
       }
     ]
   },
@@ -881,27 +881,23 @@
   },
   "10.1038/s41467-018-08066-0": {
     "scope": "full-text",
-    "source": "https://www.nature.com/articles/s41467-018-08066-0.pdf",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6331560/",
     "sections": [
       {
         "heading": "Introduction",
-        "text": "Wave power combines the energy and propagation properties of waves, offering an alternative to height alone when asking whether the ocean wave climate has changed."
+        "text": "The paper asks whether the amount of energy transported by ocean waves has increased as the ocean warms. Wave power depends on both wave height and period: the same height can carry different energy fluxes if the period changes."
       },
       {
         "heading": "Methods",
-        "text": "The authors estimate wave power from wave reconstructions, examine satellite-era consistency and compare basin-scale and global variations with sea surface temperature, including seasonal and lagged relationships."
+        "text": "The authors calculate wave power from reconstructed offshore wave conditions, compare global and basin-scale series and examine their relationship to sea surface temperature. They check serial dependence in the trend analysis because successive years are not necessarily independent, and compare the reconstruction with satellite-era information."
       },
       {
         "heading": "Results",
-        "text": "The reported global mean trend over 1948–2008 was an increase of about 0.41% per year, with marked basin contrasts and stronger increases in much of the Southern Ocean. Some northern sectors had weak or negative changes."
+        "text": "The historical reconstruction indicates a global rise of about 0.4% per year over 1948–2008. The signal differs across basins: stronger increases occur in much of the Southern Ocean, while some northern regions show little increase or a decrease. Relationships with temperature also depend on region and season."
       },
       {
         "heading": "Discussion",
-        "text": "The authors interpret relationships with ocean warming in terms of atmosphere–ocean energy exchange and regional circulation patterns. Those associations and proposed drivers are distinct from a resolved attribution of every regional trend."
-      },
-      {
-        "heading": "Application",
-        "text": "Use the paper to motivate offshore wave-energy trend analysis, not to apply a uniform percentage increase at a local surf break; transformation, exposure and shore geometry still matter."
+        "text": "The authors link warming and wave power through changes in winds and atmospheric circulation. This is a physical interpretation of observed and reconstructed associations, not a local attribution for each coastline. The result motivates testing changes in wave energy and period as well as height in coastal models; it is not a scaling factor for conditions at a specific break."
       }
     ]
   },
@@ -989,23 +985,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "The study builds a consistent global baseline for where sandy beaches occur and which stretches advance or retreat over several decades."
+        "text": "This study estimates how much of the ice-free coast is sandy and how those detected beaches changed over three decades. It first maps beach type and then measures trends on the stretches classified as sandy; the erosion percentages do not describe all coastlines."
       },
       {
         "heading": "Methods",
-        "text": "A satellite-image classifier identifies sandy coasts, including beaches with gravel, and the shoreline algorithm tracks change from annual composites of Landsat imagery over 1984–2016 at nominal 500 m alongshore spacing."
+        "text": "A supervised classifier identifies sandy stretches from a cloud-free 2016 image composite. An automated waterline detector uses annual Landsat composites for 1984–2016, with trend transects spaced about 500 m apart. Multi-site field comparisons test the method but do not validate every location in the global map."
       },
       {
         "heading": "Results",
-        "text": "About 31% of ice-free shorelines were classified as sandy. Around 24% of those sandy shorelines eroded faster than 0.5 m per year over the study period; many other segments were stable or advancing."
+        "text": "The classifier mapped 31% of ice-free shoreline as sandy. Of the sandy shoreline studied, 24% retreated faster than 0.5 m per year, 28% advanced beyond the corresponding threshold and 48% were classed as stable. Stable here refers to a long-term rate band, not an absence of seasonal change."
       },
       {
-        "heading": "Case examples",
-        "text": "The authors use maps and time series to highlight signals associated with interventions such as port structures or sediment bypassing, as well as natural change. Temporal alignment does not identify the cause of every mapped trend."
+        "heading": "Regional examples",
+        "text": "Local examples use mapped trends and time series to show patterns consistent with changes near structures or sediment management. The global analysis identifies where trends occur; it does not determine the cause at every beach."
       },
       {
         "heading": "Outlook",
-        "text": "The dataset is suited to screening long-term patterns, not diagnosing individual storm impacts or resolving every small beach. A local assessment should also consider the imagery and classification limits and consult independent site records."
+        "text": "The product is useful for screening where to investigate sustained retreat or advance. Annual compositing and transect spacing make it unsuitable for reconstructing storm-by-storm erosion or resolving small adjacent beaches; use local profiles, imagery and intervention histories for those questions."
       }
     ]
   },
