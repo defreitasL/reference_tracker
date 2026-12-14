@@ -15,19 +15,23 @@
     "publishedAt": "2026-12-09",
     "readingGuide": {
       "scope": "abstract",
-      "source": "https://doi.org/10.1029/2026JC024688",
+      "source": "https://api.crossref.org/works/10.1029/2026JC024688",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "The paper asks how the direction of breaking propagation and the distribution of energy loss are related in a directional wave field."
+          "heading": "Question addressed",
+          "text": "The paper separates two angular distributions that are easy to conflate: where a crest travels as it starts breaking, and in which directions breaking removes energy from a modeled sea state."
         },
         {
-          "heading": "Approach",
-          "text": "A phase-resolving model of fully nonlinear three-dimensional potential waves tests narrow and broad directional JONSWAP spectra. It distinguishes propagation at breaking onset from the distribution of dissipation over longer simulations."
+          "heading": "Model design reported",
+          "text": "A phase-resolving, fully nonlinear 3D potential-flow model is forced with JONSWAP spectra spanning narrow and broad directional spreading. The authors compare crest behavior at the onset of breaking with longer integrations used to estimate dissipation."
         },
         {
-          "heading": "Findings",
-          "text": "Wave steepness and directional spreading both affected the directionality of breaking propagation and energy dissipation. The resulting parameterisations describe the simulated deep-water sea states, not how a wave peels on a surf break."
+          "heading": "Findings reported",
+          "text": "Both steepness and directional spreading significantly influence the angular distributions. The authors fit parameterizations for the modeled deep-water sea states, rather than assuming an angular distribution fixed across all conditions."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract does not give the coefficients, goodness of fit or independently observed skill. The modeled regime is open-ocean deep water, so this is not evidence that the same relationships recover breaking geometry or peel angle over a reef or sandbar."
         }
       ]
     },
@@ -567,20 +571,28 @@
       "source": "https://repository.library.noaa.gov/view/noaa/77992/noaa_77992_DS1.pdf",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "The study asks not just how much dune sediment returns after storms, but which parts of the foredune recover first and why adjacent stretches follow different paths."
+          "heading": "1. Introduction",
+          "text": "Volume alone cannot tell whether a dune has rebuilt its toe, grown at the crest or shifted sideways. The paper treats recovery as a sequence of profile changes."
         },
         {
-          "heading": "Methods",
-          "text": "Eight UAV surveys from 2022–2025 on Jekyll Island, Georgia, span six major tropical storms. Repeat photogrammetry and common profile metrics track scarp development and the changing geometry of the toe, face and crest."
+          "heading": "2. Study area",
+          "text": "The monitored Jekyll Island reach includes relatively low ridges, taller dunes near boardwalks and steep exposed faces. Their different backshore widths and morphology give storms and winds different starting conditions."
         },
         {
-          "heading": "Results",
-          "text": "Storms cut scarps and lowered the dune face. Recovery typically started with deposition at the toe and lower face before ramps developed. Flatter poststorm faces gained sediment faster than steep scarps, and recovery varied substantially alongshore."
+          "heading": "3. Methods",
+          "text": "Five drone-photogrammetry and three RTK-GNSS survey epochs provide comparable topography. The authors use profile metrics and a hierarchical decision rule to identify erosion and rebuilding states along 135 transects."
         },
         {
-          "heading": "Discussion",
-          "text": "The direction of wind relative to the dune and the starting profile affect which pathways are available. The measurements provide a way to diagnose local recovery, not a universal recovery time to transfer to other storm or wind climates."
+          "heading": "4. Results",
+          "text": "Storms lowered and scarped the seaward face. Rebuilding involved toe infilling, lower-face thickening and eventual ramps. Widening accompanied elevation gains; isolated crest growth was not the main source of recovered volume."
+        },
+        {
+          "heading": "5. Discussion",
+          "text": "Flatter initial profiles retained sand more efficiently. Recovery and persistent damage formed shifting alongshore patches, with some apparent influence from boardwalks and from winds that reinforced or countered seasonal migration."
+        },
+        {
+          "heading": "6. Conclusion",
+          "text": "By August 2025 the observed reach had recovered about 88% of the deficit from the June–November 2024 storm period. That local volume recovery does not mean every transect or protective profile recovered equally."
         }
       ]
     },
@@ -1461,20 +1473,28 @@
       "Analytical, laboratory and field benchmarks test wave–current interaction, transport rates and changes in bed levels. The open implementation is a framework for site validation, not evidence that one configuration is suitable for every morphology or timescale."
     ],
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://www.sciencedirect.com/science/article/pii/S0378383925002200",
+      "scope": "full-text",
+      "source": "https://repository.tudelft.nl/record/uuid%3Ae4218a16-ef0e-4d73-bad8-9e276e6eb3de",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "Can a flexible coastal grid represent flows and bed evolution from the storm scale to long-duration applications without treating all areas at one resolution?"
+          "heading": "1. Introduction",
+          "text": "The challenge is to retain local processes such as storm erosion and inlet breaching without imposing the finest grid everywhere. The paper extends Delft3D-FM to use the same flexible mesh for three-dimensional flow and sediment-driven bed change."
         },
         {
-          "heading": "Approach",
-          "text": "The model couples short-wave-averaged three-dimensional flow with wave and roller forcing, and evolves bed composition for multiple sediment fractions. It builds on Delft3D-FM and supports parallel computation."
+          "heading": "2. Model formulations",
+          "text": "Short waves and their rollers modify mean momentum, turbulence and bed stress. Multiple sediment fractions can move differently and enter a layered bed. Infragravity forcing, slumping and swash-slope relaxation cover responses not represented by mean flow alone."
         },
         {
-          "heading": "Findings",
-          "text": "Analytical, laboratory and field benchmarks test wave–current interaction, transport rates and changes in bed levels. The open implementation is a framework for site validation, not evidence that one configuration is suitable for every morphology or timescale."
+          "heading": "3. Numerical implementation",
+          "text": "Orthogonal unstructured cells vary in size, while terrain-following layers resolve vertical profiles. Parallel processing and in-memory coupling make larger domains possible, but choices about vertical refinement still affect results."
+        },
+        {
+          "heading": "4. Model verification",
+          "text": "Benchmarks range from analytical current and concentration profiles to flume and field morphodynamics, including trench migration and beach or dune response. Reproducing bedload and suspended-load volumes required calibration in the tested cases."
+        },
+        {
+          "heading": "5. Summary and conclusions",
+          "text": "The authors found 10–20 logarithmically refined vertical layers sufficient in their tests. Treat that as a starting point for convergence checks, not a universal mesh prescription or evidence of predictive skill over decades."
         }
       ]
     },
