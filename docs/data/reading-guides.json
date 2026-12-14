@@ -1,27 +1,1111 @@
 {
+  "10.1002/2016gl072379": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL072379",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The NAO explains much of the northern Atlantic winter wave signal, but a complementary index is needed to represent energetic winters farther south along the European coast."
+      },
+      {
+        "heading": "Methods",
+        "text": "The authors search a 66-year weather and wave hindcast for a pressure gradient associated with coastal winter wave height. The resulting WEPA is a normalised sea-level pressure difference between Valentia, Ireland, and Santa Cruz de Tenerife."
+      },
+      {
+        "heading": "Results",
+        "text": "South of about 52°N, the index explained 40–90% of observed winter mean significant-wave-height variability at the studied locations. It captured the exceptional 2013–14 winter and complemented rather than duplicated the more northern NAO relationship."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Positive WEPA reflects a circulation pattern favouring stronger west-to-southwesterly winds and storm trajectories that send energetic waves towards western Europe. Some other pressure pairings work better at individual locations."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The reproducible index is useful for diagnosing historical winter forcing, but local impacts also depend on exposure and morphology; the paper does not establish a universal beach-response predictor."
+      }
+    ]
+  },
+  "10.1002/2017gl076884": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1002/2017gl076884",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "The study separates long-term changes in winter wave height from changes in how variable or recurrent energetic winters are."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "A multidecadal Northeast Atlantic wave hindcast is compared with the North Atlantic Oscillation (NAO) and West Europe Pressure Anomaly (WEPA)."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The hindcast indicates increases in winter means, variability and periodicity. The NAO relates more strongly to the mean and WEPA to periodicity; both help describe interannual variability. The relationships are not themselves a forecast of the next winter."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2004.05.006": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2004.05.006",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "The model asks how a beach responds through time when waves and water levels keep changing the shoreline position towards which it is adjusting."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "A cross-shore equilibrium displacement is calculated relative to a baseline. The evolution law has different rate constants for movement landward and seaward, calibrated together with the baseline using historical shoreline observations."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The separation of retreat and recovery gives a compact model for testing asymmetric response to storms and subsequent calmer conditions. A good fit tests that cross-shore hypothesis; it does not independently account for shoreline rotation or alongshore sediment exchanges."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2005.12.004": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2005.12.004",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Will a submerged surf reef create a sheltered accumulation zone in the same way as an emergent breakwater?"
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The authors combine depth-averaged numerical simulations with three-dimensional scaled physical experiments to compare shoreline responses around submerged designs."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The lee can erode or accrete; distance offshore helps determine which response dominates. Borrowing rules from emergent breakwaters could therefore predict the wrong sign of shoreline change for a surf reef."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2009.08.006": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2009.08.006",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "The original XBeach paper seeks to simulate the sequence of beach and dune changes during time-varying storms rather than estimating only the final line of retreat."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "It introduces an open-source nearshore model and checks it against analytical, laboratory and field cases. The tests cover wave-driven erosion and regimes in which water overtops or breaches a dune or barrier."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The evaluation demonstrates the ability to model distinct storm-impact regimes in one framework. It is the basis for using XBeach in dune and barrier studies, not assurance that a particular grid or calibration accurately predicts every breach."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2011.05.015": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2011.05.015",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "SWASH was developed to resolve individual waves and fast-changing coastal flows that are averaged out in a spectral wave model."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The code uses nonlinear shallow-water equations with nonhydrostatic pressure. It represents wave transformation and interactions with currents in the same model, with the moving shoreline part of the calculation."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The published applications cover wave transformation, breaking and runup as well as coastal inundation. The choice of configuration and validation data should follow the intended use; resolving individual waves is not the same as certifying a particular breaking event."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2017.04.005": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2017.04.005",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "When many parameter sets give acceptable coastal simulations, selecting parameters one at a time can conceal uncertainty and interactions."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The study applies Generalised Likelihood Uncertainty Estimation (GLUE) to XBeach. Multiple plausible parameter combinations are run and evaluated against measured dune response rather than improving one trial run by hand."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "GLUE costs far more computation than one-at-a-time trials, but in this case improved predictive skill and revealed sensitivities that depended on the dune-impact regime. It provides uncertainty estimates for the modelled case, not a set of universally optimal values."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2020.103789": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2020.103789",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Changes in wave climate can rotate a stretch of beach so that its two ends respond in different ways, even when the average shoreline position changes little."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The empirical model adapts an equilibrium migration law to shoreline orientation. Incoming wave direction affects the target orientation, while wave power governs the forcing of the rotation response."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The formulation provides a way to test wave-driven rotation using orientation observations rather than assuming that a change in one transect represents the whole bay. As an empirical relationship it needs calibration and site-scale validation."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2021.103983": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2021.103983",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "A single shoreline coordinate cannot describe changes in both the mean position and the planform of an embayed beach."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "IH-MOOSE combines equilibrium expressions for cross-shore movement, planform and rotation. Wave-driven displacement and orientation are represented separately and brought together as a changing outline; Narrabeen–Collaroy is among the application sites."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The contribution is an efficient way to reproduce the spatial pattern of shoreline change, including the opposite movement expected at the ends during rotation. The inferred rotation and displacement are model components rather than direct measurements of sediment flux."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2021.104027": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2021.104027",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Can sediment pass a multipurpose artificial reef, or does the reef mainly trap or redirect it along the beach?"
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The authors examined sediment pathways and the response of the nearshore bar around an artificial reef and related them to obliquely forced currents in the vicinity of the structure."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "Sediment could bypass the seaward end, oblique forcing created a downdrift deposition zone, and the updrift bar crest tended to be higher. A structure can thus both store and pass sand; those pathways matter independently of whether it improves breakers."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2024.104460": {
+    "scope": "full-text",
+    "source": "https://sapientia.ualg.pt/server/api/core/bitstreams/e605999d-05f9-4cf0-9224-759eccb528be/content",
+    "sections": [
+      {
+        "heading": "Introduction and site",
+        "text": "The authors build an operational storm-erosion warning system for Praia de Faro, distinguishing erosion impact from the more commonly forecast inundation hazard."
+      },
+      {
+        "heading": "Development methods",
+        "text": "Synthetic storm conditions drive SWAN and XBeach. An index based on scarp height and distance to buildings translates simulated erosion into impact classes; a Bayesian network learns the joint mapping."
+      },
+      {
+        "heading": "Validation and operation",
+        "text": "The surrogate is compared with process-model predictions, then linked to regional waves and tide forecasts in HIDRALERTA. It generates an hourly 72-hour prediction horizon, integrated around six-hour tide windows for colour-coded alerts."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Precomputing the process simulations makes each operational update take minutes instead of the hours estimated for rerunning the full model."
+      },
+      {
+        "heading": "Limitations and conclusions",
+        "text": "Impact thresholds are site-specific, and simplified storm shapes and fixed prestorm topography matter, especially after preceding storms. A new beach would need locally adapted forcing, morphology and impact thresholds before operational use."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2025.104770": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2025.104770",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "A shoreline-rotation model calibrated mainly at microtidal sites may not transfer to beaches with different tides, monitoring or human interventions."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The authors tested the Jaramillo equilibrium formulation at seven embayed beaches, varying observational resolution and the elevation contours used to describe the shoreline."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The model captured short-term and seasonal rotation at many sites, but some high-energy or engineered locations were harder to fit. Intertidal contour choice and sampling interval matter when comparing skill across sites."
+      }
+    ]
+  },
+  "10.1016/j.coastaleng.2025.104813": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.coastaleng.2025.104813",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "One predictor may struggle to reproduce both sudden storm retreat and slower post-storm evolution."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "A threshold switches between a storm-specific linear regression and an LSTM-based approach. The model was tested over multi-year forecasts at Narrabeen and the Gold Coast against a standalone LSTM."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "Normalised mean-square error improved by 0.26 and 0.61 respectively. Separating response regimes was useful at these storm-dominated Australian sites; the same switching threshold is not established for other coasts."
+      }
+    ]
+  },
+  "10.1016/j.earscirev.2016.07.011": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.earscirev.2016.07.011",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Which changes must be considered when estimating the local impact of climate change on an open sandy coast?"
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The review organises first-order responses to changes in sea level, waves, surge and river flow, and identifies the modelling steps and evidence gaps that affect local impact assessments."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "It recommends a consistent modelling framework and distinguishes tools that can support near-term assessments from improvements still needed. It is guidance for selecting methods, not a local retreat model or a set of universal erosion rates."
+      }
+    ]
+  },
+  "10.1016/j.envsoft.2019.104528": {
+    "scope": "full-text",
+    "source": "https://www.vliz.be/imisdocs/publications/340535.pdf",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "CoastSat makes it practical to extract dated shoreline records from Landsat and Sentinel imagery without downloading and manually processing full satellite scenes."
+      },
+      {
+        "heading": "Methods",
+        "text": "Google Earth Engine supplies cropped multispectral imagery. Cloud masking and image enhancement precede classification, then a subpixel contour is traced around the sandy land–water interface and intersected with shore-normal transects."
+      },
+      {
+        "heading": "Results and discussion",
+        "text": "At Narrabeen–Collaroy, 502 satellite shorelines spanning 1987–2018 yielded a tidally corrected transect series with 7.2 m RMSE and R² of 0.80 against field observations. It resolved both seasonal change and a major erosion event."
+      },
+      {
+        "heading": "Practical guidance",
+        "text": "Extractions can be visually accepted or rejected and exported with their image timestamps. Water-level and beach-face slope corrections depend on the site; a raw satellite waterline is not a fixed-elevation datum."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The toolkit supports reproducible long records from public imagery. The showcased error is a validation result at one site, not a guarantee under different tides, beach slopes or image quality."
+      }
+    ]
+  },
+  "10.1016/j.geomorph.2015.03.006": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.geomorph.2015.03.006",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Did the severe 2013–14 storms erode a double-barred coast uniformly, or were there concentrated locations where the dunes experienced much larger retreat?"
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The authors used bimonthly shoreline and dune topography along a roughly 1.5 km sector at Truc Vert and examined how the observed response related to the wider Gironde coast."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The January storm Hercules initiated a local megacusp where the scarp exceeded 6 m and dune retreat reached 30 m. The strong alongshore contrast shows why a reach-average erosion estimate can miss the impact of an individual storm at a hotspot."
+      }
+    ]
+  },
+  "10.1016/j.gloplacha.2014.06.006": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.gloplacha.2014.06.006",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "A surf break can gain or lose suitable conditions even when the annual mean wave height changes little. A useful surfing climatology needs to count combinations that actually matter to surfers."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The authors propose a comparable multivariable index informed by expert judgement. They assess spatial and seasonal differences, year-to-year fluctuations and longer trends in the resource."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "Climate variability helps explain good and poor surf years in the analysis. The index is useful for comparisons across destinations, but local seabed geometry and exposure still determine how offshore conditions translate into the quality of a breaking wave."
+      }
+    ]
+  },
+  "10.1016/j.margeo.2010.10.001": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.margeo.2010.10.001",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Cliff retreat is episodic, and neighbouring sites may respond differently to similar waves. The study aims to estimate a probability of retreat rather than assign a single rate everywhere."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "A multiparameter Bayesian network relates forcing and coastal conditions to observed retreat along a study coast. Conditioning the network on known site characteristics yields different probabilities for contrasting settings."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The model illustrates how uncertain information can be combined to identify more vulnerable cliff segments. Dependence inferred from the data does not show that each variable causes failure, and the output is not the predicted date of the next collapse."
+      }
+    ]
+  },
+  "10.1016/j.marpol.2016.01.023": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.marpol.2016.01.023",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "A coastal decision can affect where and how waves break even when generic wave observations do not cover the spot. What can experienced surfers contribute?"
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The study used a first online survey to document wave knowledge and invited experienced respondents back to provide more focused information about specific spots."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The results support using place-specific knowledge to identify valued wave conditions and guide further investigation. It complements field measurements and modelling rather than substituting for them, especially where a project requires predicting changes in bathymetry or waves."
+      }
+    ]
+  },
+  "10.1016/j.oceaneng.2023.115606": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.oceaneng.2023.115606",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Which submerged designs produce longer or more useful breaking sections in a physical model, and can those differences be measured consistently from a camera?"
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "Wave Peel Tracking was adapted to a wave basin to track moving breakpoints over two rock reefs and three sand mounds. This gives comparative observations of potential rides rather than relying solely on wave gauges or selected still images."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "Different structure shapes created potential rides in different ways. The experiments demonstrate a way to screen competing designs under comparable conditions; basin results do not directly establish how surfers will use a built reef."
+      }
+    ]
+  },
+  "10.1016/j.ocemod.2011.12.004": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1016/j.ocemod.2011.12.004",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "The solver addresses a practical problem: phase-resolving models must handle smooth wave propagation as well as steep breaking, runup and a moving shoreline."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "A high-order time-stepping scheme solves fully nonlinear Boussinesq equations. Where the breaking criterion is met, it locally switches to nonlinear shallow-water equations; a wetting–drying treatment tracks the shoreline."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The published tests cover shoaling, breaking, runup and mean nearshore circulation. That makes the framework relevant to local hydrodynamics, but it does not by itself identify surfable rides or score their quality."
+      }
+    ]
+  },
+  "10.1029/1998jc900123": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1029/1998jc900123",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "The second SWAN paper tests whether the coastal spectral model is credible when real bathymetry, local winds and currents complicate wave transformation."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "Stationary predictions are tested against measurements in five increasingly complex cases, including a tidal inlet with shoals, channels, currents and locally generated waves. Alternative process formulations are compared."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "Across the cases, mean RMS errors were about 0.30 m for significant height and 0.7 s for mean period. This verifies spectral wave properties at the test sites, not individual wave crests or peel trajectories."
+      }
+    ]
+  },
+  "10.1029/2009jc005359": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009JC005359",
+    "sections": [
+      {
+        "heading": "Introduction and observations",
+        "text": "Repeated California beach surveys and incident waves show seasonal shoreline retreat and recovery, but the same forcing does not always produce the same movement because starting beach state matters."
+      },
+      {
+        "heading": "Equilibrium formulation",
+        "text": "The model compares incident wave energy with a shoreline-position-dependent equilibrium energy and uses distinct coefficients for erosion and accretion. It is a cross-shore change model, not an explicit alongshore sediment budget."
+      },
+      {
+        "heading": "Results",
+        "text": "The model reproduces seasonal change at Torrey Pines and nearby Cardiff and Camp Pendleton. At one Torrey Pines section, two years used for tuning gave 2.8 m RMSE and the subsequent three-year prediction with observed waves gave 4.7 m RMSE."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Model estimates were more sensitive to the erosion coefficient than the accretion coefficient in this case. Calibration needs contrasting seasonal conditions; some unusual events, including strong September 2008 accretion, were not captured."
+      },
+      {
+        "heading": "Application",
+        "text": "Use it as a clearly specified baseline for forced cross-shore change, and test its parameters on withheld observations. A fitted shoreline response does not demonstrate a complete coastal model."
+      }
+    ]
+  },
+  "10.1029/2010jf001891": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1029/2010jf001891",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Long-term shoreline response to sea-level rise depends on more than one forcing, so the authors predict probabilities rather than a single retreat rate."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "A Bayesian network uses U.S. Atlantic coastal data for relative sea-level change, waves, tides, geomorphology, slope and shoreline trend. Hindcast outcomes are compared with predictions from the prior distribution alone."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The network classified about 71% of cases correctly and improved on the prior by the reported skill scores. Higher sea-level-rise rates increased the probability of erosion, but strong accretion was poorly predicted; the model is better suited to regional screening than site-specific design."
+      }
+    ]
+  },
+  "10.1029/2019jf005506": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JF005506",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "An ensemble of model parameters driven with one prescribed wave sequence cannot represent variability in future storm timing and ordering. The authors distinguish this forcing-related contribution from uncertainty in estimates and model noise."
+      },
+      {
+        "heading": "Methods",
+        "text": "The shoreline model uses an ensemble Kalman filter for assimilation and stochastic wave realisations for projections. Idealised forcing–damping–noise systems give analytical tests against simulated ensemble variance."
+      },
+      {
+        "heading": "Results",
+        "text": "At Tairua, ensemble forcing produced roughly 2.5 times the shoreline-position variance of the uniform-forcing projection. The modelled variance depends on the forcing’s temporal dependence, not simply its distribution of individual wave heights."
+      },
+      {
+        "heading": "Discussion",
+        "text": "The analytical uncertainty approached a plateau for the examined damped Yates-type forms, but the same result did not carry over to ShoreFor."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "Propagate different plausible wave histories explicitly. The 2.5 factor is a case result, not a transferable correction for arbitrary beaches."
+      }
+    ]
+  },
+  "10.1029/2019wr026966": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019WR026966",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "This river-morphodynamics case tests whether formal Bayesian calibration is practical when individual deterministic transport runs take hours."
+      },
+      {
+        "heading": "Case study and methods",
+        "text": "For the Lower River Salzach, the authors use an arbitrary-polynomial-chaos surrogate of three sensitivity-screened parameters. Iterative Bayesian updating refines the inexpensive surrogate in parameter regions supported by the observations."
+      },
+      {
+        "heading": "Results",
+        "text": "The final surrogate was built using 20 deterministic model runs and could evaluate calibration and validation outputs in milliseconds per call. Separate verification against the full simulator checked whether the speed gain preserved relevant sediment-transport behaviour."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The workflow makes an expensive multi-run uncertainty analysis tractable for this case. It does not mean the river parameters or fixed surrogate order transfer to a coastal model, particularly when more influential parameters must be varied."
+      }
+    ]
+  },
+  "10.1029/2020gl088365": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL088365",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "Tidal motion shifts the apparent position of the waterline in satellite imagery. Because the horizontal shift depends on foreshore slope, the tidal signal can help estimate the typical slope rather than simply obscure shoreline trends."
+      },
+      {
+        "heading": "Methods",
+        "text": "The authors correct each satellite shoreline time series using a range of candidate slopes and use a Lomb–Scargle spectrum to select the slope that leaves least energy in the sampled tidal band. They validate the inferred mean slope using repeated field surveys at eight beaches."
+      },
+      {
+        "heading": "Results",
+        "text": "Satellite estimates compared well with mean survey slopes across 39 transects, with R² = 0.93. Synthetic experiments show that the method loses accuracy when the tide produces only a small measurable horizontal excursion compared with the slope."
+      },
+      {
+        "heading": "Regional application",
+        "text": "The California and eastern Australia examples show that the same workflow can map long stretches of coast without dense local surveys."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The inferred quantity is a time-averaged face slope, not an instantaneous profile and not a direct sediment-size measurement. Check the tidal range and local image and sampling conditions before using it as a fixed input to shoreline models."
+      }
+    ]
+  },
+  "10.1029/2020gl090587": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL090587",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "SPADS separates shoreline changes by timescale so the model need not use the same relationship for storm, seasonal and multi-year fluctuations."
+      },
+      {
+        "heading": "Methods",
+        "text": "Complete ensemble empirical mode decomposition separates both shoreline records and forcing into oscillatory modes. The method links matching shoreline and predictor timescales and reconstructs the position by adding the individual predictions; wave statistics and large-scale sea-level pressure are the main inputs."
+      },
+      {
+        "heading": "Results",
+        "text": "The combined predictors showed the best overall behaviour across Narrabeen and Tairua. Waves were particularly useful on short timescales, while pressure fields added information at longer timescales and some modes were associated statistically with ENSO indices."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The two-site comparison illustrates an alternative to predicting the raw series with one equilibrium rule. It does not show that the same modes, dominant drivers or skill rankings recur at all beaches."
+      }
+    ]
+  },
+  "10.1029/2020jc016934": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020JC016934",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The first paper develops measurements of how individual waves change shape at breaking onset, which bulk wave statistics generally do not resolve."
+      },
+      {
+        "heading": "Field setup and methods",
+        "text": "A scanning lidar and two thermal cameras monitored the surf zone at Duck, North Carolina. A peak tracker tied cross-shore wave geometry to candidate breakers from infrared imagery, which were visually reviewed and classified."
+      },
+      {
+        "heading": "Results",
+        "text": "More than 4,200 waves were tracked, with 413 spilling and 111 plunging breakers classified. Tracking multiple positions through time stabilised noisy point-to-point estimates of wave speed."
+      },
+      {
+        "heading": "Discussion",
+        "text": "The sensor combination estimates active foam coverage along the front face. Plunging events showed more extensive coverage around onset than spilling events; fixed foam coverage assumptions may bias dissipation estimates."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The workflow and archived data support phase-resolving model checks. The paper does not directly measure the volume of entrained air or establish a universal roller parameter."
+      }
+    ]
+  },
+  "10.1029/2020jc016935": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020JC016935",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The companion study asks what distinguishes a wave nearing the start of breaking from a non-breaker, and a spilling breaker from a plunging one."
+      },
+      {
+        "heading": "Methods",
+        "text": "Lidar and infrared classifications were combined with local depth estimates to compare wave-face slope and height-to-depth ratio on individual wave tracks around the measured breakpoint."
+      },
+      {
+        "heading": "Results",
+        "text": "Plunging breakers reached higher height-to-depth ratios and steeper faces than spilling breakers. For classifying onset, a 20° face-slope rule performed about as well as a joint criterion and outperformed a single depth-ratio threshold in this dataset. A joint criterion performed best for identifying plunging."
+      },
+      {
+        "heading": "Discussion",
+        "text": "A universal depth-ratio threshold can place dissipation too early or too late when breaker types vary; the conventional Miche limit missed many measured events."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "These are field constraints for model parameterisation and evaluation. The numerical thresholds come from the Duck conditions and should not be assumed valid for every beach or reef."
+      }
+    ]
+  },
+  "10.1029/2022jc019013": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1029/2022jc019013",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "A reef can change whether wave-driven currents converge or diverge at the shore behind it. The paper asks what governs that switch."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "A phase-resolving model was used to compare two- and four-cell circulation across different reefs, waves and water levels. The authors diagnosed the forces behind the mean currents instead of only mapping the flow."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The balance depended on differences in wave setup between the sheltered and exposed beaches. Reef roughness, reef distance from shore and beach slope most often changed the flow regime in the tested scenarios; this is a circulation result, not a surf quality score."
+      }
+    ]
+  },
+  "10.1029/2022jf006936": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JF006936",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The authors test whether a regional shoreline model can be constrained by satellite imagery when dense field surveys are unavailable."
+      },
+      {
+        "heading": "Methods",
+        "text": "CoSMoS-COAST combines longshore transport, wave-driven cross-shore change, sea-level-rise response and a residual long-term trend. The ensemble Kalman filter shares information among nearby transects within a littoral cell; process terms depend on local shoreline type."
+      },
+      {
+        "heading": "Results",
+        "text": "The model spans approximately 1,760 km of California. At Ocean Beach, satellite assimilation gave predictive accuracy comparable to assimilating long-term monthly surveys. Against 2015–2020 satellite observations across the region, mean RMSE was about 12 m."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Retaining multiple mechanisms matters at statewide scale, but poorly known sediment sources and sinks and differences between coast types still limit predictions."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "Under the model’s 1–3 m sea-level-rise scenarios, projections range from 24% to 75% of beaches lost by 2100. These are scenario-dependent estimates, not a measured loss rate or a local planning forecast."
+      }
+    ]
+  },
+  "10.1029/2023gl106019": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023GL106019",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The study asks whether atmospheric modes that explain Atlantic winter waves also explain the measured intertidal shoreline response."
+      },
+      {
+        "heading": "Data and analysis",
+        "text": "Long topographic records from Perranporth, Truc Vert and Slapton Sands are matched with winter wave characteristics and atmospheric indices. The analysis distinguishes cross-shore retreat on the exposed sandy beaches from rotation on the gravel beach with bidirectional wave forcing."
+      },
+      {
+        "heading": "Results",
+        "text": "Higher NAO and WEPA coincided with more energetic winter forcing. WEPA gave the stronger relationship with winter shoreline change, but explained only about one quarter of shoreline variability despite considerably stronger wave correlations. No significant ENSO relation was found in the three series."
+      },
+      {
+        "heading": "Discussion and conclusions",
+        "text": "Starting beach state, individual storms, water levels, and summer recovery help explain why a strong winter wave index is not equivalent to a shoreline forecast. A specific shoreline contour may not represent the subtidal sediment budget."
+      }
+    ]
+  },
+  "10.1029/2025jc022379": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC022379",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "ForCE-LX aims to keep a days-to-decades model tractable while representing both sediment-transport directions and complex coastlines."
+      },
+      {
+        "heading": "Model development",
+        "text": "The one-line framework derives parallel and shore-normal transport contributions from wave-energy dissipation. Switches and calibration terms allow separate or joint process experiments. An extended Kalman filter estimates coefficients from observations."
+      },
+      {
+        "heading": "Synthetic experiments",
+        "text": "Tests show how feedback changes the erosion-and-accretion response over time and how different survey frequencies and noise levels affect recovery of known coefficients. Denser but noisier observations did not necessarily identify the parameters faster."
+      },
+      {
+        "heading": "Field application",
+        "text": "Perranporth simulations assign about one fifth of modelled shoreline variance to alongshore processes despite its principally cross-shore response. Skill fell when assimilation stopped, though seasonal and interannual variation persisted."
+      },
+      {
+        "heading": "Concluding remarks",
+        "text": "Local rock- or river-influenced areas performed less well, and Perranporth’s partition is site specific. Test explicitly whether adding transport processes improves validation rather than assuming independent contributions everywhere."
+      }
+    ]
+  },
+  "10.1029/2025jf008452": {
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025JF008452",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "This theory paper asks what an equilibrium shoreline model is doing to its wave input and how that can be used to interrogate both empirical and learned models."
+      },
+      {
+        "heading": "Formulation",
+        "text": "The authors recast discrete forward-in-time cross-shore equilibrium equations into a weighted sum of prior transformed wave forcing. The weights define a memory kernel. A stationary formulation has a simpler convolution representation than a variable-timescale formulation."
+      },
+      {
+        "heading": "Numerical experiments",
+        "text": "At a cross-shore-dominated Ocean Beach transect, identical constant-timescale model formulations match to numerical precision. Shorter kernel times give faster responses, while longer times smooth anomalies. Comparing Yates and ShoreFor illustrates how the forcing transformation, not just memory weights, can change the output."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Frequency analysis describes the shore response as attenuating short-timescale variability; a small CNN illustrates a link to interpretable learned kernels. A stationary kernel assumes the same memory after different storms, a limitation when beach state itself changes."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The result is a conceptual and computational tool for models covered by the derivation, not a claim that all shoreline processes can be represented by one universal kernel."
+      }
+    ]
+  },
+  "10.1029/98jc02622": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1029/98jc02622",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "The first SWAN paper presents a spectral model for conditions where wind, currents, variable depths and offshore waves all interact."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The model solves the action-density balance on an Eulerian grid and includes shallow-water processes such as triad interactions and depth-limited breaking. Implicit numerical propagation helps keep shallow-water computations practical."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The authors demonstrate agreement with analytical, laboratory and selected field comparisons. SWAN describes the wave spectrum rather than resolving an individual crest; the companion paper expands the real-field verification."
+      }
+    ]
+  },
+  "10.1038/s41467-018-08066-0": {
+    "scope": "full-text",
+    "source": "https://www.nature.com/articles/s41467-018-08066-0.pdf",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "Wave power combines the energy and propagation properties of waves, offering an alternative to height alone when asking whether the ocean wave climate has changed."
+      },
+      {
+        "heading": "Methods",
+        "text": "The authors estimate wave power from wave reconstructions, examine satellite-era consistency and compare basin-scale and global variations with sea surface temperature, including seasonal and lagged relationships."
+      },
+      {
+        "heading": "Results",
+        "text": "The reported global mean trend over 1948–2008 was an increase of about 0.41% per year, with marked basin contrasts and stronger increases in much of the Southern Ocean. Some northern sectors had weak or negative changes."
+      },
+      {
+        "heading": "Discussion",
+        "text": "The authors interpret relationships with ocean warming in terms of atmosphere–ocean energy exchange and regional circulation patterns. Those associations and proposed drivers are distinct from a resolved attribution of every regional trend."
+      },
+      {
+        "heading": "Application",
+        "text": "Use the paper to motivate offshore wave-energy trend analysis, not to apply a uniform percentage increase at a local surf break; transformation, exposure and shore geometry still matter."
+      }
+    ]
+  },
+  "10.1038/s41558-019-0542-5": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1038/s41558-019-0542-5",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Do future wave changes appear consistently in height, period and direction, and which modelling choices account for the differences?"
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The study compares a coordinated CMIP5-derived projection ensemble that varies climate forcing, emissions and wave-modelling or downscaling method. It looks for changes across several wave variables rather than testing height alone."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "Roughly 40% of world coastline shows robust changes in at least two variables in the analysis. Climate-model choice dominated projection uncertainty, and relying on a single wave modelling method missed part of the spread. These are broad-scale projections, not predictions at a surf break."
+      }
+    ]
+  },
+  "10.1038/s41597-020-0446-2": {
+    "scope": "full-text",
+    "source": "https://escholarship.org/content/qt6512n4d0/qt6512n4d0.pdf",
+    "sections": [
+      {
+        "heading": "Background and summary",
+        "text": "COWCLIP2.0 assembles dispersed downscaled CMIP5 wave simulations so climate and coastal studies can compare forcing across modelling groups and scenarios."
+      },
+      {
+        "heading": "Methods",
+        "text": "Ten contributing studies provide 155 simulations, sampling climate models, emissions scenarios and wave-modelling or downscaling methods. Shared processing generates consistent statistics and metadata without requiring the source simulations to be identically configured."
+      },
+      {
+        "heading": "Data records",
+        "text": "The archive provides ordinary and extreme statistics for significant height, mean period and mean direction, with monthly, seasonal and annual summaries for 1979–2004 and 2081–2100."
+      },
+      {
+        "heading": "Technical validation",
+        "text": "The descriptor compares climate statistics against satellite-altimeter wave heights, alongside validation reported by contributing teams. Climate-model simulations are not phase-matched to historical weather, so comparisons are of distributions rather than specific storms."
+      },
+      {
+        "heading": "Usage notes",
+        "text": "These summaries help characterise offshore forcing uncertainty but are not an event-by-event hindcast. Check calendar handling and spatial metadata in the NetCDF files and keep downscaling–scenario differences explicit."
+      }
+    ]
+  },
+  "10.1038/s41597-024-02932-x": {
+    "scope": "full-text",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10799940/",
+    "sections": [
+      {
+        "heading": "Background and summary",
+        "text": "The eight-member ensemble translates CMIP6 climate forcing into wave-climate variables for research and engineering comparison; it is a dataset descriptor rather than a local shoreline-impact assessment."
+      },
+      {
+        "heading": "Methods",
+        "text": "Eight GCMs supply three-hourly winds and daily sea-ice concentration to WAVEWATCH III. One shared ST6 configuration and calibration are used for comparability, on a global grid and two polar grids."
+      },
+      {
+        "heading": "Data records",
+        "text": "Historical 1985–2014 and late-century 2071–2100 slices cover SSP1–2.6 and SSP5–8.5. Two members also run continuously over 1961–2100. Monthly NetCDF field outputs use a 0.5° grid, with wave spectra for selected points."
+      },
+      {
+        "heading": "Technical validation",
+        "text": "Wind speed and significant wave height were compared with satellite altimeters; wave period, direction and energy flux were assessed against ERA5H. The CMIP6 set improved on the earlier CMIP5 set in the stated comparison, though errors remained in some regions."
+      },
+      {
+        "heading": "Usage",
+        "text": "The ensemble is a source of offshore boundary forcing and inter-model spread, not a replacement for nearshore transformation. Historical agreement does not imply the simulations reproduce the dates of individual storms."
+      }
+    ]
+  },
+  "10.1038/s41598-018-24630-6": {
+    "scope": "full-text",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5923213/",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The study builds a consistent global baseline for where sandy beaches occur and which stretches advance or retreat over several decades."
+      },
+      {
+        "heading": "Methods",
+        "text": "A satellite-image classifier identifies sandy coasts, including beaches with gravel, and the shoreline algorithm tracks change from annual composites of Landsat imagery over 1984–2016 at nominal 500 m alongshore spacing."
+      },
+      {
+        "heading": "Results",
+        "text": "About 31% of ice-free shorelines were classified as sandy. Around 24% of those sandy shorelines eroded faster than 0.5 m per year over the study period; many other segments were stable or advancing."
+      },
+      {
+        "heading": "Case examples",
+        "text": "The authors use maps and time series to highlight signals associated with interventions such as port structures or sediment bypassing, as well as natural change. Temporal alignment does not identify the cause of every mapped trend."
+      },
+      {
+        "heading": "Outlook",
+        "text": "The dataset is suited to screening long-term patterns, not diagnosing individual storm impacts or resolving every small beach. A local assessment should also consider the imagery and classification limits and consult independent site records."
+      }
+    ]
+  },
+  "10.1038/s41598-020-59018-y": {
+    "scope": "full-text",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7005834/",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "A shoreline model can be tuned to reproduce an observed record without being good at predicting the next one. This study tests the difference with a coordinated competition rather than comparing skill scores from unrelated experiments."
+      },
+      {
+        "heading": "Methods",
+        "text": "At Tairua Beach, New Zealand, the teams used approximately 15 years of video-derived shoreline positions to calibrate 19 models. They submitted predictions for 2014–2017 without seeing the shoreline observations. Alongshore-mean position and rotation were assessed separately."
+      },
+      {
+        "heading": "Results",
+        "text": "Blind predictive skill was generally lower than calibration skill. Many process-based models struggled with fast excursions, while some machine-learning models represented them better. Multi-model means were often more reliable than individual members but could also smooth features."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Different metrics reward different behaviours, and prediction of the mean shoreline is not equivalent to prediction of beach rotation. Errors in offshore wave forcing and observations enter alongside structural and parameter uncertainty. The results are from one beach rather than a universal model ranking."
+      },
+      {
+        "heading": "Practical takeaway",
+        "text": "Use a genuinely withheld prediction window and compare several aspects of skill. An ensemble can reveal disagreements or reduce some model-specific errors, but it does not replace checking whether a model captures the extremes and spatial patterns that matter."
+      }
+    ]
+  },
   "10.1038/s41598-025-02300-8": {
     "scope": "full-text",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12116752/",
     "sections": [
       {
         "heading": "Introduction",
-        "text": "A good calibration does not necessarily identify a unique parameter set. The study asks how that ambiguity affects medium-term predictions of coastal bed change."
+        "text": "A model can match past observations for several different combinations of parameters. The paper asks whether that ambiguity matters for medium-term predictions of coastal bed levels at a large nourishment, rather than treating a good calibration score as proof that future changes are well constrained."
       },
       {
         "heading": "Methods",
-        "text": "The authors ran 1,024 Delft3D simulations of the Dutch Sand Engine’s first 14 months, varying five influential parameters. They scored the runs against observations and used GLUE to estimate the spread in bed-change predictions."
+        "text": "The authors simulated the first 14 months of the Dutch Sand Engine with Delft3D. They varied five influential parameters across 1,024 simulations, rated the runs against morphological observations and used GLUE to estimate the spread in the predicted bed changes."
       },
       {
         "heading": "Results",
-        "text": "Runs broadly agreed on alongshore sediment redistribution, but the spread was greatest where the bed changed most, including around the spit. Some similarly skilled parameter sets still produced substantially different bed changes."
+        "text": "The runs broadly reproduced alongshore sediment redistribution, but differed most where the bed changed fastest, particularly around the spit. Parameter sets with similar overall performance could still produce quite different local bed levels, so one skill score did not describe uncertainty at all locations."
       },
       {
         "heading": "Discussion",
-        "text": "Parameter dependence makes it unreliable to choose the best-looking value of each parameter separately. The findings come from one well-monitored nourishment; the balance between parameter and forcing uncertainty need not transfer to other beaches."
+        "text": "The effects of parameters depend on one another, so tuning each one in isolation can hide combinations that fit equally well. The uncertainty pattern is specific to a well-surveyed nourishment and its wave forcing: the same balance should not be assumed for another beach or a longer period."
       },
       {
         "heading": "Conclusions",
-        "text": "The authors favour ensembles over a single tuned run and recommend allowing for both parameter uncertainty and variability in wave forcing. At the Sand Engine, the two were of comparable magnitude."
+        "text": "Prefer an ensemble of defensible calibrations to a single best fit when the decision depends on local bed changes. At this site, uncertainty from parameter choice and differences in wave forcing were of comparable magnitude, so neglecting either can give a misleading sense of precision."
+      }
+    ]
+  },
+  "10.1038/s43247-023-01001-2": {
+    "scope": "full-text",
+    "source": "https://repository.tudelft.nl/file/File_d8c4fe79-40f7-4373-aaca-323f16dfbcb7?preview=1",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The study compares satellites’ observable waterline-derived proxies with a common survey shoreline instead of treating different algorithms or proxies as interchangeable."
+      },
+      {
+        "heading": "Data and methods",
+        "text": "Five tools, including CoastSat and SHOREX, were benchmarked on four sandy beaches with topographic records. The authors compare mean-sea-level position and longer-term trends, separating instantaneous tide-corrected records from composites."
+      },
+      {
+        "heading": "Results",
+        "text": "Seasonal-to-interannual behaviour was recovered more reliably at Narrabeen and Duck than at Torrey Pines and Truc Vert. The yearly high-tide product serves a different purpose than shorter-timescale products and was not treated as an equivalent mean-sea-level series."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Tide adjustment reduced a major source of error, but adding wave setup did not improve every site or every algorithm. Local slope, co-registration, water levels, and the proxy being extracted affect comparisons."
+      },
+      {
+        "heading": "Reuse",
+        "text": "The datasets and code provide a benchmark for monitoring workflows. Use the site and shoreline proxy relevant to your work rather than transplanting a single accuracy figure."
+      }
+    ]
+  },
+  "10.1038/s43247-025-02550-4": {
+    "scope": "full-text",
+    "source": "https://repository.tudelft.nl/file/File_04b36d56-d0bc-410a-b496-567128a290e4",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "ShoreShop2.0 asks how substantially different shoreline models perform against withheld records over timescales extending from storms to decades."
+      },
+      {
+        "heading": "Methods",
+        "text": "Teams worked with an anonymised embayed beach and a shared set of shoreline, bathymetry, water-level and directional wave inputs. Five- and fifty-year holdouts allowed independent comparison along transects at the ends and in the central part of the beach."
+      },
+      {
+        "heading": "Results",
+        "text": "Several blind entries performed well at both horizons, while others changed rank substantially. The end transects had clearer, larger signals and generally proved easier to reproduce than the more irregular centre."
+      },
+      {
+        "heading": "Discussion",
+        "text": "High-skill models included both data-driven and physics-informed hybrid approaches. The single embayment and accuracy limits of satellite-derived positions constrain the inference; good performance here is not a blanket recommendation for other sites."
+      },
+      {
+        "heading": "Data and code",
+        "text": "The workshop archive makes the inputs, predictions and evaluation materials available so later models can be tested using the same splits."
+      }
+    ]
+  },
+  "10.1061/(asce)ww.1943-5460.0000128": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.1061/(asce)ww.1943-5460.0000128",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "The proposed Leirosa reef is intended to improve the range of surfable waves while serving a coastal-protection purpose."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "The numerical study compares 45° and 66° reef configurations under two wave conditions and two tidal levels. Surf criteria include breaker type, peel angle, breaking height and currents."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "Both configurations met surf criteria in the model. The steeper plan angle was judged better suited to standard surfers, the narrower angle to advanced surfers. The authors call for a morphodynamic evaluation before making claims about coastal protection."
+      }
+    ]
+  },
+  "10.2112/07-0958.1": {
+    "scope": "abstract",
+    "source": "https://doi.org/10.2112/07-0958.1",
+    "sections": [
+      {
+        "heading": "Research question",
+        "text": "Surfing depends on specific combinations of seabed shape and waves, yet those features may be missing from coastal-management assessments."
+      },
+      {
+        "heading": "Approach reported in the abstract",
+        "text": "This review maps the evidence by theme, from artificial reefs and physical modelling to tourism and social studies. It explains how break type and surfer ability relate to height, peel angle, intensity and usable section length."
+      },
+      {
+        "heading": "Findings and interpretation",
+        "text": "The review provides a vocabulary and examples, including measurements at Raglan, for representing surf breaks in management decisions. It does not derive one universal surf-quality threshold; the metrics describe different aspects of a ride."
+      }
+    ]
+  },
+  "10.3389/fmars.2025.1562504": {
+    "scope": "full-text",
+    "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1562504/full",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The study asks whether a learned surrogate can reproduce complex shoreline changes from a process model quickly enough for probabilistic forecasts."
+      },
+      {
+        "heading": "Methodology",
+        "text": "ShorelineS generates one-year synthetic coastal evolution cases. The authors compare dense, convolutional, recurrent and convolutional-recurrent networks, using coordinate, image and gridded representations."
+      },
+      {
+        "heading": "Results",
+        "text": "The gridded ConvLSTM most faithfully captured complex modelled features such as spits and enclosed water; simpler coordinate-based networks were more competitive for straightforward evolution."
+      },
+      {
+        "heading": "Probabilistic application",
+        "text": "A selector interpolates between pre-trained directional models under sampled wave-direction sequences. For the 1,000-run comparison, the workflow reproduced the broad pattern of the numerical probability maps in roughly 5.5 hours versus 105 hours, with local disagreement."
+      },
+      {
+        "heading": "Discussion and conclusions",
+        "text": "The exercise demonstrates surrogate efficiency in a synthetic setting. The speed-up depends on the setup and hardware, and agreement with ShorelineS is not validation against field observations."
+      }
+    ]
+  },
+  "10.3390/jmse8080599": {
+    "scope": "full-text",
+    "source": "https://www.mdpi.com/2077-1312/8/8/599",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The paper asks how often different parts of Iberia receive waves suitable for shortboards or longboards. The key distinction is between having appreciable offshore waves and receiving swell from a direction that a specific break can use."
+      },
+      {
+        "heading": "Study area, data and methods",
+        "text": "The authors examined 46 surf spots that could be matched to buoy observations. They estimated a suitable incoming-swell sector for each and counted days when both the direction criterion and a 0.9 m significant-wave-height threshold were met."
+      },
+      {
+        "heading": "Results",
+        "text": "Expected surf days varied broadly by exposure along the peninsula. Atlantic-facing western and northern stretches generally had more opportunities, while many southern and southeastern locations were below 100 days per year; Cádiz illustrates how access to Atlantic swell complicates a simple regional ranking."
+      },
+      {
+        "heading": "Discussion and conclusions",
+        "text": "The method is a useful first pass for comparing regional surfing climates. It does not resolve the local transformation, tide, winds or breaking geometry at every spot, so the results are best read as potential opportunities under a common rule, not guaranteed surfable sessions."
+      }
+    ]
+  },
+  "10.3390/rs13173372": {
+    "scope": "full-text",
+    "source": "https://www.mdpi.com/2072-4292/13/17/3372",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "The authors address the need to measure surf amenity objectively before and after coastal interventions. They define the target as the moving surfable peel region, not merely the initial breaking point."
+      },
+      {
+        "heading": "Methods",
+        "text": "Computer vision identifies and follows peel regions in shore-camera video. Rectified tracks allow wave-by-wave comparisons of potential ride length, duration, direction and rate; surfer-worn GPS provided independent tracks for comparison."
+      },
+      {
+        "heading": "Field site and data",
+        "text": "Eighteen ten-minute records from a single day covered a Gold Coast reef and nearby sandbars under broadly similar offshore waves but contrasting tidal stages."
+      },
+      {
+        "heading": "Results",
+        "text": "The reef generated longer potential rides than the nearshore region, and more tracks appeared over the reef and bars at lower water levels. After a position-bias correction, the GPS comparison gave about 9 m position RMSE and about 20% ride-length RMSE."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Camera motion and water levels affect rectification. A detected peel is a potential ride, not proof it is surfable for a given skill level. The single-day test makes this a pilot framework for repeated surveys, not a long-term amenity ranking."
+      }
+    ]
+  },
+  "10.3390/su14148496": {
+    "scope": "full-text",
+    "source": "https://www.mdpi.com/2071-1050/14/14/8496",
+    "sections": [
+      {
+        "heading": "Introduction and literature review",
+        "text": "An offshore wave climatology cannot by itself tell surf schools when conditions suit beginners or when destinations can offer other sports. The paper frames surf climatology as a climate service designed with the people who will use it."
+      },
+      {
+        "heading": "Study area, data and methods",
+        "text": "The team worked with the surfing community to turn wind and wave conditions into indicators for surf days, skill levels, alternative activities, and hazards for surfers and swimmers. They demonstrated the approach at Somo, Cantabria, downscaling 30 years of wave data to a 100 m grid."
+      },
+      {
+        "heading": "Results",
+        "text": "Somo averaged about 230 potential surf days a year, but not for the same people year-round. Beginner conditions peaked in summer (around 18 days in July), while advanced conditions were more frequent in winter (around 15 days in January). Hazard indicators also varied seasonally."
+      },
+      {
+        "heading": "Discussion",
+        "text": "A single annual total misses information that matters to surf schools, tourism managers and lifeguards. For instance, the months with more challenging surf do not necessarily suit beginners or swimmers, even when the destination remains active."
+      },
+      {
+        "heading": "Conclusions and perspectives",
+        "text": "The indicator framework can inform planning at other sandy beaches, with local thresholds and enough spatial detail. Point breaks and estuaries may require different wave-propagation methods, and establishing a climatology does not validate a day-to-day forecast."
       }
     ]
   }

@@ -83,9 +83,10 @@ function guideBlock(p) {
     return section;
   }
   const full = guide.scope === 'full-text';
-  section.append(node('p',full ? 'Based on the full paper' : 'Abstract only · full-paper sections not verified','eyebrow'));
-  for (const item of guide.sections) {
+  section.append(node('p',full ? 'Based on the full paper' : 'Based on the abstract only · not a full-text section summary','eyebrow'));
+  for (const [index, item] of guide.sections.entries()) {
     const part = node('details');
+    part.open = index === 0;
     part.style.marginBlock = '.65rem';
     part.append(node('summary',item.heading),node('p',item.text));
     section.append(part);
@@ -246,7 +247,7 @@ function makeCard(p, personal=false, sample=false) {
   meta.append(node('span',publicationLine(p)));
   if (mode === 'newsletter' && !sample) meta.append(node('span','Published '+formatDay(p.publishedAt)));
   const guide = readingGuideFor(p);
-  if (mode === 'newsletter' && guide) meta.append(node('span',guide.scope === 'full-text' ? 'Full-text guide' : 'Abstract-only guide','badge personal-badge'));
+  if (guide) meta.append(node('span',guide.scope === 'full-text' ? 'Full-text guide' : 'Abstract-only guide','badge personal-badge'));
   const heading = node('h2');
   const trigger = node('button',p.title,'paper-trigger');
   trigger.type = 'button';
@@ -258,7 +259,7 @@ function makeCard(p, personal=false, sample=false) {
   const authors = stringList(p.authors);
   if (authors.length) card.append(node('small',authors.join(', ')));
   if (p.summary) card.append(node('p',p.summary));
-  if (mode === 'newsletter' && guide) card.append(node('p',guide.sections.map(x=>x.heading).join(' · '),'feature'));
+  if (mode === 'newsletter' && guide) card.append(node('p',`${guide.sections.length} reading sections · open the paper card to explore`,'feature'));
   if (mode === 'newsletter' && p.featureNote && !sample) {
     const why = node('p',undefined,'feature');
     why.append(node('strong','Why it matters: '),document.createTextNode(p.featureNote));
@@ -281,7 +282,7 @@ function renderPapers(papers, personal=false) {
     const recent = papers.filter(p=>isRecentlyPublished(p)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt) || byTitle(a,b));
     status.textContent = pluralize(recent.length,'verified recent paper');
     if (recent.length) results.replaceChildren(...recent.map(p=>makeCard(p)));
-    else showEmpty('No verified papers in the last three calendar months. Papers awaiting their publication-year SJR are not listed here.',true);
+    else showEmpty('No papers in this window meet the verified publication-year Q1/Q2 rule yet. Recent research can be relevant before the annual ranking is available.',true);
     const example = papers.find(p=>p.doi.toLowerCase()===exampleDoi && !isRecentlyPublished(p));
     if (example && readingGuideFor(example)) {
       const area = document.getElementById('reading-example');
