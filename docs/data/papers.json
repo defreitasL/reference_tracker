@@ -913,20 +913,28 @@
     ],
     "publishedAt": "2026-07-22",
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://www.sciencedirect.com/science/article/pii/S0925857426002235",
+      "scope": "full-text",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0925857426002235/pdf#page=1",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "Opening notches in a foredune can remobilise sand, but the paper tests whether that response generalises among restoration sites."
+          "heading": "1. Introduction",
+          "text": "Opening a notch in a stabilized foredune aims to restore the landward movement of sand and create bare-sand habitat. The paper tests whether the same technique produces comparable outcomes across Welsh dune systems."
         },
         {
-          "heading": "Approach",
-          "text": "The authors compare changes in sediment transport and soil after notch interventions across several dune systems in Wales, considering exposure, geometry and local sand supply."
+          "heading": "2. Methods",
+          "text": "The team compares paired intervention and control transects before and after intervention. Collectors at 50, 100 and 200 m inland measure deposition; soil samples track properties including organic matter and calcite. Subtracting background changes at controls helps isolate the intervention signal."
         },
         {
-          "heading": "Findings",
-          "text": "Transport responses varied markedly between sites and soil responses were more modest. The work argues for repeated post-intervention monitoring rather than applying a fixed notch geometry as a universal restoration recipe."
+          "heading": "3. Results",
+          "text": "Across sites the mixed model estimates about fivefold higher sand flux at intervention transects. Aberffraw gained more than 200 g m⁻² day⁻¹ at 50 m, whereas Merthyr Mawr's gain was smaller and more localized, and Kenfig and Pembrey responded weakly. Soil changes were less pronounced."
+        },
+        {
+          "heading": "4. Discussion",
+          "text": "A notch creates a potential corridor, not a sand source. Wind alignment, available sediment and pre-existing dune geometry help explain why transport increases far inland at some sites but barely changes at others."
+        },
+        {
+          "heading": "5. Conclusion",
+          "text": "Measure transport inland and compare against a control before declaring the intervention successful. The pooled response does not imply a fivefold benefit at every site, and soil change should not be inferred from flux alone."
         }
       ]
     },
@@ -975,20 +983,28 @@
     ],
     "publishedAt": "2026-03-05",
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2024JC022193",
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024JC022193",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "Can the downward acceleration of particles near an individual crest indicate breaking more directly than a bulk depth-limited criterion?"
+          "heading": "1. Introduction",
+          "text": "The study tests a dynamic way to flag individual breakers: use the acceleration of a moving surface particle rather than relying solely on whitewater or a wave-height-to-depth threshold."
         },
         {
-          "heading": "Approach",
-          "text": "The researchers track surf-zone tracers using stereo imagery at Sylt, Germany, and compare the acceleration diagnostic with visual identification of breaking for 99 events."
+          "heading": "2. Breaking criteria",
+          "text": "The Longuet-Higgins argument gives a downward acceleration of half gravity at the crest of a limiting regular wave. Whether that marks breaks in shallow, irregular field conditions is the paper's empirical question."
         },
         {
-          "heading": "Findings",
-          "text": "The criterion distinguished breaking and non-breaking events in the observed set. It provides a possible diagnostic for phase-resolving models, but the evidence does not establish one numerical threshold for all beach and wave conditions."
+          "heading": "3. Field campaign and data processing",
+          "text": "Synchronized stereo cameras track floating tracers off Sylt, Germany. The study selected 51 sufficiently visible trajectories covering 99 crest events. Smooth trajectory fits are differentiated twice to obtain vertical acceleration; overfitting can create artificial acceleration peaks."
+        },
+        {
+          "heading": "4. Results",
+          "text": "Using −0.5g, the procedure identifies all 14 visually confirmed breakers and correctly rejects 81 of 85 non-breakers (F1 = 0.875). The four extra detections matter when interpreting the threshold as a classifier."
+        },
+        {
+          "heading": "5. Discussion",
+          "text": "Acceleration is potentially useful for identifying modeled breaking onset, but performance here comes from one small selected field sample. The threshold is not a measure of dissipated energy, breaker quality or surfer safety."
         }
       ]
     },
@@ -1242,16 +1258,20 @@
       "source": "https://www.sciencedirect.com/science/article/pii/S002980182604607X",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "Does living dune vegetation provide the same erosion protection with and without repeated storm-driven overtopping?"
+          "heading": "Question and design reported",
+          "text": "The flume tests compare dune profiles with live, intact Oenothera drummondii against unvegetated profiles under waves and elevated water levels. The distinction between attack without overtopping and flow over the crest is central."
         },
         {
-          "heading": "Approach",
-          "text": "Six flume conditions vary water depth and wave height, comparing unvegetated profiles with dunes planted with Oenothera drummondii."
+          "heading": "Findings without overtopping",
+          "text": "The vegetated profiles have 17.69–44.37 cm² less eroded cross-sectional area in the reported comparisons. The area is a laboratory profile metric, not a beach-scale area or sediment volume saved."
         },
         {
-          "heading": "Findings",
-          "text": "Without overtopping, vegetation lowered dune retreat and maximum erosion height. Frequent overtopping spread the erosion over the profile and weakened the relative vegetation effect, although deposition around the toe still changed. These responses depend on the experimental profile and plant treatment."
+          "heading": "Findings under overtopping",
+          "text": "Once water passes over the crest, erosion is described as more spread over the profile rather than concentrated locally. The authors distinguish successive stages of local scour instead of treating erosion as constant through time."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract and highlights support the contrast between regimes, but do not by themselves establish scaling to a real dune or to other species. Use the full study before applying its empirical relationships or inferring the roots' independent contribution."
         }
       ]
     },
