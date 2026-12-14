@@ -102,20 +102,28 @@
     ]
   },
   "10.1016/j.coastaleng.2011.05.015": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2011.05.015",
+    "scope": "full-text",
+    "source": "https://svn.oss.deltares.nl/repos/xbeach/Courses/DSD_2017/00_software/XBeach/literature/Zijlema%2C%20Stelling%2C%20Smit_2011_SWASH%20An%20operational%20public%20domain%20code%20for%20simulating%20wave%20fields%20and%20rapidly%20varied%20flows%20in%20coastal%20wate.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "SWASH was developed to resolve individual waves and fast-changing coastal flows that are averaged out in a spectral wave model."
+        "heading": "1. Introduction",
+        "text": "SWASH was developed to simulate individual waves and rapidly changing coastal flows in the same model, from shoaling offshore to breaking, runup and flooding at the shoreline."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The code uses nonlinear shallow-water equations with nonhydrostatic pressure. It represents wave transformation and interactions with currents in the same model, with the moving shoreline part of the calculation."
+        "heading": "2. Governing equations",
+        "text": "The model adds non-hydrostatic pressure to the nonlinear shallow-water equations. Resolving the vertical pressure gradient lets the wave speed vary with frequency; additional vertical layers extend the range of wavelengths represented accurately."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The published applications cover wave transformation, breaking and runup as well as coastal inundation. The choice of configuration and validation data should follow the intended use; resolving individual waves is not the same as certifying a particular breaking event."
+        "heading": "3. Numerical implementation",
+        "text": "A staggered-grid finite-difference scheme conserves mass and momentum. Momentum conservation is important for reproducing the front of a broken wave as it travels like a bore. Wetting and drying track shoreline movement without allowing negative depths."
+      },
+      {
+        "heading": "4–5. Validation and computing performance",
+        "text": "Laboratory cases test shoaling, breaking, runup and wave-driven circulation. On a barred beach with rip channels, the model reproduced the broad changes in wave height, setup and currents. Parallel runs reduced time for that case, though efficiency declined at higher core counts."
+      },
+      {
+        "heading": "6. Concluding remarks",
+        "text": "In the linear progressive-wave tests, two equally thick layers were adequate for kd up to about 3, while three unequally spaced layers extended accurate dispersion to about 16. These benchmarks guide vertical resolution; they do not justify assuming the same accuracy for every breaking-wave application."
       }
     ]
   },
@@ -526,20 +534,28 @@
     ]
   },
   "10.1029/2010jf001891": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1029/2010jf001891",
+    "scope": "full-text",
+    "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2010JF001891",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Long-term shoreline response to sea-level rise depends on more than one forcing, so the authors predict probabilities rather than a single retreat rate."
+        "heading": "1. Introduction",
+        "text": "Rather than turning coastal vulnerability into a single score, the authors test whether a Bayesian network can estimate probabilities for long-term erosion, stability and accretion under different rates of relative sea-level rise."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "A Bayesian network uses U.S. Atlantic coastal data for relative sea-level change, waves, tides, geomorphology, slope and shoreline trend. Hindcast outcomes are compared with predictions from the prior distribution alone."
+        "heading": "2. Methods",
+        "text": "The network learns from historical U.S. Atlantic coast records. It links relative sea-level rise, wave height, tidal range, coastal slope and geomorphic setting to classes of shoreline change. Supplying values for some inputs updates the probabilities while accounting for unknown inputs."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The network classified about 71% of cases correctly and improved on the prior by the reported skill scores. Higher sea-level-rise rates increased the probability of erosion, but strong accretion was poorly predicted; the model is better suited to regional screening than site-specific design."
+        "heading": "3. Results",
+        "text": "The network identified the observed class in 71% of evaluated cases, with a Brier skill score of 0.77 relative to the prior. Conditioning only on relative sea-level rise above 3.16 mm/year raised the probability of erosion from 42.5% to 57% in this dataset."
+      },
+      {
+        "heading": "4. Discussion",
+        "text": "Erosion is more readily distinguished in settings with high relative sea-level rise; accretion is poorly predicted. Inconsistent historical shoreline records and omitted controls such as sediment budgets, engineering structures and inlets constrain the estimates."
+      },
+      {
+        "heading": "5. Conclusions",
+        "text": "Posterior probabilities can be mapped to communicate uncertainty, not just the most likely class. The result is a statistical relationship calibrated to observed conditions, not a process-based forecast for sea-level rise outside the historical range."
       }
     ]
   },
@@ -1070,20 +1086,24 @@
     ]
   },
   "10.1061/(asce)ww.1943-5460.0000128": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1061/(asce)ww.1943-5460.0000128",
+    "scope": "full-text",
+    "source": "https://repositorio.lnec.pt/jspui/bitstream/123456789/1003865/1/Journal%20of%20Waterway_Port_Coastal%20and%20Ocean%20Engineering_ASCE_2012_Mendonca_et_al.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "The proposed Leirosa reef is intended to improve the range of surfable waves while serving a coastal-protection purpose."
+        "heading": "Introduction and surf criteria",
+        "text": "Mendonça and colleagues test whether a proposed reef off Leirosa could create surfable waves while offering coastal protection. Their criteria distinguish breaker type and height from peel angle, which controls how fast a surfer must move along the breaking wave."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The numerical study compares 45° and 66° reef configurations under two wave conditions and two tidal levels. Surf criteria include breaker type, peel angle, breaking height and currents."
+        "heading": "Numerical setup",
+        "text": "The team uses the Boussinesq-type COULWAVE model with local bathymetry. It compares a no-reef baseline with triangular reefs of 45° and 66°, under representative surfing and storm conditions."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "Both configurations met surf criteria in the model. The steeper plan angle was judged better suited to standard surfers, the narrower angle to advanced surfers. The authors call for a morphodynamic evaluation before making claims about coastal protection."
+        "heading": "Reef performance: surfability",
+        "text": "In the common 1.5 m, 9 s wave case, both geometries produce plunging breakers, with heights near 2.5 m at the apex. The 45° reef yields longer rides suited to more advanced surfers, while the 66° reef gives peel angles better suited to typical surfers. The tested storm waves do not produce favourable surf."
+      },
+      {
+        "heading": "Reef performance: currents and limits",
+        "text": "Mean currents can either support steadier breaking or oppose waves and steepen them, depending on the case. Convergent flow near shore suggests potential deposition but does not measure sediment transport. The study is a preliminary design comparison; coastal protection needs a morphodynamic evaluation."
       }
     ]
   },
