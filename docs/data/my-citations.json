@@ -272,6 +272,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2024.104536"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://oskar-bordeaux.fr/bitstream/handle/20.500.12278/205060/1-s2.0-S037838392400084X-main.pdf?isAllowed=y&sequence=2",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Satellite-derived waterlines are plentiful but noisy at Truc Vert, a high-energy meso-macrotidal beach in southwest France. The authors test whether these observations can still constrain an equilibrium shoreline model without the beach surveys that normally support local corrections."
+        },
+        {
+          "heading": "Data and methods",
+          "text": "The study compares calibration with differently processed satellite series against field measurements. An alongshore averaging window reduces the influence of beach cusps and other local variations. Simulated annealing searches for parameters that let the model explain a shared signal in the observations when driven by good wave forcing."
+        },
+        {
+          "heading": "Results",
+          "text": "Alongshore averaging was enough for useful calibration in the tested case; more elaborate, site-specific corrections did not substantially improve model skill. Subsampling experiments showed that keeping enough observations matters, even when individual satellite waterlines are imperfect."
+        },
+        {
+          "heading": "Discussion",
+          "text": "This result is about recovering a model response, not making untreated satellite positions accurate at each date. Wave forcing, sampling frequency and the width of the averaging window matter. An averaging window that removes morphological noise at one beach could erase useful structure elsewhere."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "For comparable cross-shore-dominated beaches, test whether simple alongshore averaging and dense imagery provide enough information before investing in complex corrections. The study does not justify ignoring tidal effects in raw shoreline comparisons or assuming the same result at sites with strong alongshore transport gradients."
+        }
+      ]
     }
   },
   {
@@ -303,6 +329,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/esp.70221"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/esp.70221",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A model tuned with fixed parameters can fit conditions in its calibration window but respond differently when the wave climate changes. The authors test whether allowing parameters to evolve adds skill beyond what comes from correcting modelled shoreline position when new observations arrive."
+        },
+        {
+          "heading": "Sites and methods",
+          "text": "At Perranporth, Porsmilin and Truc Vert, the team applies a dual state–parameter ensemble Kalman filter to the Davidson equilibrium model. The shoreline measurements let the filter adjust both the simulated position and model parameters. Results are compared against a well-calibrated stationary baseline."
+        },
+        {
+          "heading": "Results",
+          "text": "Time-varying free parameters did not substantially improve skill relative to that stationary baseline. Most of the skill gain occurred at the observation correction, not because estimated parameter changes improved the model between observations."
+        },
+        {
+          "heading": "Discussion",
+          "text": "A moving parameter can compensate for missing physics or imperfect observations. Correlation with a wave variable is useful for forming a hypothesis, but it does not by itself establish a physical parameter law that transfers between beaches."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Separate analysis skill directly after assimilation from independent predictive skill. This case supports using new observations to keep the simulated shoreline on track, while leaving open whether time-varying parameters can improve unobserved forecasts when their changes can be predicted independently."
+        }
+      ]
     }
   },
   {
@@ -329,6 +381,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/2017jf004227"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/2017JF004227",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Shoreline rotation does not show on its own how the nearby sandbar is moving. At Tairua, a single-barred embayed beach, the authors ask which movements occur together and which appear independently."
+        },
+        {
+          "heading": "Data and methods",
+          "text": "The authors apply principal component analysis to the observed shoreline and barline and distinguish coupled modes from modes dominated by one feature. They compare these patterns with the combined output of four equilibrium models for the migration and rotation of the shoreline and bar."
+        },
+        {
+          "heading": "Results",
+          "text": "Two coupled modes explain about 65% of the observed variability. In one, the shore and bar migrate cross-shore in opposite directions while rotating the same way. In the other, both migrate in the same direction while the curvature of the bar changes, a pattern described as breathing. Smaller modes describe rotation of one feature largely independently of the other."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The equilibrium models link these movements partly through the correlation of wave energy and direction. Shore and bar rotations can occur simultaneously even though their main environmental drivers differ. Co-occurrence therefore does not prove that the two features directly drive one another."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Tracking both lines separates changes in orientation, mean position and curvature that would be difficult to identify from the shoreline alone. These modes describe the observed single-barred embayment; the same split should be checked rather than assumed at another beach."
+        }
+      ]
     }
   },
   {
