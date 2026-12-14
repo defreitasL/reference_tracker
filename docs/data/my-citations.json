@@ -117,6 +117,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2021.103960"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://web.unican.es/portal-investigador/publicaciones/detalle-publicacion?pi=ART11599",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "IH-LANS is intended to estimate multi-decadal shoreline change where nourishment, seawalls, groynes and breakwaters affect the shoreline alongside waves and water levels. The paper asks whether a reduced-complexity model can represent this combination over a substantial coastal reach."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The model couples hybrid offshore-to-nearshore wave propagation to shoreline evolution that combines cross-shore and alongshore processes with human interventions. An extended Kalman filter assimilates shoreline observations to help constrain the free parameters."
+        },
+        {
+          "heading": "Application and findings reported",
+          "text": "The authors simulated a 40 km reach of the Spanish Mediterranean coast over 1990–2020 using climate forcing and satellite-derived shorelines. They report shoreline-position RMSE below 10 m while representing dated construction, removal and nourishment interventions."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract does not establish how the error varies by site, intervention or prediction period, or how much the assimilation accounts for the reported fit. The case is evidence for an application on this reach, not a transferable accuracy guarantee."
+        }
+      ]
     }
   },
   {
@@ -145,6 +167,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/2017jf004367"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2017JF004367",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Coastal response depends on how the mix of wave heights, periods and directions changes, not just on a rise in average wave height. The paper develops a way to connect shifts in basin-scale weather to evolving patterns of shoreline erosion and accretion."
+        },
+        {
+          "heading": "Hybrid downscaling",
+          "text": "The authors first translate atmospheric states into offshore wave and wind statistics. They then combine numerical wave propagation and statistical reconstruction to transfer those conditions to the nearshore. The resulting directional wave climate drives a coastline-shape model through changes in gradients of alongshore transport."
+        },
+        {
+          "heading": "Carolinas case study",
+          "text": "The reconstruction distinguishes decades with different contributions from storm types, including tropical cyclones. The direction of the strongest waves matters: shifts in directional asymmetry can redistribute the pattern of coastal erosion and accretion instead of simply making erosion stronger everywhere."
+        },
+        {
+          "heading": "Results and comparison with observations",
+          "text": "The hindcast produced switches in the geography of predicted shoreline trends that qualitatively resemble changes in the historical shoreline record. It suggests that climate shifts can contribute changes in local rates of metres per year, but sparse early shorelines and inlet openings complicate attribution."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "The method provides a computationally efficient link from weather regimes to coastal forcing and planform response. It estimates the climate-driven component under model assumptions; it does not separate every local intervention or supply a small-scale forecast of beach position."
+        }
+      ]
     }
   },
   {
@@ -172,6 +220,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/2018jf004790"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018jf004790",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "COCOONED is designed to link waves and water levels to shoreline position and foredune erosion across multiple timescales. The objective is to extend the spatial and temporal reach of relatively short beach survey records without losing the important modes of change."
+        },
+        {
+          "heading": "Model and case study",
+          "text": "The framework downscales large-scale forcing and couples model components for cross-shore and alongshore shoreline change and dune erosion. It is trained with seasonal profiles from 2004–2014 for the North Beach sub-cell of the Columbia River Littoral Cell, then used to reconstruct 1979–2014 along about 40 km of Washington coast."
+        },
+        {
+          "heading": "Results",
+          "text": "The dominant simulated spatial pattern was an accretional reorientation, with stronger progradation south of the Copalis River. Other modes described cross-shore breathing and alternating rotation. The breathing mode was mainly seasonal but contained some rotational structure too: an apparent rotation is not uniquely attributable to alongshore transport."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The longer reconstruction allows associations with climate indices and gives a view of variability across a wider range of years. Earlier reconstructed positions do not have the same direct profile constraints as the training period. Mode fractions describe variation in this case, not universal shares of physical processes."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "The approach is useful for probing how changes in wave climate can affect both shoreline shape and erosive conditions at dunes. For another coast, test the local forcing and the separation between long-term sediment supply, cross-shore oscillations and alongshore change before interpreting historical model runs."
+        }
+      ]
     }
   },
   {
