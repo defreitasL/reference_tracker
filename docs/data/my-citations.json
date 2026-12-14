@@ -430,6 +430,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.2112/03-0071.1"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://bioone.org/journals/journal-of-coastal-research/volume-2005/issue-214/03-0071.1/Shoreline-Definition-and-Detection-A-Review/10.2112/03-0071.1.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A shoreline looks like a line on a map, but on a beach it moves with tides, waves and morphology. The review separates decisions about what physical feature will represent the shoreline from decisions about how to locate it in a survey or image."
+        },
+        {
+          "heading": "Shoreline indicators",
+          "text": "The review distinguishes visible proxies such as a wet–dry boundary or a previous high-water mark from an intersection at a specified reference elevation. It also discusses extracting a boundary from image properties when the proxy is not obvious to a reader. These definitions can give systematically different positions even on the same day."
+        },
+        {
+          "heading": "Data and detection",
+          "text": "Historical maps, aerial photographs, field profiles, GPS and remotely sensed imagery support different indicators and time spans. Visual interpretation can make use of contextual cues, while automated extraction can improve consistency across many images. Both depend on georeferencing, resolution and the ability to identify the chosen feature."
+        },
+        {
+          "heading": "Implications for change analysis",
+          "text": "Before combining shoreline records, record the indicator, datum, observation method and positional uncertainty. A data-source change can create a false movement if a visual proxy is treated as equivalent to an elevation contour. Choose the indicator for the question instead of assuming that the most accessible one is comparable."
+        }
+      ]
     }
   },
   {
@@ -454,6 +476,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1088/0266-5611/30/11/114007"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.tonyohagan.co.uk/academic/pdf/simmach.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Even at the correct physical parameter values, a simplified simulator can disagree systematically with reality. The paper separates this model discrepancy from measurement error and from uncertainty about the parameters themselves."
+        },
+        {
+          "heading": "Calibration framework",
+          "text": "The observations can inform both parameters and a discrepancy function. If changing a parameter and changing the discrepancy can produce similar effects on the output, the data may not determine which explanation is right. Adding a flexible discrepancy term does not automatically make physical parameters identifiable."
+        },
+        {
+          "heading": "Illustrative example and theory",
+          "text": "The paper compares ignoring discrepancy, using a weakly informed discrepancy model and incorporating relevant prior knowledge. Ignoring discrepancy can bias estimated parameters and predictions. A flexible discrepancy can improve interpolation yet still leave extrapolations and inferred physical parameters biased."
+        },
+        {
+          "heading": "Discussion and implications",
+          "text": "An informative discrepancy prior can encode physically defensible behaviour and separate some effects that observations cannot resolve. Good prediction near measured conditions is not proof that parameters are physically correct. For shoreline models, this suggests checking calibration under competing discrepancy assumptions before interpreting a tight posterior or extrapolating to new forcing."
+        }
+      ]
     }
   },
   {
@@ -487,6 +531,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.5194/esurf-12-819-2024"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://esurf.copernicus.org/articles/12/819/2024/",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper separates errors caused by the morphodynamic model from errors inherited from the waves and water levels used to drive it. Castell, an embayed Mediterranean beach, provides a test where an error in incoming direction can alter the predicted sign and pattern of shoreline rotation."
+        },
+        {
+          "heading": "Data and experiments",
+          "text": "XBeach and Q2Dmorfo were tested over six months. The experiments compared local instrument records, nearby buoy waves propagated using SWAN and regional hindcast waves, and also varied the water-level source. This setup tests whether changing forcing can materially alter results without changing the model structure."
+        },
+        {
+          "heading": "Results",
+          "text": "Propagated buoy waves produced changes broadly consistent with the runs using local measurements. The regional hindcast contained a directional bias and did not reproduce the observed rotation well; recalibrating Q2Dmorfo did not recover good skill for that forcing. Switching sea-level sources mattered much less at this small-tidal-range beach."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Forcing errors can accumulate through the six-month simulation rather than affect only the worst storm. XBeach showed greater sensitivity to wave source in this case. Calibration and repeated realisations also mattered for representing storm erosion without over-interpreting one draw of wave grouping."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Check the nearshore directional distribution of candidate wave forcings before tuning a morphodynamic model. Carefully propagated buoy observations are a useful independent benchmark. The weak water-level sensitivity observed at Castell is not a reason to neglect water level on higher-tidal-range coasts."
+        }
+      ]
     }
   },
   {
