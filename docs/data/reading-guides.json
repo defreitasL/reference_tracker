@@ -153,37 +153,49 @@
   },
   "10.1016/j.coastaleng.2021.103983": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2021.103983",
+    "source": "https://web.unican.es/portal-investigador/publicaciones/detalle-publicacion?pi=ART12003",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "A single shoreline coordinate cannot describe changes in both the mean position and the planform of an embayed beach."
+        "heading": "Question addressed",
+        "text": "An embayed beach can rotate and translate across shore while changing curvature. The paper asks whether those responses can be described for the full beach with a lightweight whole-planform model."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "IH-MOOSE combines equilibrium expressions for cross-shore movement, planform and rotation. Wave-driven displacement and orientation are represented separately and brought together as a changing outline; Narrabeen–Collaroy is among the application sites."
+        "heading": "Model reported",
+        "text": "IH-MOOSE brings together cross-shore, shoreline-planform and rotation equilibrium formulations. Rather than evolving each transect separately, it represents the geometry of the embayment as a whole over months to decades."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The contribution is an efficient way to reproduce the spatial pattern of shoreline change, including the opposite movement expected at the ends during rotation. The inferred rotation and displacement are model components rather than direct measurements of sediment flux."
+        "heading": "Case and findings reported",
+        "text": "At Collaroy–Narrabeen, the model reproduces important patterns in erosion and accretion, changing shoreline orientation and dry beach area. Agreement in those outputs does not establish uniform accuracy at every transect or forcing condition."
+      },
+      {
+        "heading": "Limits of this guide",
+        "text": "The published abstract describes one Australian case, not a transfer test across multiple embayments. Consult the article for the precise planform assumptions, calibration procedure and error metrics before applying it elsewhere."
       }
     ]
   },
   "10.1016/j.coastaleng.2021.104027": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2021.104027",
+    "scope": "full-text",
+    "source": "https://research-repository.griffith.edu.au/server/api/core/bitstreams/4627106e-ce70-46d1-aec3-c81b126fdd2c/content#page=1",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Can sediment pass a multipurpose artificial reef, or does the reef mainly trap or redirect it along the beach?"
+        "heading": "Introduction",
+        "text": "Twenty years after Narrowneck Reef was built, the study asks how it affects the movement of sand and adjacent bars, rather than assuming that a reef designed for surfing behaves like an emerged breakwater."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The authors examined sediment pathways and the response of the nearshore bar around an artificial reef and related them to obliquely forced currents in the vicinity of the structure."
+        "heading": "Study site and methods",
+        "text": "Ten surveys over 21 months cover the dune to about 10 m water depth. The survey patterns are interpreted alongside 60 simulations with a calibrated hydrodynamic model to distinguish pathways under different waves and water levels."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "Sediment could bypass the seaward end, oblique forcing created a downdrift deposition zone, and the updrift bar crest tended to be higher. A structure can thus both store and pass sand; those pathways matter independently of whether it improves breakers."
+        "heading": "Results",
+        "text": "Bypassing is usually inshore, but large oblique waves can drive transport around the offshore end. Oblique currents also create a sheltered downdrift zone where sand deposits, while the bar crest is often higher on the updrift side."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Current deflection and the accumulation of sand updrift explain more of the observed short-term morphology than wave-energy dissipation alone. Onshore bar migration can leave an offset across the reef even at low wave obliquity."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "A reef can store sediment without completely blocking bypass. Monitoring should extend past both tips and the surf-zone bar; the observed 21 months do not establish a universal long-term response."
       }
     ]
   },
@@ -636,20 +648,28 @@
     ]
   },
   "10.1029/2022jc019013": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1029/2022jc019013",
+    "scope": "full-text",
+    "source": "https://research.tudelft.nl/files/150386900/JGR_Oceans_2023_Silva_Dynamics_of_the_Wave_Driven_Circulation_in_the_Lee_of_Nearshore_Reefs.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "A reef can change whether wave-driven currents converge or diverge at the shore behind it. The paper asks what governs that switch."
+        "heading": "Introduction",
+        "text": "A submerged reef can create either two or four circulation cells behind it. The difference matters because it changes where flows converge near the beach; simple wave-shadow reasoning cannot explain both patterns."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "A phase-resolving model was used to compare two- and four-cell circulation across different reefs, waves and water levels. The authors diagnosed the forces behind the mean currents instead of only mapping the flow."
+        "heading": "Methods and model setup",
+        "text": "The authors vary water levels, waves, reef dimensions and friction, and beach slope in phase-resolving SWASH simulations. Rather than infer drivers from velocity alone, they diagnose depth-integrated momentum terms using the model's own discretization."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The balance depended on differences in wave setup between the sheltered and exposed beaches. Reef roughness, reef distance from shore and beach slope most often changed the flow regime in the tested scenarios; this is a circulation result, not a surf quality score."
+        "heading": "Results",
+        "text": "Alongshore pressure gradients explain much of the difference between the two patterns. In the two-cell cases, shoreline setup at the reef center exceeds setup at the exposed beach. In four-cell cases, bottom stress from onshore reef flow reduces lee setup enough to reverse that contrast."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Wave breaking contributes through radiation stress, but reef friction and the resulting mean currents can counteract its effect on setup. Changing reef submergence or geometry therefore affects more than wave shelter."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "Diagnose the setup contrast and momentum balance before inferring the circulation regime. These idealized flow simulations identify mechanisms, not observed sediment change or surf amenity at a specific reef."
       }
     ]
   },
