@@ -363,16 +363,20 @@
       "source": "https://pubs.usgs.gov/publication/70283950",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "Can a common framework explain multi-year shoreline behaviour across coasts where waves, water-level changes and sediment transport have quite different roles?"
+          "heading": "Question addressed",
+          "text": "An equilibrium model can track beach movement over individual energetic events and still miss its slower trajectory. The authors ask whether waves alone explain the decadal component, or whether climate and water levels also need to enter the sediment-transport description."
         },
         {
-          "heading": "Approach",
-          "text": "The authors compare predictions at Narrabeen–Collaroy in Australia, Madeira Beach in Florida and Ontonagon on Lake Superior. The companion data expose individual wave-driven, alongshore and water-level terms as well as an unresolved component."
+          "heading": "Study design reported",
+          "text": "The reduced-complexity model is tested across an exposed Australian embayment (Narrabeen–Collaroy), a lower-energy Florida barrier island (Madeira Beach) and a Michigan lake frontage with large water-level changes (Ontonagon). The analysis separates short fluctuations from slower evolution and includes blind forecasts exceeding ten years."
         },
         {
-          "heading": "Findings",
-          "text": "The comparison includes blind forecasts exceeding ten years. Climate variability had a persistent effect on the decadal change not explained by waves alone, but waves, water level and climate differed in relative importance. When reusing the companion data, distinguish a climate index fit using only the calibration interval from one fit over the whole record."
+          "heading": "Main result reported",
+          "text": "The authors conclude that the persistent evolution cannot be explained by waves alone at these sites; water levels and climate modulation also help explain long-term transport. The comparison matters for long holdouts: comparable short-term skill does not establish a model's ability to recover decadal change."
+        },
+        {
+          "heading": "What is not established by the abstract",
+          "text": "Site-by-site error metrics, the climate predictors and the relative contribution of each forcing are not quantified here; the paper and its companion USGS data release are needed to judge those details."
         }
       ]
     },
@@ -428,16 +432,20 @@
       "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JF009199",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "The study asks how much of breaker-bar growth can be associated with the migration of bedforms rather than represented only as a bulk sediment-transport term."
+          "heading": "Question and setup",
+          "text": "A large two-dimensional flume experiment at Oregon State University investigates whether migrating metre-scale bedforms deliver appreciable sediment to a much larger shore-parallel breaker bar."
         },
         {
-          "heading": "Approach",
-          "text": "A two-dimensional laboratory experiment follows when megaripples appear, how they migrate and how the volume of the breaker bar changes under different wave conditions."
+          "heading": "Observed migration",
+          "text": "Bedforms on the seaward flank moved landward. In the trough on the shoreward side, irregular bedforms moved offshore when spilling dominated, then reversed as breaking shifted toward plunging. Early in the experiment, migration from opposite sides therefore converged on the bar."
         },
         {
-          "heading": "Findings",
-          "text": "Ripples in the landward trough moved offshore under spilling waves and reversed as plunging became dominant. Seaward ripples moved toward the bar. The two pathways together represented up to about 20% of bar growth during particular energetic periods, not a universal fraction."
+          "heading": "Estimated contribution",
+          "text": "The authors attribute roughly one tenth of the bar's volumetric growth to form transport from the trough and another tenth to the outer side. The estimate concerns active migration under energetic forcing, not all sediment transport or the net growth of a natural bar."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract does not give the uncertainty in the volume accounting or establish coastal transferability. Treat the combined 20% as a first-order estimate from a 2D experiment, not a closure coefficient."
         }
       ]
     },
@@ -766,20 +774,24 @@
       "source": "https://cronfa.swan.ac.uk/Record/cronfa72847/Download/72847__37792__cb3b366902df496ab74b71070b19b0ac.pdf",
       "sections": [
         {
-          "heading": "Study site and observations",
-          "text": "The study uses weekly shoreline position and offshore wave height and period at Hasaki Beach, Japan, over 1987–2019. A weekly record can describe seasonal change, but does not retain the chronology of every storm within a week."
+          "heading": "1. Introduction",
+          "text": "A single shoreline forecast hides uncertainty in the model and in future wave forcing. The study treats those as separately testable sources of spread."
         },
         {
-          "heading": "Methods",
-          "text": "The authors run an autoregressive LSTM with Monte Carlo dropout, independently trained bootstrap ensembles and a hybrid. They evaluate the median forecast alongside interval width and realised coverage, then use 100 stochastic wave scenarios to propagate forcing uncertainty into threshold exceedance."
+          "heading": "2. Study site",
+          "text": "Hasaki provides long hourly wave records and dense profiles. Cross-shore surveys were daily until 2011 and weekly thereafter, so observations are not equally frequent throughout."
         },
         {
-          "heading": "Results",
-          "text": "Median RMSEs were 14.04 m for dropout, 11.61 m for the deep ensemble and 12.19 m for the hybrid. Mean widths of the 90% interval were 13.12, 40.24 and 44.84 m respectively. Dropout alone undercovered, so its tighter envelope did not mean it was better calibrated."
+          "heading": "3. Methods",
+          "text": "An autoregressive LSTM uses its earlier predictions. The authors compare stochastic dropout at inference, separately trained models based on different data subsets, and their combination. Only 88 of 100 ensemble members pass the initial performance filter, making the resulting intervals conditional on that filter."
         },
         {
-          "heading": "Discussion",
-          "text": "The width varied across the seasonal forcing scenarios; this is not a climate-change projection. The authors also note that ensemble filtering can remove extremes and the realism of subweekly sequences was not tested. For another model, compare empirical coverage and width rather than transferring these intervals."
+          "heading": "4. Results",
+          "text": "The ensemble median yields 11.6 m RMSE and Mielke skill of 0.82. Varying the training subset widens predictions more than dropout alone. Winter envelopes are wider; stochastic future wave inputs yield a 90% envelope about 20% wider than the observed shoreline variability used for comparison."
+        },
+        {
+          "heading": "5. Conclusions",
+          "text": "The framework gives a distribution and can support threshold-exceedance analysis, but its spread reflects the selected models and forcing scenarios. An interval's nominal level is not a guarantee of matching observed coverage elsewhere."
         }
       ]
     },
