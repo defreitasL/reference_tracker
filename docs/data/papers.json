@@ -1198,16 +1198,20 @@
       "source": "https://www.sciencedirect.com/science/article/pii/S2352485526009576",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "The authors investigate how wind-sea and swell differ along the southeastern Buenos Aires coast and which weather patterns accompany severe wind-sea events."
+          "heading": "Question and record",
+          "text": "Measurements at Quequén provide about 7.5 years of observations in two periods separated by a nine-year gap. The paper distinguishes locally generated wind-sea from swell, asking which weather patterns accompany unusually high wind waves."
         },
         {
-          "heading": "Approach",
-          "text": "They use approximately 7.5 years of in-situ records with a nine-year gap, then examine severe events with ERA5 pressure fields and WAVERYS wave data. Spectral wave observations were not available."
+          "heading": "Method reported",
+          "text": "The analysis uses measured wave heights, directions and peak periods, but not wave spectra. It defines extremes using the 99th-percentile height of 3.55 m, then relates those events to ERA5 pressure patterns and WAVERYS wave fields."
         },
         {
-          "heading": "Findings",
-          "text": "Wind-sea was higher on average than swell in the observations (2.41 m versus 1.03 m). Severe cases were associated with deep extratropical cyclones; offshore heights reached 8 m in three case studies, not as the mean conditions at the recording site."
+          "heading": "Results reported",
+          "text": "Wind-seas are higher and shorter-period on average than swells in this sample. Two pressure modes explain 82% of variance, capturing a recurring offshore low and continental high. Three detailed cases suggest an offshore generation region around 35–37° S."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The 82% refers to variance in pressure fields, not wave-height forecast skill. The event threshold is sample-specific; neither the interrupted observation series nor those cyclone cases establish a design return level or surf-break quality."
         }
       ]
     },
@@ -1391,16 +1395,20 @@
       "source": "https://www.sciencedirect.com/science/article/pii/S0378383926001882",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "Can statistical indicators and machine-learning forecasts provide a consistent assessment of the changing Bhola Island shoreline in Bangladesh?"
+          "heading": "Question and setting",
+          "text": "Bhola Island sits in a highly mobile river delta. The authors use recent decades of shoreline observations both to map shifting erosion and accretion and to ask whether learned models retain skill at locations withheld from training."
         },
         {
-          "heading": "Approach",
-          "text": "The study combines historical shoreline indicators from DSAS with several prediction models and reports held-out performance rather than only training accuracy."
+          "heading": "Method reported",
+          "text": "Landsat-derived waterlines use the modified normalized difference water index. DSAS summarizes 1990–2025 shoreline change along roughly 123.5 km, and multiple learning algorithms are compared on their ability to predict rates at unseen transects."
         },
         {
-          "heading": "Findings",
-          "text": "The authors found retreat along 1,798 of 2,244 transects over the study record, particularly in central and northern sectors. The modelled continuation of retreat is conditional on the fitted patterns and should not be read as an independently observed future outcome."
+          "heading": "Results reported",
+          "text": "Random Forest shows the lowest reported errors (MAE 6.64 m/year and RMSE 33.49 m/year), but every model has negative held-out R², from −0.07 to −3.12. Winning the comparison did not mean beating a mean-prediction baseline."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The rates describe historical behavior and are not validated forecasts for new sites. The large gap between MAE and RMSE warrants checking individual extreme errors and the split design in the article before operational use."
         }
       ]
     },
@@ -1516,19 +1524,23 @@
     ],
     "readingGuide": {
       "scope": "abstract",
-      "source": "https://doi.org/10.1016/j.apor.2026.105343",
+      "source": "https://scixplorer.org/abs/2026AppOR.17705343C/abstract",
       "sections": [
         {
-          "heading": "Research question",
-          "text": "When spits or islands divide or join, changes in the ordering of vector points can create asymmetric model behaviour and artificial sediment loss."
+          "heading": "Numerical problem",
+          "text": "A coastline represented as linked nodes can change connectivity when spits breach or islands join. Processing each event sequentially can make even a symmetric setup evolve asymmetrically simply because the node list is read in a different order."
         },
         {
-          "heading": "Approach",
-          "text": "The authors manipulate connections between shoreline nodes rather than relying on their ordering. They test repeated events on idealised islands and use the Fudu Estuary, China, as a field example."
+          "heading": "Method reported",
+          "text": "The ShorelineS update modifies links between nodes so that multiple splitting or merging events can be treated together. The authors test idealized splitting and merging cases and apply the method at the Fudu Estuary, China."
         },
         {
-          "heading": "Findings",
-          "text": "The new formulation preserved symmetry in the idealised tests and improved conservation, but strong smoothing could still remove substantial area. In the estuary application, modelled landform areas were within 13% of observations."
+          "heading": "Results reported",
+          "text": "The symmetry index stays at 1 in the reported tests. Without smoothing, relative area remaining is 0.92 for splitting and 0.99 for merging. With smoothing, losses can still be large. In the estuary example, modeled landform areas differ from observed areas by at most 13%."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The area metric corresponds to sediment volume only if the active-profile height is constant. Preserving symmetry does not guarantee sediment conservation; inspect smoothing choices and setup before transferring the performance to another coast."
         }
       ]
     },
