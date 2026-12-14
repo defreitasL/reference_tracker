@@ -36,7 +36,8 @@ const isEligible = (p) => p && typeof p.title === 'string' && hasDoi(p.doi)
   && Number.isInteger(p.year) && p.ranking?.year === p.year && /^Q[12]$/.test(p.ranking.quartile) && p.ranking.system === 'SJR' && validHttps(p.ranking.source);
 const isPersonal = (p) => p && typeof p.title === 'string' && p.title.trim() && typeof p.citation === 'string' && p.citation.trim();
 const personalMatches = (p,key) => stringList(p.topics).includes(key) || stringList(p.parentTags).includes(key);
-let citationText = {};
+let citationText = {}, readingGuides = {};
+const exampleDoi = "10.1038/s41598-025-02300-8";
 const paperSource = (p) => hasDoi(p.doi) ? doiHref(p.doi) : validHttps(p.url);
 const sourceLabel = (p) => hasDoi(p.doi) ? 'DOI: '+p.doi : 'Publication source ↗';
 const publicationLine = (p) => [p.journal,p.year || 'n.d.'].filter(Boolean).join(' · ');
@@ -55,10 +56,42 @@ function addMonths(date, months) {
   const end = new Date(Date.UTC(date.getUTCFullYear(),date.getUTCMonth()+months+1,0));
   return new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth(),Math.min(date.getUTCDate(),end.getUTCDate())));
 }
-function featureIsActive(value, today = new Date()) {
+function isRecentlyPublished(p, today = new Date()) {
+  const value = p.publishedAt;
   if (!isoDay.test(value || '') || !Number.isFinite(Date.parse(value))) return false;
-  const start = new Date(value);
-  return start <= today && today < addMonths(start, 2);
+  const date = new Date(value);
+  if (date.toISOString().slice(0,10) !== value) return false;
+  return date <= today && date >= addMonths(today, -3);
+}
+
+function readingGuideFor(p) {
+  const guide = p.readingGuide || (hasDoi(p.doi) && readingGuides[p.doi.toLowerCase()]);
+  const source = validHttps(guide?.source);
+  const scope = guide?.scope;
+  if (!source || !['full-text','abstract'].includes(scope)) return null;
+  const sections = Array.isArray(guide.sections) ? guide.sections.filter(x =>
+    typeof x?.heading === 'string' && x.heading.trim() && typeof x?.text === 'string' && x.text.trim()) : [];
+  return sections.length ? {scope, source, sections} : null;
+}
+
+function guideBlock(p) {
+  const guide = readingGuideFor(p);
+  const section = node('section',undefined,'detail-findings reading-guide');
+  section.append(node('h3','Reading guide'));
+  if (!guide) {
+    section.append(node('p','A source-checked reading guide is not available yet. See the findings and original paper below.'));
+    return section;
+  }
+  const full = guide.scope === 'full-text';
+  section.append(node('p',full ? 'Based on the full paper' : 'Abstract only · full-paper sections not verified','eyebrow'));
+  for (const item of guide.sections) {
+    const part = node('details');
+    part.style.marginBlock = '.65rem';
+    part.append(node('summary',item.heading),node('p',item.text));
+    section.append(part);
+  }
+  section.append(link(full ? 'Read the full-text source ↗' : 'Read the abstract source ↗',guide.source));
+  return section;
 }
 
 function showEmpty(msg,destination){
@@ -188,6 +221,7 @@ function renderDialog(p, invoker, personal=false) {
     if (hasDoi(p.doi)) foot.append(node('small',p.doi));
   }
   panel.append(top,title,by,journal,metrics);
+  if (readingGuideFor(p) || mode === 'newsletter') panel.append(guideBlock(p));
   if (!personal || bullets.length || p.summary) panel.append(findings);
   if (foot.childElementCount) panel.append(foot);
   panel.append(citationBlock(p,dialog,personal));
@@ -201,7 +235,7 @@ function renderDialog(p, invoker, personal=false) {
   close.focus();
 }
 
-function makeCard(p, personal=false) {
+function makeCard(p, personal=false, sample=false) {
   const card = node('article',undefined,'paper');
   const meta = node('div',undefined,'paper-meta');
   if (personal) {
@@ -210,7 +244,9 @@ function makeCard(p, personal=false) {
   }
   else meta.append(node('span',p.ranking.quartile,'badge '+p.ranking.quartile.toLowerCase()));
   meta.append(node('span',publicationLine(p)));
-  if (mode === 'newsletter') meta.append(node('span','Featured '+formatDay(p.featuredAt)));
+  if (mode === 'newsletter' && !sample) meta.append(node('span','Published '+formatDay(p.publishedAt)));
+  const guide = readingGuideFor(p);
+  if (mode === 'newsletter' && guide) meta.append(node('span',guide.scope === 'full-text' ? 'Full-text guide' : 'Abstract-only guide','badge personal-badge'));
   const heading = node('h2');
   const trigger = node('button',p.title,'paper-trigger');
   trigger.type = 'button';
@@ -222,7 +258,8 @@ function makeCard(p, personal=false) {
   const authors = stringList(p.authors);
   if (authors.length) card.append(node('small',authors.join(', ')));
   if (p.summary) card.append(node('p',p.summary));
-  if (mode === 'newsletter' && p.featureNote) {
+  if (mode === 'newsletter' && guide) card.append(node('p',guide.sections.map(x=>x.heading).join(' · '),'feature'));
+  if (mode === 'newsletter' && p.featureNote && !sample) {
     const why = node('p',undefined,'feature');
     why.append(node('strong','Why it matters: '),document.createTextNode(p.featureNote));
     card.append(why);
@@ -241,10 +278,16 @@ function makeCard(p, personal=false) {
 
 function renderPapers(papers, personal=false) {
   if (mode==='newsletter') {
-    const featured = papers.filter(p=>featureIsActive(p.featuredAt)).sort((a,b)=>b.featuredAt.localeCompare(a.featuredAt));
-    status.textContent = pluralize(featured.length,'current highlight');
-    if (!featured.length) return showEmpty('No new highlights in the current two-month window.',true);
-    results.replaceChildren(...featured.map(p=>makeCard(p)));
+    const recent = papers.filter(p=>isRecentlyPublished(p)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt) || byTitle(a,b));
+    status.textContent = pluralize(recent.length,'verified recent paper');
+    if (recent.length) results.replaceChildren(...recent.map(p=>makeCard(p)));
+    else showEmpty('No verified papers in the last three calendar months. Papers awaiting their publication-year SJR are not listed here.',true);
+    const example = papers.find(p=>p.doi.toLowerCase()===exampleDoi && !isRecentlyPublished(p));
+    if (example && readingGuideFor(example)) {
+      const area = document.getElementById('reading-example');
+      area.hidden = false;
+      area.querySelector('.results').replaceChildren(makeCard(example,false,true));
+    }
     return;
   }
   const filtered = mode==='personal-topic' ? papers.filter(p=>personalMatches(p,topic)) : mode==='topic' ? papers.filter(p=>p.topics?.includes(topic)) : papers;
@@ -296,10 +339,12 @@ async function setup() {
       renderPapers(personal.filter(isPersonal),true);
       return;
     }
-    const [data,citations] = await Promise.all([
+    const [data,citations,guides] = await Promise.all([
       load('papers.json'),
       mode==='home' ? Promise.resolve({}) : load('citation-text.json').catch(()=>({})),
+      mode==='home' ? Promise.resolve({}) : load('reading-guides.json').catch(()=>({})),
     ]);
+    if (guides && typeof guides === 'object' && !Array.isArray(guides)) readingGuides = guides;
     if (citations && typeof citations === 'object' && !Array.isArray(citations)) citationText = citations;
     if (!Array.isArray(data)) throw Error('Unexpected library data');
     const seen = new Set();

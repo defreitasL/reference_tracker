@@ -19,12 +19,12 @@ const server = http.createServer(async(req,res)=>{
     res.writeHead(200,{'Content-Type':types[path.extname(file)] || 'application/octet-stream'}).end(await fs.readFile(file));
   } catch { if (!res.headersSent) res.writeHead(404);res.end(); }
 });
-const rank = {system:'SJR',year:2023,quartile:'Q1',category:'Ocean Engineering',source:'https://www.scimagojr.com/',score:1.425};
-const main={title:'A test coastal model',authors:['Léa Coastal','Sam Doe'],doi:'10.1234/shore.demo',year:2023,journal:'An example journal',topics,keywords:['sediment plumes'],summary:'Test reference.',ranking:rank,findings:['Measured wave setup.','Tested three solutions.'],citations:{count:21,asOf:'2025-03-10',source:'Crossref',url:'https://api.crossref.org/works/10.1234/shore.demo'},featuredAt:'2025-01-31',featureNote:'The test illustrates a relevant new comparison.'};
+const rank = {system:'SJR',year:2025,quartile:'Q1',category:'Ocean Engineering',source:'https://www.scimagojr.com/',score:1.425};
+const main={title:'A test coastal model',authors:['Léa Coastal','Sam Doe'],doi:'10.1234/shore.demo',year:2025,journal:'An example journal',topics,keywords:['sediment plumes'],summary:'Test reference.',ranking:rank,findings:['Measured wave setup.','Tested three solutions.'],citations:{count:21,asOf:'2025-03-10',source:'Crossref',url:'https://api.crossref.org/works/10.1234/shore.demo'},publishedAt:'2025-01-31',readingGuide:{scope:'full-text',source:'https://example.com/paper',sections:[{heading:'Methods',text:'Compared three solutions.'}]},featureNote:'The test illustrates a relevant new comparison.'};
 const exactCitation='Coastal, L., & Doe, S. (2023). A test coastal model. An example journal, 4(2), 3–19. https://doi.org/10.1234/shore.demo';
 const shapleyCitation='Shapley, L. S. (1953). A value for n-person games. In Contributions to the Theory of Games (Vol. 2, pp. 307–317). Princeton University Press.';
 const personalFixture=[{title:'A value for n-person games',authors:['Lloyd Shapley'],doi:null,year:1953,journal:'Contributions to the Theory of Games',kind:'Book chapter',topics:['statistics'],parentTags:['optimization'],citation:shapleyCitation},{title:'Working with public coastal archives',authors:['Léa Coastal'],doi:'10.1234/personal.coast',year:1994,journal:'Field Notes',kind:'Journal article',topics:['shoreline-monitoring','research-tools','coastal-hazards'],citations:{count:0},citation:'Coastal, L. (1994). Working with public coastal archives. Field Notes. https://doi.org/10.1234/personal.coast'},{title:'A catalogue of coastal records',authors:['Sam Doe'],year:1970,doi:null,journal:'Public Archives',kind:'Book',topics:['morphodynamics'],citations:{count:32},citation:'Doe, S. (1970). A catalogue of coastal records. Public Archives.'}];
-const library = [main,{...main,doi:'10.1234/shore.older',title:'An older accepted paper',year:2022,ranking:{...rank,year:2022,quartile:'Q2',score:undefined},citations:null,findings:[],featuredAt:'2024-12-01'},{...main,doi:main.doi.toUpperCase()}, {...main,doi:'10.1234/ineligible',ranking:{...rank,year:2024}}, {...main,doi:'10.1234/not-yet',title:'An upcoming feature',citations:{count:0},featuredAt:'2025-04-01'}];
+const library = [main,{...main,doi:'10.1234/shore.older',title:'An older accepted paper',year:2022,ranking:{...rank,year:2022,quartile:'Q2',score:undefined},citations:null,findings:[],publishedAt:'2022-12-01',readingGuide:null},{...main,doi:main.doi.toUpperCase()}, {...main,doi:'10.1234/ineligible',ranking:{...rank,year:2024}}, {...main,doi:'10.1234/not-yet',title:'An upcoming feature',citations:{count:0},publishedAt:'2025-05-02'}];
 
 (async()=>{
   let browser;
@@ -89,11 +89,16 @@ const library = [main,{...main,doi:'10.1234/shore.older',title:'An older accepte
     assert.equal(await dialog.locator('.citation-note').count(),1);
     await dialog.getByRole('button',{name:'Close publication details'}).click();
     await page.goto(host+'/newsletter/');
-    await page.locator('#status').filter({hasText:'1 current highlight'}).waitFor();
+    await page.locator('#status').filter({hasText:'1 verified recent paper'}).waitFor();
     assert.match(await page.locator('.feature').innerText(),/relevant new comparison/);
-    await page.clock.setFixedTime(new Date('2025-03-31T00:00:00Z'));
+    await page.getByRole('button',{name:'A test coastal model'}).click();
+    await page.getByText('Based on the full paper').waitFor();
+    await page.locator('.reading-guide summary').filter({hasText:'Methods'}).click();
+    await page.getByText('Compared three solutions.').waitFor();
+    await page.keyboard.press('Escape');
+    await page.clock.setFixedTime(new Date('2025-05-01T00:00:00Z'));
     await page.reload();
-    await page.getByText('No new highlights in the current two-month window.').waitFor();
+    await page.getByText('No verified papers in the last three calendar months.',{exact:false}).waitFor();
     await page.goto(host+'/shoreline-monitoring/');
     await page.getByRole('link',{name:/Browse my citations for this topic/}).click();
     await page.locator('#status').filter({hasText:'1 reference found'}).waitFor();

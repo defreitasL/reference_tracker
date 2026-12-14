@@ -1,0 +1,28 @@
+{
+  "10.1038/s41598-025-02300-8": {
+    "scope": "full-text",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12116752/",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "text": "A good calibration does not necessarily identify a unique parameter set. The study asks how that ambiguity affects medium-term predictions of coastal bed change."
+      },
+      {
+        "heading": "Methods",
+        "text": "The authors ran 1,024 Delft3D simulations of the Dutch Sand Engine’s first 14 months, varying five influential parameters. They scored the runs against observations and used GLUE to estimate the spread in bed-change predictions."
+      },
+      {
+        "heading": "Results",
+        "text": "Runs broadly agreed on alongshore sediment redistribution, but the spread was greatest where the bed changed most, including around the spit. Some similarly skilled parameter sets still produced substantially different bed changes."
+      },
+      {
+        "heading": "Discussion",
+        "text": "Parameter dependence makes it unreliable to choose the best-looking value of each parameter separately. The findings come from one well-monitored nourishment; the balance between parameter and forcing uncertainty need not transfer to other beaches."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The authors favour ensembles over a single tuned run and recommend allowing for both parameter uncertainty and variability in wave forcing. At the Sand Engine, the two were of comparable magnitude."
+      }
+    ]
+  }
+}

@@ -18,7 +18,7 @@ The site follows the browser’s system theme until the sun/moon control is used
 
 Optional `citations: {count, source, asOf, url?}` stores an article-level snapshot from a linked source, separate from the journal-level SJR score. Optional `findings: ["…"]` hold independently written, source-checked takeaways. Missing values are displayed as unavailable rather than estimated.
 
-When a newly verified paper warrants a newsletter highlight, set `featuredAt` to an ISO UTC date and add a short `featureNote` explaining relevance. Each feature appears from its start date through the day before its two-calendar-month anniversary, clamped to the last day of the target month when needed. Its reference remains in the catalogue after the newsletter highlight expires. The newsletter is a web page, not an email list.
+The newsletter shows verified papers with a known `publishedAt` (ISO date) in the preceding three calendar months. An older paper remains in the catalogue. It is a web page, not an email list. Add an optional `readingGuide` to a paper or a DOI-keyed record in `docs/data/reading-guides.json`: `{scope, source, sections: [{heading, text}]}`. Use `full-text` only with source-checked sections; for `abstract`, cover only claims supported by the abstract and label the limited evidence. Do not copy publisher prose.
 
 Topic IDs: `shoreline-modelling`, `morphodynamics`, `wave-propagation`, `surfing-waves`, `wave-climate`, `shoreline-monitoring`, and `bayesian-modelling`.
 
