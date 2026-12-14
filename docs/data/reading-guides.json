@@ -26,20 +26,24 @@
     ]
   },
   "10.1002/2017gl076884": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1002/2017gl076884",
+    "scope": "full-text",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017GL076884",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "The study separates long-term changes in winter wave height from changes in how variable or recurrent energetic winters are."
+        "heading": "1. Introduction",
+        "text": "The study distinguishes a rise in average winter wave height from changes in how strongly winters differ and how regularly energetic winters recur. It compares two atmospheric patterns rather than assuming that the North Atlantic Oscillation explains the entire European coast."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "A multidecadal Northeast Atlantic wave hindcast is compared with the North Atlantic Oscillation (NAO) and West Europe Pressure Anomaly (WEPA)."
+        "heading": "2. Methods",
+        "text": "A reanalysis-forced WaveWatch III hindcast covers 69 December–March winters, with six virtual buoys from Scotland to Portugal. The authors analyse winter mean and upper-tail significant wave heights, compare two pressure-based indices (NAO and WEPA), and use Morlet wavelets to track time-varying coherence."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The hindcast indicates increases in winter means, variability and periodicity. The NAO relates more strongly to the mean and WEPA to periodicity; both help describe interannual variability. The relationships are not themselves a forecast of the next winter."
+        "heading": "3. Results",
+        "text": "Mean winter height rises by more than 10 mm/year offshore of Scotland and Ireland, but the trend is not significant off Spain or Portugal. NAO dominates the northern correlations. Farther south, WEPA tracks more of the variability, including a roughly seven-year signal after 1990."
+      },
+      {
+        "heading": "4. Discussion and conclusions",
+        "text": "The authors contrast the high-NAO winter of 1988/89 with the high-WEPA winter of 2013/14 to show why different stretches of coast experience energetic winters. The hindcast and available buoy comparisons do not establish attribution to climate change; reanalysis choice affects estimated trend magnitudes."
       }
     ]
   },
@@ -135,19 +139,23 @@
   },
   "10.1016/j.coastaleng.2020.103789": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2020.103789",
+    "source": "https://web.unican.es/portal-investigador/publicaciones/detalle-publicacion?pi=ART9341",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Changes in wave climate can rotate a stretch of beach so that its two ends respond in different ways, even when the average shoreline position changes little."
+        "heading": "Question addressed",
+        "text": "An embayed beach can change its orientation as one end advances and the other retreats. The authors ask whether an equilibrium model can represent this rotation directly, rather than describing change only as cross-shore movement."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The empirical model adapts an equilibrium migration law to shoreline orientation. Incoming wave direction affects the target orientation, while wave power governs the forcing of the rotation response."
+        "heading": "Method reported",
+        "text": "The authors adapt a shoreline migration formulation to simulate variation in shoreline angle. Incoming wave power and direction provide the forcing, so a change in direction under energetic conditions is expected to produce a more pronounced response."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The formulation provides a way to test wave-driven rotation using orientation observations rather than assuming that a change in one transect represents the whole bay. As an empirical relationship it needs calibration and site-scale validation."
+        "heading": "Data and comparison",
+        "text": "The tests use nearly 15 years of video-derived shoreline positions at Tairua, New Zealand, and 37 years of surveyed beach profiles at Narrabeen, Australia. At Narrabeen, the authors also compare their results with an existing semi-empirical rotation model."
+      },
+      {
+        "heading": "Findings and limits",
+        "text": "The authors report that the model reproduces the broad variation in orientation at the two beaches. They call for testing across more beach types and wave climates. This guide is based on the abstract, which gives neither the site-specific skill scores nor the calibration details."
       }
     ]
   },
@@ -818,20 +826,28 @@
     ]
   },
   "10.1038/s41558-019-0542-5": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1038/s41558-019-0542-5",
+    "scope": "full-text",
+    "source": "https://escholarship.org/content/qt7nv5x53p/qt7nv5x53p_noSplash_cf84fb0d7da903fd522f72e2ffa1612b.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Do future wave changes appear consistently in height, period and direction, and which modelling choices account for the differences?"
+        "heading": "Introduction",
+        "text": "Coastal impacts depend on wave period and direction as well as height. This study asks which end-of-century changes in those variables are consistent across modelling approaches, and how much uncertainty a single approach can miss."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The study compares a coordinated CMIP5-derived projection ensemble that varies climate forcing, emissions and wave-modelling or downscaling method. It looks for changes across several wave variables rather than testing height alone."
+        "heading": "Methods",
+        "text": "The COWCLIP ensemble combines CMIP5 atmospheric forcing with dynamical and statistical wave models. The authors compare 1979–2004 with 2081–2100 under RCP4.5 and RCP8.5, then use clustering and a three-factor variance analysis to separate scenario, climate-model and wave-method effects."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "Roughly 40% of world coastline shows robust changes in at least two variables in the analysis. Climate-model choice dominated projection uncertainty, and relying on a single wave modelling method missed part of the spread. These are broad-scale projections, not predictions at a surf break."
+        "heading": "Historical performance",
+        "text": "Wave methodology mostly determines how the historical runs cluster. Mean wave height generally agrees better with satellite data and reanalysis than regional extremes do."
+      },
+      {
+        "heading": "Projected changes",
+        "text": "Under RCP8.5, about 36%, 44% and 32% of ocean area show robust changes in annual mean height, period and direction, respectively. Mean height falls in much of the North Atlantic and rises in parts of the Southern Ocean; agreement covers less area for extremes."
+      },
+      {
+        "heading": "Uncertainty and implications",
+        "text": "Climate-model forcing explains about 30% to over 50% of projected mean-height variance across much of the ocean, but the leading contribution varies geographically. Interactions matter, and regional downscaling, coastal transformation and sea-ice-affected areas are not resolved by these results."
       }
     ]
   },
