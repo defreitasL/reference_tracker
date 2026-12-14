@@ -662,20 +662,20 @@
     "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL090587",
     "sections": [
       {
-        "heading": "Introduction",
-        "text": "SPADS separates shoreline changes by timescale so the model need not use the same relationship for storm, seasonal and multi-year fluctuations."
+        "heading": "1. Introduction",
+        "text": "SPADS tests whether storm-scale and multi-year shoreline fluctuations are better predicted separately than through one response relationship. Narrabeen and Tairua provide contrasting climates and shoreline behaviour."
       },
       {
-        "heading": "Methods",
-        "text": "Complete ensemble empirical mode decomposition separates both shoreline records and forcing into oscillatory modes. The method links matching shoreline and predictor timescales and reconstructs the position by adding the individual predictions; wave statistics and large-scale sea-level pressure are the main inputs."
+        "heading": "2. Methods",
+        "text": "Noise-assisted complete ensemble empirical mode decomposition separates shoreline and forcing into characteristic oscillations. At each significant scale, the method weights matching wave or sea-level-pressure predictors by maximising Mielke’s agreement index. Summing the predicted modes reconstructs shoreline position without repeatedly feeding a predicted position back into the model."
       },
       {
-        "heading": "Results",
-        "text": "The combined predictors showed the best overall behaviour across Narrabeen and Tairua. Waves were particularly useful on short timescales, while pressure fields added information at longer timescales and some modes were associated statistically with ENSO indices."
+        "heading": "3. Results and discussion",
+        "text": "Combining waves and pressure produced the best overall behaviour relative to the single-input tests. At Narrabeen, wave height had stronger subannual relationships, but an atmospheric pressure mode correlated more strongly with the annual shoreline signal. At Tairua both inputs were informative at the annual scale."
       },
       {
-        "heading": "Conclusions",
-        "text": "The two-site comparison illustrates an alternative to predicting the raw series with one equilibrium rule. It does not show that the same modes, dominant drivers or skill rankings recur at all beaches."
+        "heading": "4. Conclusions",
+        "text": "The approach captures multiple timescales without specifying one beach-memory parameter. It is still limited by record length and by the scales present during calibration. Associations with climate modes help interpret the signal but do not establish causation."
       }
     ]
   },
@@ -784,20 +784,20 @@
     "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023GL106019",
     "sections": [
       {
-        "heading": "Introduction",
-        "text": "The study asks whether atmospheric modes that explain Atlantic winter waves also explain the measured intertidal shoreline response."
+        "heading": "1. Introduction",
+        "text": "Masselink and colleagues ask how much of the connection between North Atlantic weather and winter wave power carries through to shoreline movement. They distinguish atmospheric forcing from the beach’s own starting condition."
       },
       {
-        "heading": "Data and analysis",
-        "text": "Long topographic records from Perranporth, Truc Vert and Slapton Sands are matched with winter wave characteristics and atmospheric indices. The analysis distinguishes cross-shore retreat on the exposed sandy beaches from rotation on the gravel beach with bidirectional wave forcing."
+        "heading": "2. Analysis and results",
+        "text": "Long survey records cover Perranporth and Truc Vert, where seasonal cross-shore change is prominent, and Slapton Sands, a gravel beach where directional forcing produces rotation. The analysis uses shoreline displacement for the first two sites and a rotation index for Slapton Sands."
       },
       {
-        "heading": "Results",
-        "text": "Higher NAO and WEPA coincided with more energetic winter forcing. WEPA gave the stronger relationship with winter shoreline change, but explained only about one quarter of shoreline variability despite considerably stronger wave correlations. No significant ENSO relation was found in the three series."
+        "heading": "Atmospheric indices",
+        "text": "The West Europe Pressure Anomaly explains approximately 50–80% of winter wave-power variability but about 25% of winter shoreline variability. The study finds no significant ENSO relationship. At the two sandy sites, the strongest retreat generally coincides with winters when both North Atlantic indices are positive."
       },
       {
-        "heading": "Discussion and conclusions",
-        "text": "Starting beach state, individual storms, water levels, and summer recovery help explain why a strong winter wave index is not equivalent to a shoreline forecast. A specific shoreline contour may not represent the subtidal sediment budget."
+        "heading": "Discussion and implications",
+        "text": "A wide beach at the start of winter and a depleted beach at the start of summer can have different responses to similar forcing. Using an atmospheric index alone omits this dependence, and change in the surveyed contour is not a full sediment budget."
       }
     ]
   },
@@ -1063,23 +1063,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "The study compares satellites’ observable waterline-derived proxies with a common survey shoreline instead of treating different algorithms or proxies as interchangeable."
-      },
-      {
-        "heading": "Data and methods",
-        "text": "Five tools, including CoastSat and SHOREX, were benchmarked on four sandy beaches with topographic records. The authors compare mean-sea-level position and longer-term trends, separating instantaneous tide-corrected records from composites."
+        "text": "The benchmark asks whether different algorithms recover the same shoreline position and change when given common inputs. A waterline from one scene and a high-tide composite need not describe the same physical contour."
       },
       {
         "heading": "Results",
-        "text": "Seasonal-to-interannual behaviour was recovered more reliably at Narrabeen and Duck than at Torrey Pines and Truc Vert. The yearly high-tide product serves a different purpose than shorter-timescale products and was not treated as an equivalent mean-sea-level series."
+        "text": "Across five algorithms, horizontal accuracy was on the order of 10 m at microtidal sites but deteriorated to more than 20 m at energetic, macrotidal Truc Vert. Seasonal-to-interannual behaviour was generally recovered more consistently at Duck and Narrabeen than at Torrey Pines and Truc Vert."
       },
       {
         "heading": "Discussion",
-        "text": "Tide adjustment reduced a major source of error, but adding wave setup did not improve every site or every algorithm. Local slope, co-registration, water levels, and the proxy being extracted affect comparisons."
+        "text": "Correction for tides reduces a major source of variation, but adding wave setup did not help consistently. Beach slope, georegistration and complex foreshore morphology affect how much of a measured displacement reflects actual shoreline change."
       },
       {
-        "heading": "Reuse",
-        "text": "The datasets and code provide a benchmark for monitoring workflows. Use the site and shoreline proxy relevant to your work rather than transplanting a single accuracy figure."
+        "heading": "Methods",
+        "text": "Landsat and Sentinel-2 estimates are intersected with repeatedly surveyed transects on four beaches and assessed against survey-derived contours. The mean-sea-level contour is the main benchmark; the authors explicitly distinguish HighTide-SDS, which is intended to map a different proxy."
+      },
+      {
+        "heading": "Data and code",
+        "text": "The shared datasets and scripts allow new tools and corrections to be tested consistently. Use the site and target contour most relevant to the application, not the best error number from another beach."
       }
     ]
   },
