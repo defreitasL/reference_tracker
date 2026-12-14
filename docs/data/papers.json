@@ -148,20 +148,24 @@
       "source": "https://www.mdpi.com/2077-1312/14/23/2333",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "This is a reproducible workbench for mean trends and extremes, not a proposal for a new statistical estimator."
+          "heading": "1. Introduction",
+          "text": "A shift in mean wave conditions need not imply the same shift in the design extreme. The paper's contribution is a graphical workflow that analyzes both from the same input without requiring users to write statistical code."
         },
         {
-          "heading": "Methods",
-          "text": "It combines validation of delta-based bias corrections on withheld years with trend tests, peaks-over-threshold fitting and bootstrap intervals. The demonstration uses a single western Sicily station and two scenario runs of the same model chain."
+          "heading": "2. Materials and methods",
+          "text": "Users can compare delta-change and quantile-delta bias correction on withheld years. The workflow pairs regression and Mann–Kendall trend tests with declustered peaks-over-threshold fits, generalized Pareto return levels, bootstrap intervals and a time-varying option."
         },
         {
-          "heading": "Results",
-          "text": "The corrected 100-year significant heights were 8.03 and 8.56 m for the two scenarios; their bootstrap intervals overlap. Different bias corrections changed the estimate by as much as 1.14 m in the demonstration."
+          "heading": "3. Results",
+          "text": "For one Mediterranean station and one model chain, bias-corrected mean significant wave height falls by roughly 2 cm under both pathways. Differences in 100-year levels sit within sampling uncertainty. Diagnostic plots and sensitivity runs expose how much estimates depend on settings."
         },
         {
-          "heading": "Discussion and use",
-          "text": "Threshold and storm-separation decisions also affect the result. The interval quantifies tail-fit sampling uncertainty, not intermodel spread; these demonstration values are not site design recommendations."
+          "heading": "4. Discussion",
+          "text": "Threshold and separation choices moved the demonstration's 100-year estimate by 0.75 m; bias-correction choices moved it by up to 1.14 m. Neither that sensitivity nor the bootstrap interval captures between-model spread."
+        },
+        {
+          "heading": "5. Conclusions",
+          "text": "Use the workflow to compare assumptions and reject inadequate records, not to substitute a single chain for an ensemble. If the tail varies materially through time, design-life exceedance is more informative than a fixed return level."
         }
       ]
     },
@@ -285,19 +289,23 @@
       "sections": [
         {
           "heading": "Introduction",
-          "text": "The study asks whether a combination of nourishment and structures can limit erosion in the Rosetta sector of the Egyptian Mediterranean without creating equally large effects further down the coast."
+          "text": "The Rosetta promontory is retreating in a sediment-starved stretch of the Nile Delta. The question is whether groins stabilize the beach, shift erosion downdrift, or work better when paired with extra sand."
         },
         {
           "heading": "Materials and methods",
-          "text": "The authors evaluate shoreline observations from 2016–2019 along about 15 km, set up a LITPACK one-line model and compare five intervention scenarios to 2036."
+          "text": "Field profiles from 2016–2019 underpin calibration and validation along 15 km. MIKE 21 transforms waves and the one-line LITPACK model compares a baseline with short, long and T-shaped groins and a hybrid nourishment scenario through 2036."
         },
         {
           "heading": "Results",
-          "text": "One west-side location retreated about 182 m without additional protection versus about 98 m in the short-groynes-plus-nourishment case. Longer straight groynes reduced erosion locally but worsened it downdrift; a T-shaped layout gave a more balanced purely structural scenario."
+          "text": "The runs show why local stabilization is insufficient: longer groins protect a reach but create downdrift losses. The hybrid scenario adds 1.6 million cubic metres of sand behind short groins and improves the modeled beach response."
         },
         {
           "heading": "Discussion",
-          "text": "These are conditional model comparisons, not monitoring results after construction. Their relative performance depends on layout and sediment supply, and the scenarios did not resolve future sea-level or storm-climate change."
+          "text": "The paper reports 182 m of retreat in the baseline comparison versus 98 m for the hybrid scenario over 20 years. Those figures describe remaining modeled retreat, not 98 m of erosion avoided or a measured post-construction effect."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "T-shaped groins and the hybrid were the strongest options tested. The comparison is site-specific: future storm changes and sea-level rise were not tested as dedicated climate scenarios."
         }
       ]
     },
@@ -1023,23 +1031,23 @@
     "publishedAt": "2026-02-28",
     "readingGuide": {
       "scope": "full-text",
-      "source": "https://www.nature.com/articles/s41598-026-37403-3",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13057207/",
       "sections": [
         {
           "heading": "Introduction",
-          "text": "A high forecast score does not necessarily reveal why a learned model works. The paper asks whether coastal variables can be linked using expressions that researchers can inspect and compare."
-        },
-        {
-          "heading": "Methods",
-          "text": "Genetic programming evolves candidate equations using shoreline observations and predictors and trades forecast skill against equation complexity. Observation and forcing aggregation target monthly and longer variations."
+          "text": "Can machine learning discover shoreline-response equations that scientists can inspect, instead of treating predictions as a black box? The authors search for transparent formulas without imposing the same forcing structure everywhere."
         },
         {
           "heading": "Results",
-          "text": "The approach identifies different parsimonious formulations in different regions, making it possible to compare which terms matter instead of assuming one universal equation."
+          "text": "Wave power appears in all four presented models, but the contributions of sea level and river discharge differ among regions. A global comparison produced Mielke skill of 0.25 for the best evolved global model and 0.26 for ShoreFor; changing drivers was often more useful regionally than globally."
         },
         {
           "heading": "Discussion",
-          "text": "Discovering a physically plausible expression is not by itself a causal test. Monthly aggregation also discards storm-scale detail; the expressions are candidates to validate for the intended forecast window and site."
+          "text": "Readable equations are useful hypotheses, not causal proof. The ShoreFor comparison is indicative: the paper uses monthly inputs, while ShoreFor was not designed for monthly-averaged forcing and omits some processes represented by the candidate formulas."
+        },
+        {
+          "heading": "Methods",
+          "text": "Cartesian genetic programming evolves computational graphs using satellite-derived monthly shoreline positions and global environmental inputs. The search trades prediction accuracy against complexity, then examines the resulting formulas and sensitivities. Training used 145 coastal points, about 2% of the dataset, with transfer evaluated at other locations."
         }
       ]
     },
