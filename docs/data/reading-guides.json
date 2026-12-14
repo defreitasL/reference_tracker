@@ -347,37 +347,49 @@
   },
   "10.1016/j.geomorph.2015.03.006": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.geomorph.2015.03.006",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S0169555X15001385",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Did the severe 2013–14 storms erode a double-barred coast uniformly, or were there concentrated locations where the dunes experienced much larger retreat?"
+        "heading": "Question addressed",
+        "text": "Castelle and colleagues ask why the clustered storms of winter 2013/14 cut deep into some parts of the Gironde dune line while nearby sectors behaved differently. The focus is the role of pre-storm sandbar shape and the direction and period of incoming waves."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The authors used bimonthly shoreline and dune topography along a roughly 1.5 km sector at Truc Vert and examined how the observed response related to the wider Gironde coast."
+        "heading": "Evidence reported",
+        "text": "The study combines a post-winter survey of about 110 km of coast with repeat topographic surveys over 1.5 km at Truc Vert. The regional observations locate the erosion hotspots; the denser local sequence helps distinguish the effects of individual storms and subsequent reshaping."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The January storm Hercules initiated a local megacusp where the scarp exceeded 6 m and dune retreat reached 30 m. The strong alongshore contrast shows why a reach-average erosion estimate can miss the impact of an individual storm at a hotspot."
+        "heading": "Findings reported",
+        "text": "The near-normal Hercules swell peaked at 9.6 m significant height and 22 s peak period. At Truc Vert the dune retreated by up to 30 m at the centre of a local megacusp. Later storms reduced the indentation chiefly by eroding its flanks, not by refilling its centre."
+      },
+      {
+        "heading": "Interpretation and limits",
+        "text": "The large storm-cut embayments aligned with the outer crescentic bar, unlike the inner-bar association seen in milder conditions. The observations link pre-storm bar shape and wave incidence to erosion patterns; this abstract-based guide does not establish how much each mechanism contributed."
       }
     ]
   },
   "10.1016/j.gloplacha.2014.06.006": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.gloplacha.2014.06.006",
+    "scope": "full-text",
+    "source": "https://www.academia.edu/10619692/Surfing_wave_climate_variability",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "A surf break can gain or lose suitable conditions even when the annual mean wave height changes little. A useful surfing climatology needs to count combinations that actually matter to surfers."
+        "heading": "1. Introduction",
+        "text": "The paper asks how often a stretch of coast offers favourable conditions, not just how much swell it receives. The same wave height can mean very different surfing conditions depending on period, winds and exposure."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The authors propose a comparable multivariable index informed by expert judgement. They assess spatial and seasonal differences, year-to-year fluctuations and longer trends in the resource."
+        "heading": "2. Data",
+        "text": "The long, calibrated GOW wave hindcast supplies wave conditions, with reanalysis winds, ERSST sea surface temperature and TPXO tides as complementary inputs. These global products do not resolve sea breezes or the bathymetry of individual breaks."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "Climate variability helps explain good and poor surf years in the analysis. The index is useful for comparisons across destinations, but local seabed geometry and exposure still determine how offshore conditions translate into the quality of a breaking wave."
+        "heading": "3. Global Surf Index",
+        "text": "Expert-based ratings combine coastal swell and wind, thermal comfort and tide. Medium and high quality are expressed as the fraction of time above score thresholds for coastal sectors roughly 100 km long."
+      },
+      {
+        "heading": "4. Climate variability analysis",
+        "text": "The authors remove monthly seasonality before relating the high-quality fraction to climate indices. Their trend analysis starts in 1980 to limit problems from changes in the earlier reanalysis record."
+      },
+      {
+        "heading": "5–6. Results and interpretation",
+        "text": "Mid-latitude regions often peak in their respective winters, but dependence on season and climate modes varies by region. High-quality conditions increased on many west-facing coasts in 1980–2008. The index compares regional opportunity; it cannot tell whether a given reef or beach produces a long peeling wave."
       }
     ]
   },
@@ -444,20 +456,28 @@
     ]
   },
   "10.1016/j.ocemod.2011.12.004": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.ocemod.2011.12.004",
+    "scope": "full-text",
+    "source": "https://www.academia.edu/15541638/A_high_order_adaptive_time_stepping_TVD_solver_for_Boussinesq_modeling_of_breaking_waves_and_coastal_inundation",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "The solver addresses a practical problem: phase-resolving models must handle smooth wave propagation as well as steep breaking, runup and a moving shoreline."
+        "heading": "1. Introduction",
+        "text": "The new FUNWAVE formulation aims to handle both dispersive wave propagation and abrupt transitions at breaking and inundation within one phase-resolving model."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "A high-order time-stepping scheme solves fully nonlinear Boussinesq equations. Where the breaking criterion is met, it locally switches to nonlinear shallow-water equations; a wetting–drying treatment tracks the shoreline."
+        "heading": "2. Governing equations",
+        "text": "The authors reorganise fully nonlinear Boussinesq equations, retaining a moving reference level and a vertical-vorticity correction. A conservative formulation allows the scheme to balance the pressure and bed-slope terms in still water over uneven bathymetry."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The published tests cover shoaling, breaking, runup and mean nearshore circulation. That makes the framework relevant to local hydrodynamics, but it does not by itself identify surfable rides or score their quality."
+        "heading": "3. Numerical schemes",
+        "text": "The solver combines adaptive Runge–Kutta time stepping with a TVD Riemann scheme. A local Froude criterion suppresses dispersive terms in breaking cells so the solver treats them as shallow-water shocks. A wetting–drying algorithm moves the shoreline without an artificial slot."
+      },
+      {
+        "heading": "4. Test cases",
+        "text": "The tests include irregular waves on a slope, solitary-wave runup around a conical island and wave-driven currents on a rip-channeled beach. In the island test, the solver captured refraction and parts of the scattered wave field, but overpredicted the runup peak near the collision of edge waves."
+      },
+      {
+        "heading": "5. Conclusions",
+        "text": "Adaptive stepping accommodates abrupt changes in flow; the breaking scheme avoids the filtering used in the earlier model. The circulation test showed comparable skill to the original eddy-viscosity treatment, not a general guarantee that the model resolves individual breaker shapes."
       }
     ]
   },
