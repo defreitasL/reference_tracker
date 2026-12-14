@@ -49,37 +49,45 @@
   },
   "10.1016/j.coastaleng.2004.05.006": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2004.05.006",
+    "source": "https://researchwith.stevens.edu/en/publications/a-simple-new-shoreline-change-model/",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "The model asks how a beach responds through time when waves and water levels keep changing the shoreline position towards which it is adjusting."
+        "heading": "Question addressed",
+        "text": "Miller and Dean seek a fast model for cross-shore shoreline movement when detailed surveys or process-model inputs are unavailable. The key distinction is between where the shoreline tends to go under a given forcing and how quickly it gets there."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "A cross-shore equilibrium displacement is calculated relative to a baseline. The evolution law has different rate constants for movement landward and seaward, calibrated together with the baseline using historical shoreline observations."
+        "heading": "Model reported",
+        "text": "Tide, storm surge and wave setup contribute to the local water level used to determine the moving equilibrium. If the forcing is held fixed, the predicted shoreline approaches that equilibrium exponentially rather than reaching it immediately."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The separation of retreat and recovery gives a compact model for testing asymmetric response to storms and subsequent calmer conditions. A good fit tests that cross-shore hypothesis; it does not independently account for shoreline rotation or alongshore sediment exchanges."
+        "heading": "Calibration and findings",
+        "text": "The model uses a reference condition plus two rate constants. The authors fit them against historical measurements and test alternative rate formulations based on local wave and sediment conditions. They report that the model captures broad shoreline behaviour at most sites."
+      },
+      {
+        "heading": "Limits of this guide",
+        "text": "The abstract does not establish a transferable response rate or support using the model for alongshore transport or rotation. The fitted rates govern lag and depend on the quality of the shoreline, wave and water-level observations."
       }
     ]
   },
   "10.1016/j.coastaleng.2005.12.004": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2005.12.004",
+    "source": "https://research-repository.uwa.edu.au/en/publications/shoreline-response-to-multi-functional-artificial-surfing-reefs-a/",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Will a submerged surf reef create a sheltered accumulation zone in the same way as an emergent breakwater?"
+        "heading": "Question addressed",
+        "text": "A reef that improves surf does not necessarily retain sand immediately landward of it. Ranasinghe and colleagues ask how the shoreline response to a submerged structure differs from the response usually expected behind an emergent breakwater."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The authors combine depth-averaged numerical simulations with three-dimensional scaled physical experiments to compare shoreline responses around submerged designs."
+        "heading": "Method reported",
+        "text": "The study combines depth-averaged numerical simulations with three-dimensional scaled physical experiments. The comparisons consider the offshore distance of the structure, its crest level and the prevailing angle of wave approach."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The lee can erode or accrete; distance offshore helps determine which response dominates. Borrowing rules from emergent breakwaters could therefore predict the wrong sign of shoreline change for a surf reef."
+        "heading": "Findings reported",
+        "text": "In the tested cases, changing the offshore distance could switch the response from erosion to accretion. Crest level and wave angle affected how much change occurred but did not determine its sign in those tests."
+      },
+      {
+        "heading": "Engineering use and limits",
+        "text": "The authors propose an empirical relationship for preliminary screening. The abstract does not provide its coefficients, validity limits or site checks; the result cautions against assuming shoreline protection from the presence of a reef alone."
       }
     ]
   },
@@ -846,20 +854,24 @@
     ]
   },
   "10.1029/98jc02622": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1029/98jc02622",
+    "scope": "full-text",
+    "source": "https://falk.ucsd.edu/modeling/swan1_jgr99.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "The first SWAN paper presents a spectral model for conditions where wind, currents, variable depths and offshore waves all interact."
+        "heading": "1. Introduction",
+        "text": "SWAN brings directional spectral wave modelling into shallow coastal waters where currents, depth changes and breaking alter waves substantially. It predicts the evolving wave spectrum, not the shape or path of each crest."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The model solves the action-density balance on an Eulerian grid and includes shallow-water processes such as triad interactions and depth-limited breaking. Implicit numerical propagation helps keep shallow-water computations practical."
+        "heading": "2. Model formulation",
+        "text": "The action balance transports the frequency–direction spectrum through changing depths and currents. Alongside wind input, whitecapping and deep-water interactions, the formulation includes bottom friction, depth-limited breaking and shallow-water triads that redistribute energy among frequencies."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The authors demonstrate agreement with analytical, laboratory and selected field comparisons. SWAN describes the wave spectrum rather than resolving an individual crest; the companion paper expands the real-field verification."
+        "heading": "3. Numerical implementation and validation",
+        "text": "Implicit propagation and source integration make fine nearshore grids practicable. The paper tests shoaling, refraction and shallow-water source terms in controlled cases; Lake George wind-growth comparisons illustrate that spectral response can be assessed across an observed fetch."
+      },
+      {
+        "heading": "4. Discussion and conclusions",
+        "text": "The tests support the implementation within the ranges examined. This original formulation omits diffraction and does not resolve phase. The authors distinguish these development tests from the more realistic field verification in the companion paper."
       }
     ]
   },
