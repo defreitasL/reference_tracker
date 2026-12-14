@@ -14,11 +14,11 @@ The site follows the browser’s system theme until the sun/moon control is used
 
 ## Data
 
-`docs/data/papers.json` is the canonical, DOI-deduplicated bibliography. Each record has a title, an author list, DOI, publication year, journal, topic slugs, keywords, a short summary, and publication-year ranking evidence in the shape `ranking: {system, year, quartile, category, source, score?}`. A record must have verified SJR Q1/Q2 in its own publication year to appear. Do not substitute current-year rankings, a different year, or Journal Impact Factor. When the evidence does not exist yet, leave the paper out of the public catalogue until verified.
+`docs/data/papers.json` is the canonical, DOI-deduplicated bibliography. Each record has a title, an author list, DOI, publication year, journal, topic slugs, keywords, a short summary, and ranking evidence shaped as `ranking: {system, year, quartile, category, source, score?, provisional?}`. The standard is verified Q1/Q2 SJR for the publication year. The only temporary exception is a 2026 article with verified 2025 Q1/Q2 and `ranking.provisional: true`. Re-evaluate these records once official SJR 2026 is available. Do not substitute another year or Journal Impact Factor.
 
 Optional `citations: {count, source, asOf, url?}` stores an article-level snapshot from a linked source, separate from the journal-level SJR score. Optional `findings: ["…"]` hold independently written, source-checked takeaways. Missing values are displayed as unavailable rather than estimated.
 
-The newsletter shows verified papers with a known `publishedAt` (ISO date) in the preceding three calendar months. An older paper remains in the catalogue. It is a web page, not an email list. Add an optional `readingGuide` to a paper or a DOI-keyed record in `docs/data/reading-guides.json`: `{scope, source, sections: [{heading, text}]}`. Use `full-text` only with source-checked sections; for `abstract`, cover only claims supported by the abstract and label the limited evidence. Do not copy publisher prose.
+The newsletter shows eligible papers with a known `publishedAt` (ISO date) in the preceding three calendar months. An older paper remains in the catalogue. It is a web page, not an email list. Add an optional `readingGuide` to a paper or a DOI-keyed record in `docs/data/reading-guides.json`: `{scope, source, sections: [{heading, text}]}`. Use `full-text` only with source-checked sections; for `abstract`, cover only claims supported by the abstract and label the limited evidence. Do not copy publisher prose.
 
 Topic IDs: `shoreline-modelling`, `morphodynamics`, `wave-propagation`, `surfing-waves`, `wave-climate`, `shoreline-monitoring`, and `bayesian-modelling`.
 

@@ -91,7 +91,7 @@ const library = [main,{...main,doi:'10.1234/shore.older',title:'An older accepte
     assert.equal(await dialog.locator('.citation-note').count(),1);
     await dialog.getByRole('button',{name:'Close publication details'}).click();
     await page.goto(host+'/newsletter/');
-    await page.locator('#status').filter({hasText:'1 verified recent paper'}).waitFor();
+    await page.locator('#status').filter({hasText:'1 recent paper'}).waitFor();
     await page.locator('.feature').filter({hasText:'relevant new comparison'}).waitFor();
     await page.getByRole('button',{name:'A test coastal model'}).click();
     await page.getByText('Based on the full paper').waitFor();
@@ -100,7 +100,27 @@ const library = [main,{...main,doi:'10.1234/shore.older',title:'An older accepte
     await page.keyboard.press('Escape');
     await page.clock.setFixedTime(new Date('2025-05-01T00:00:00Z'));
     await page.reload();
-    await page.getByText('No papers in this window meet the verified publication-year Q1/Q2 rule yet.',{exact:false}).waitFor();
+    await page.getByText('No eligible Q1/Q2 papers were found in this publication window.',{exact:false}).waitFor();
+    // The only allowed cross-year rank is explicit 2026 publication / 2025 SJR.
+    await page.unroute('**/data/papers.json');
+    const provisional={...main,doi:'10.1234/allowed',title:'Provisional 2026 paper',year:2026,publishedAt:'2026-12-10',ranking:{...rank,year:2025,quartile:'Q2',provisional:true}};
+    const promoted={...provisional,doi:'10.1234/promoted',title:'Confirmed 2026 paper',ranking:{...provisional.ranking,year:2026,provisional:false}};
+    await page.route('**/data/papers.json',route=>route.fulfill({json:[provisional,promoted,
+      {...provisional,doi:'10.1234/unmarked',ranking:{...provisional.ranking,provisional:false}},
+      {...provisional,doi:'10.1234/wrong-year',ranking:{...provisional.ranking,year:2024}},
+      {...provisional,doi:'10.1234/future',year:2027},
+      {...provisional,doi:'10.1234/q3',ranking:{...provisional.ranking,quartile:'Q3'}}
+    ]}));
+    await page.clock.setFixedTime(new Date('2026-12-14T00:00:00Z'));
+    await page.goto(host+'/newsletter/');
+    await page.getByText('2 recent papers · 1 with provisional SJR',{exact:true}).waitFor();
+    await page.getByRole('link',{name:'SJR 2025 · provisional ↗',exact:true}).waitFor();
+    await page.getByRole('button',{name:provisional.title,exact:true}).click();
+    await page.getByText(/Provisional: 2025 journal ranking used for this 2026 article/).waitFor();
+    await page.keyboard.press('Escape');
+    await page.unroute('**/data/papers.json');
+    await page.route('**/data/papers.json',route=>route.fulfill({json:library}));
+    await page.clock.setFixedTime(new Date('2025-05-01T00:00:00Z'));
     await page.goto(host+'/shoreline-monitoring/');
     await page.getByRole('link',{name:/Browse my citations for this topic/}).click();
     await page.locator('#status').filter({hasText:'1 reference found'}).waitFor();

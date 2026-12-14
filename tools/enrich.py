@@ -60,8 +60,8 @@ def work(doi):
                 raise
             time.sleep(2**(attempt+1))
 
-def choose_rank(entry, by_key):
-    year=year_for(entry)
+def choose_rank(entry, by_key, ranking_year=None):
+    year=ranking_year if ranking_year is not None else year_for(entry)
     ranked=[r for i in ids(entry) for r in by_key[(year,i)] if r["category_quartile_raw"] in ("Q1","Q2")]
     if not ranked:
         matches=[row for row in ANNUAL_OVERRIDES if row["year"]==year and row["issn"] in ids(entry)]
@@ -85,6 +85,7 @@ def main():
     parser.add_argument("--panel",type=Path,default=Path("/tmp/sjr_category_panel.parquet"))
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--pending",type=Path,required=True)
+    parser.add_argument("--allow-2025-proxy-for-2026",action="store_true",help="Use verified 2025 Q1/Q2 for 2026 records only, while official SJR 2026 is unavailable")
     args=parser.parse_args()
     seeds=json.loads(args.seeds.read_text())
     dois=[p["doi"].strip().lower() for p in seeds]
@@ -99,6 +100,8 @@ def main():
             except Exception as e:
                 pending.append({"doi":doi,"reason":f"Crossref lookup: {e}"})
     intent={(year_for(e),i) for _,e in found.values() for i in ids(e)}
+    if args.allow_2025_proxy_for_2026:
+        intent.update((2025,i) for _,e in found.values() if year_for(e)==2026 for i in ids(e))
     ranked=rank(load_panel(args.panel),intent)
     final=[]
     for seed,doi in zip(seeds,dois):
@@ -106,6 +109,11 @@ def main():
             continue
         url,e=found[doi]
         ranking=choose_rank(e,ranked)
+        same_year_known=any(ranked[(year_for(e),i)] for i in ids(e))
+        if not ranking and args.allow_2025_proxy_for_2026 and year_for(e)==2026 and not same_year_known:
+            ranking=choose_rank(e,ranked,ranking_year=2025)
+            if ranking:
+                ranking["provisional"]=True
         if e.get("type")!="journal-article" or not ranking:
             pending.append({"doi":doi,"year":year_for(e),"reason":"Not a journal article or no unambiguous Q1/Q2 evidence for this year"})
             continue

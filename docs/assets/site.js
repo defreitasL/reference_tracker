@@ -32,8 +32,9 @@ const validHttps = (value) => {
 const link = (text, href) => {const a = node('a',text); a.href = href; return a;};
 const hasDoi = (doi) => typeof doi === 'string' && /^10\.\d{4,9}\/\S+$/i.test(doi);
 const doiHref = (doi) => 'https://doi.org/' + doi.split('/').map(encodeURIComponent).join('/');
+const isProvisional = p => p?.year === 2026 && p.ranking?.year === 2025 && p.ranking?.provisional === true;
 const isEligible = (p) => p && typeof p.title === 'string' && hasDoi(p.doi)
-  && Number.isInteger(p.year) && p.ranking?.year === p.year && /^Q[12]$/.test(p.ranking.quartile) && p.ranking.system === 'SJR' && validHttps(p.ranking.source);
+  && Number.isInteger(p.year) && ((p.ranking?.year === p.year && p.ranking.provisional !== true) || isProvisional(p)) && /^Q[12]$/.test(p.ranking.quartile) && p.ranking.system === 'SJR' && validHttps(p.ranking.source);
 const isPersonal = (p) => p && typeof p.title === 'string' && p.title.trim() && typeof p.citation === 'string' && p.citation.trim();
 const personalMatches = (p,key) => stringList(p.topics).includes(key) || stringList(p.parentTags).includes(key);
 let citationText = {}, readingGuides = {};
@@ -199,7 +200,7 @@ function renderDialog(p, invoker, personal=false) {
       citAvailable ? (measured ? 'Snapshot as of ' + measured : 'Snapshot date not recorded') : 'No verified citation count yet.',
       citationUrl,(citationSource || 'Citation source') + ' ↗'),
     metric('Journal impact · SJR',rankAvailable ? p.ranking.score.toLocaleString('en',{maximumFractionDigits:4}) : (journalApplicable ? 'Score not available' : 'Not applicable'),
-      p.ranking ? p.ranking.quartile + ' in ' + p.ranking.year + ' · ' + (p.ranking.category || 'SJR') + '. Journal metric, not Journal Impact Factor.' : (journalApplicable ? 'This personal reference has no verified SJR ranking in the tracker.' : 'SJR is a journal metric, not a measure for this type of reference.'),
+      p.ranking ? p.ranking.quartile + ' in ' + p.ranking.year + ' · ' + (p.ranking.category || 'SJR') + (isProvisional(p) ? '. Provisional: 2025 journal ranking used for this 2026 article until SJR 2026 is available' : '') + '. Journal metric, not Journal Impact Factor.' : (journalApplicable ? 'This personal reference has no verified SJR ranking in the tracker.' : 'SJR is a journal metric, not a measure for this type of reference.'),
       p.ranking?.source,'Ranking source ↗')
   );
   const findings = node('section',undefined,'detail-findings');
@@ -243,7 +244,7 @@ function makeCard(p, personal=false, sample=false) {
     const kind = {'journal-article':'Journal article','book-chapter':'Book chapter','book':'Book','dataset':'Dataset','software':'Software','conference':'Conference reference'};
     meta.append(node('span',kind[p.kind] || p.kind || 'Personal bibliography','badge personal-badge'));
   }
-  else meta.append(node('span',p.ranking.quartile,'badge '+p.ranking.quartile.toLowerCase()));
+  else meta.append(node('span',p.ranking.quartile + (isProvisional(p) ? ' · provisional' : ''),'badge '+p.ranking.quartile.toLowerCase()));
   meta.append(node('span',publicationLine(p)));
   if (mode === 'newsletter' && !sample) meta.append(node('span','Published '+formatDay(p.publishedAt)));
   const guide = readingGuideFor(p);
@@ -267,7 +268,7 @@ function makeCard(p, personal=false, sample=false) {
   }
   const links = node('div',undefined,'paper-links');
   if (paperSource(p)) links.append(link(sourceLabel(p),paperSource(p)));
-  if (!personal) links.append(link('SJR '+p.year+' ↗',validHttps(p.ranking.source)));
+  if (!personal) links.append(link('SJR '+p.ranking.year+(isProvisional(p) ? ' · provisional' : '')+' ↗',validHttps(p.ranking.source)));
   if (links.childElementCount) card.append(links);
   const tags = node('div',undefined,'tags');
   for (const id of new Set([...stringList(p.topics),...stringList(p.parentTags)])) {
@@ -280,11 +281,12 @@ function makeCard(p, personal=false, sample=false) {
 function renderPapers(papers, personal=false) {
   if (mode==='newsletter') {
     const recent = papers.filter(p=>isRecentlyPublished(p)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt) || byTitle(a,b));
-    status.textContent = pluralize(recent.length,'verified recent paper');
+    const provisional = recent.filter(isProvisional).length;
+    status.textContent = pluralize(recent.length,'recent paper') + (provisional ? ' · '+provisional+' with provisional SJR' : '');
     if (recent.length) results.replaceChildren(...recent.map(p=>makeCard(p)));
-    else showEmpty('No papers in this window meet the verified publication-year Q1/Q2 rule yet. Recent research can be relevant before the annual ranking is available.',true);
+    else showEmpty('No eligible Q1/Q2 papers were found in this publication window.',true);
     const example = papers.find(p=>p.doi.toLowerCase()===exampleDoi && !isRecentlyPublished(p));
-    if (example && readingGuideFor(example)) {
+    if (!recent.length && example && readingGuideFor(example)) {
       const area = document.getElementById('reading-example');
       area.hidden = false;
       area.querySelector('.results').replaceChildren(makeCard(example,false,true));
@@ -312,7 +314,7 @@ function renderPapers(papers, personal=false) {
       select.value === 'citations' ? citationCount(b)-citationCount(a) || newest(a,b) : newest(a,b));
     status.textContent = pluralize(matches.length,personal?'reference':'paper') + ' found';
     if (matches.length) results.replaceChildren(...matches.map(p=>makeCard(p,personal)));
-    else showEmpty(filtered.length ? 'No references match those filters. Try a surname, title, DOI, or a shorter search.' : personal ? 'No references in the personal bibliography yet.' : 'No verified references in this collection yet.',!filtered.length && mode==='topic');
+    else showEmpty(filtered.length ? 'No references match those filters. Try a surname, title, DOI, or a shorter search.' : personal ? 'No references in the personal bibliography yet.' : 'No eligible references in this collection yet.',!filtered.length && mode==='topic');
     if (input.value.trim()) params.set('q',input.value); else params.delete('q');
     if (select.value !== 'recent') params.set('sort',select.value); else params.delete('sort');
     if (quartile?.value) params.set('quartile',quartile.value); else params.delete('quartile');

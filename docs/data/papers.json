@@ -1,6 +1,1501 @@
 [
   {
     "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "wave-breaking propagation",
+      "directional dissipation",
+      "fully nonlinear model"
+    ],
+    "summary": "A three-dimensional model examines the directional relationship between breaking propagation and energy dissipation.",
+    "findings": [
+      "Wave steepness and directional spreading both affected the directionality of breaking propagation and energy dissipation. The resulting parameterisations describe the simulated deep-water sea states, not how a wave peels on a surf break."
+    ],
+    "publishedAt": "2026-12-09",
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://doi.org/10.1029/2026JC024688",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "The paper asks how the direction of breaking propagation and the distribution of energy loss are related in a directional wave field."
+        },
+        {
+          "heading": "Approach",
+          "text": "A phase-resolving model of fully nonlinear three-dimensional potential waves tests narrow and broad directional JONSWAP spectra. It distinguishes propagation at breaking onset from the distribution of dissipation over longer simulations."
+        },
+        {
+          "heading": "Findings",
+          "text": "Wave steepness and directional spreading both affected the directionality of breaking propagation and energy dissipation. The resulting parameterisations describe the simulated deep-water sea states, not how a wave peels on a surf break."
+        }
+      ]
+    },
+    "doi": "10.1029/2026jc024688",
+    "year": 2026,
+    "title": "The Directional Distribution of Wave Breaking Propagation and Energy Dissipation Using a 3D Fully Nonlinear Wave Model",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "authors": [
+      "M. L. Birtman",
+      "A. V. Babanin",
+      "I. R. Young",
+      "B. K. Haus"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.376,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2026jc024688"
+    },
+    "citation": "Birtman, M. L., Babanin, A. V., Young, I. R., & Haus, B. K. (2026). The Directional Distribution of Wave Breaking Propagation and Energy Dissipation Using a 3D Fully Nonlinear Wave Model. Journal of Geophysical Research: Oceans, 131(12), e2026JC024688. https://doi.org/10.1029/2026jc024688"
+  },
+  {
+    "topics": [
+      "shoreline-monitoring",
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "CoastSat",
+      "shoreline trends",
+      "regression",
+      "timescale"
+    ],
+    "summary": "A shoreline trend rate can hide the magnitude, timing and spatial structure of change.",
+    "findings": [
+      "Median R² was 0.078 for monthly fits and 0.21 for annual fits. Three quarters of annual fits explained less than half the variability, while overlapping 10- and 41-year slopes differed by a median 0.98 m per year."
+    ],
+    "publishedAt": "2026-12-04",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://doi.org/10.1029/2026EA005459",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper asks what is lost when a shoreline record is reduced to one trend in metres per year. Shorelines can retreat episodically, recover or migrate alongshore and still give similar mean slopes."
+        },
+        {
+          "heading": "Data and methods",
+          "text": "The authors compare Landsat CoastSat shorelines from eight Pacific regions in 1984–2024, using records of at least 20 years. They contrast regressions on monthly medians and deseasonalised annual values and compare slopes estimated using different windows."
+        },
+        {
+          "heading": "Results",
+          "text": "Median R² was 0.078 for monthly fits and 0.21 for annual fits. Three quarters of annual fits explained less than half the variability, while overlapping 10- and 41-year slopes differed by a median 0.98 m per year."
+        },
+        {
+          "heading": "Discussion and conclusions",
+          "text": "Map linear trends alongside residual variability and inspect local records and alongshore–time diagrams to distinguish pulses or migration from persistent drift. A regression slope is a descriptor, not a diagnosis of the cause of erosion."
+        }
+      ]
+    },
+    "doi": "10.1029/2026ea005459",
+    "year": 2026,
+    "title": "Shoreline Trend Rates: Incomplete Measurements of Coastal Behavior",
+    "journal": "Earth and Space Science",
+    "authors": [
+      "Jonathan A. Warrick",
+      "Daniel D. Buscombe",
+      "Andrew C. Ritchie"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Environmental Science (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100842665&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.943,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2026ea005459"
+    },
+    "citation": "Warrick, J. A., Buscombe, D. D., & Ritchie, A. C. (2026). Shoreline Trend Rates: Incomplete Measurements of Coastal Behavior. Earth and Space Science, 13(12), e2026EA005459. https://doi.org/10.1029/2026ea005459"
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "wave projections",
+      "bias correction",
+      "extremes",
+      "significant wave height"
+    ],
+    "summary": "An open analysis tool illustrates how bias correction can change projected wave extremes more than the chosen emissions scenario.",
+    "findings": [
+      "The corrected 100-year significant heights were 8.03 and 8.56 m for the two scenarios; their bootstrap intervals overlap. Different bias corrections changed the estimate by as much as 1.14 m in the demonstration."
+    ],
+    "publishedAt": "2026-12-03",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.mdpi.com/2077-1312/14/23/2333",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "This is a reproducible workbench for mean trends and extremes, not a proposal for a new statistical estimator."
+        },
+        {
+          "heading": "Methods",
+          "text": "It combines validation of delta-based bias corrections on withheld years with trend tests, peaks-over-threshold fitting and bootstrap intervals. The demonstration uses a single western Sicily station and two scenario runs of the same model chain."
+        },
+        {
+          "heading": "Results",
+          "text": "The corrected 100-year significant heights were 8.03 and 8.56 m for the two scenarios; their bootstrap intervals overlap. Different bias corrections changed the estimate by as much as 1.14 m in the demonstration."
+        },
+        {
+          "heading": "Discussion and use",
+          "text": "Threshold and storm-separation decisions also affect the result. The interval quantifies tail-fit sampling uncertainty, not intermodel spread; these demonstration values are not site design recommendations."
+        }
+      ]
+    },
+    "doi": "10.3390/jmse14232333",
+    "year": 2026,
+    "title": "A Unified Trend-Extreme Analysis Tool for Wave Climate Projection Under Climate Change",
+    "journal": "Journal of Marine Science and Engineering",
+    "authors": [
+      "Amirhussein Shahbazbegian",
+      "Erfan Amini"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q2",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100830140&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.605,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.3390/jmse14232333"
+    },
+    "citation": "Shahbazbegian, A., & Amini, E. (2026). A Unified Trend-Extreme Analysis Tool for Wave Climate Projection Under Climate Change. Journal of Marine Science and Engineering, 14(23), 2333. https://doi.org/10.3390/jmse14232333"
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "shoreline-monitoring",
+      "bayesian-modelling"
+    ],
+    "keywords": [
+      "Gaussian processes",
+      "DSAS",
+      "Landsat",
+      "Hainan",
+      "predictive uncertainty"
+    ],
+    "summary": "Gaussian-process extrapolation maps predictive uncertainty along Hainan’s coast and illustrates the risk of reversion to the prior mean.",
+    "findings": [
+      "The 2015–2019 holdout gave RMSE 11.81 m, compared with 13.70 m for persistence. Removing latitude and longitude reduced R² from 0.781 to −0.015. Predictions at familiar locations are therefore different from transferring the model to an unseen beach. Longer extrapolations can revert toward the prior mean."
+    ],
+    "publishedAt": "2026-11-26",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.mdpi.com/2072-4292/18/23/4068",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper asks whether statistical shoreline extrapolation can quantify confidence at each transect, rather than reporting one error value for a heterogeneous coastline."
+        },
+        {
+          "heading": "Data and methods",
+          "text": "The authors extract Landsat shorelines spanning 1990–2019 and use DSAS to obtain transect-scale position records. Gaussian processes with automatic relevance determination are evaluated on years withheld from training."
+        },
+        {
+          "heading": "Results",
+          "text": "The 2015–2019 holdout gave RMSE 11.81 m, compared with 13.70 m for persistence. Removing latitude and longitude reduced R² from 0.781 to −0.015. Predictions at familiar locations are therefore different from transferring the model to an unseen beach. Longer extrapolations can revert toward the prior mean."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The approach is most useful as a probabilistic statistical benchmark with explicitly held-out validation. Its envelopes do not include every unmodelled effect of future coastal works, storms or changes to sediment supply."
+        }
+      ]
+    },
+    "doi": "10.3390/rs18234068",
+    "year": 2026,
+    "title": "Probabilistic Extrapolation and Uncertainty Analysis of Shoreline Change Using Gaussian Process Regression: A Case Study of Hainan Island",
+    "journal": "Remote Sensing",
+    "authors": [
+      "Hamidreza Rahimi",
+      "Anselme Muzirafuti",
+      "Toktam Hatamisengeli",
+      "Yao Sun"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth and Planetary Sciences (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=86430&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.011,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.3390/rs18234068"
+    },
+    "citation": "Rahimi, H., Muzirafuti, A., Hatamisengeli, T., & Sun, Y. (2026). Probabilistic Extrapolation and Uncertainty Analysis of Shoreline Change Using Gaussian Process Regression: A Case Study of Hainan Island. Remote Sensing, 18(23), 4068. https://doi.org/10.3390/rs18234068"
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "one-line model",
+      "groynes",
+      "nourishment",
+      "Mediterranean"
+    ],
+    "summary": "At Rosetta, groyne layout and nourishment changed both local and downdrift retreat in model scenarios.",
+    "findings": [
+      "One west-side location retreated about 182 m without additional protection versus about 98 m in the short-groynes-plus-nourishment case. Longer straight groynes reduced erosion locally but worsened it downdrift; a T-shaped layout gave a more balanced purely structural scenario."
+    ],
+    "publishedAt": "2026-11-26",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://link.springer.com/article/10.1007/s11852-026-01286-3",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The study asks whether a combination of nourishment and structures can limit erosion in the Rosetta sector of the Egyptian Mediterranean without creating equally large effects further down the coast."
+        },
+        {
+          "heading": "Materials and methods",
+          "text": "The authors evaluate shoreline observations from 2016–2019 along about 15 km, set up a LITPACK one-line model and compare five intervention scenarios to 2036."
+        },
+        {
+          "heading": "Results",
+          "text": "One west-side location retreated about 182 m without additional protection versus about 98 m in the short-groynes-plus-nourishment case. Longer straight groynes reduced erosion locally but worsened it downdrift; a T-shaped layout gave a more balanced purely structural scenario."
+        },
+        {
+          "heading": "Discussion",
+          "text": "These are conditional model comparisons, not monitoring results after construction. Their relative performance depends on layout and sediment supply, and the scenarios did not resolve future sea-level or storm-climate change."
+        }
+      ]
+    },
+    "doi": "10.1007/s11852-026-01286-3",
+    "year": 2026,
+    "title": "Balancing hard structures and beach nourishment to combat Mediterranean coastal retreat",
+    "journal": "Journal of Coastal Conservation",
+    "authors": [
+      "Heikal E. M",
+      "Alban Kuriqi",
+      "A.S. Koraim",
+      "Ali Saber",
+      "Aya Rafea",
+      "Ashraf Ahmed",
+      "Ismail Abd-Elaty",
+      "Ibrahim Elbagory"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q2",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27372&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.598,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1007/s11852-026-01286-3"
+    },
+    "citation": "E. M, H., Kuriqi, A., Koraim, A. S., Saber, A., Rafea, A., Ahmed, A., Abd-Elaty, I., & Elbagory, I. (2026). Balancing hard structures and beach nourishment to combat Mediterranean coastal retreat. Journal of Coastal Conservation, 30(6), 134. https://doi.org/10.1007/s11852-026-01286-3"
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics",
+      "wave-climate"
+    ],
+    "keywords": [
+      "ShEPreMo",
+      "Narrabeen",
+      "transport components",
+      "climate indices"
+    ],
+    "summary": "A three-site comparison evaluates which transport mechanisms matter for shoreline predictions over more than a decade.",
+    "findings": [
+      "The comparison includes blind forecasts exceeding ten years. Climate variability had a persistent effect on the decadal change not explained by waves alone, but waves, water level and climate differed in relative importance. When reusing the companion data, distinguish a climate index fit using only the calibration interval from one fit over the whole record."
+    ],
+    "publishedAt": "2026-11-11",
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://pubs.usgs.gov/publication/70283950",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "Can a common framework explain multi-year shoreline behaviour across coasts where waves, water-level changes and sediment transport have quite different roles?"
+        },
+        {
+          "heading": "Approach",
+          "text": "The authors compare predictions at Narrabeen–Collaroy in Australia, Madeira Beach in Florida and Ontonagon on Lake Superior. The companion data expose individual wave-driven, alongshore and water-level terms as well as an unresolved component."
+        },
+        {
+          "heading": "Findings",
+          "text": "The comparison includes blind forecasts exceeding ten years. Climate variability had a persistent effect on the decadal change not explained by waves alone, but waves, water level and climate differed in relative importance. When reusing the companion data, distinguish a climate index fit using only the calibration interval from one fit over the whole record."
+        }
+      ]
+    },
+    "doi": "10.1029/2026jc024208",
+    "year": 2026,
+    "title": "Climate‐Modulated Sediment Transport Processes in Decadal Shoreline Evolution Across Contrasting Coasts",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "authors": [
+      "Erdinc Sogut",
+      "Deniz Velioglu Sogut",
+      "Margaret L. Palmsten",
+      "Sean F. Vitousek",
+      "Andrew D. Ashton",
+      "Kara S. Doran",
+      "Kristen D. Splinter"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.376,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2026jc024208"
+    },
+    "citation": "Sogut, E., Sogut, D. V., Palmsten, M. L., Vitousek, S. F., Ashton, A. D., Doran, K. S., & Splinter, K. D. (2026). Climate‐Modulated Sediment Transport Processes in Decadal Shoreline Evolution Across Contrasting Coasts. Journal of Geophysical Research: Oceans, 131(11), e2026JC024208. https://doi.org/10.1029/2026jc024208"
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "megaripples",
+      "breaker bar",
+      "sediment transport",
+      "flume"
+    ],
+    "summary": "Megaripple migration made a measurable contribution to breaker-bar growth in a controlled surf-zone experiment.",
+    "findings": [
+      "Ripples in the landward trough moved offshore under spilling waves and reversed as plunging became dominant. Seaward ripples moved toward the bar. The two pathways together represented up to about 20% of bar growth during particular energetic periods, not a universal fraction."
+    ],
+    "publishedAt": "2026-11-05",
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JF009199",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "The study asks how much of breaker-bar growth can be associated with the migration of bedforms rather than represented only as a bulk sediment-transport term."
+        },
+        {
+          "heading": "Approach",
+          "text": "A two-dimensional laboratory experiment follows when megaripples appear, how they migrate and how the volume of the breaker bar changes under different wave conditions."
+        },
+        {
+          "heading": "Findings",
+          "text": "Ripples in the landward trough moved offshore under spilling waves and reversed as plunging became dominant. Seaward ripples moved toward the bar. The two pathways together represented up to about 20% of bar growth during particular energetic periods, not a universal fraction."
+        }
+      ]
+    },
+    "doi": "10.1029/2026jf009199",
+    "year": 2026,
+    "title": "Experimental Observations of Surf Zone Megaripple Formation, Migration, and Contribution to Breaker Bar Volumetric Change",
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "authors": [
+      "Seok‐Bong Lee",
+      "Meagan E. Wengrove",
+      "Benjamin Tsai",
+      "Tian‐Jian Hsu",
+      "Jack A. Puleo"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.437,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2026jf009199"
+    },
+    "citation": "Lee, S. B., Wengrove, M. E., Tsai, B., Hsu, T. J., & Puleo, J. A. (2026). Experimental Observations of Surf Zone Megaripple Formation, Migration, and Contribution to Breaker Bar Volumetric Change. Journal of Geophysical Research: Earth Surface, 131(11), e2026JF009199. https://doi.org/10.1029/2026jf009199"
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "shoreline-monitoring",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "Hasaki",
+      "megacusps",
+      "alongshore variability",
+      "calibration"
+    ],
+    "summary": "A single Hasaki transect can register apparent retreat or advance comparable to the alongshore range caused by megacusps.",
+    "findings": [
+      "Most short-term excursions at the pier were within the range of positions found alongshore. Equilibrium-model skill deteriorated when alongshore non-uniformity increased relative to the variation measured at the pier."
+    ],
+    "publishedAt": "2026-11-05",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL126111",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "An equilibrium model calibrated at a single cross-shore transect implicitly treats that line as representative. The paper tests what changes when the open-coast shoreline is uneven alongshore."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors pair a roughly 30-year daily-to-weekly survey at Hasaki pier with monthly measurements at 11 transects spanning 400 m. The range of positions across those transects is used as a practical measure of non-uniformity."
+        },
+        {
+          "heading": "Results",
+          "text": "Most short-term excursions at the pier were within the range of positions found alongshore. Equilibrium-model skill deteriorated when alongshore non-uniformity increased relative to the variation measured at the pier."
+        },
+        {
+          "heading": "Discussion and conclusions",
+          "text": "Migration of megacusps can look like cross-shore change at a fixed point. Use multiple transects to test representativeness before interpreting the residual as a cross-shore process or extending a calibration to a whole beach. The study is on an open beach, not proof of rotation in an embayment."
+        }
+      ]
+    },
+    "doi": "10.1029/2026gl126111",
+    "year": 2026,
+    "title": "The Overlooked Role of Alongshore Beach Non‐Uniformity in Short‐Term Shoreline Variability",
+    "journal": "Geophysical Research Letters",
+    "authors": [
+      "Xinyu Chen",
+      "Masayuki Banno",
+      "Georgios Azorakos",
+      "Bruno Castelle",
+      "Erwin W. J. Bergsma"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.949,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2026gl126111"
+    },
+    "citation": "Chen, X., Banno, M., Azorakos, G., Castelle, B., & Bergsma, E. W. J. (2026). The Overlooked Role of Alongshore Beach Non‐Uniformity in Short‐Term Shoreline Variability. Geophysical Research Letters, 53(21), e2026GL126111. https://doi.org/10.1029/2026gl126111"
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "foredunes",
+      "UAV photogrammetry",
+      "post-storm recovery",
+      "Jekyll Island"
+    ],
+    "summary": "Repeat UAV surveys reveal distinct dune-rebuilding stages that a net volume change can miss.",
+    "findings": [
+      "Storms cut scarps and lowered the dune face. Recovery typically started with deposition at the toe and lower face before ramps developed. Flatter poststorm faces gained sediment faster than steep scarps, and recovery varied substantially alongshore."
+    ],
+    "publishedAt": "2026-10-27",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://repository.library.noaa.gov/view/noaa/77992/noaa_77992_DS1.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The study asks not just how much dune sediment returns after storms, but which parts of the foredune recover first and why adjacent stretches follow different paths."
+        },
+        {
+          "heading": "Methods",
+          "text": "Eight UAV surveys from 2022–2025 on Jekyll Island, Georgia, span six major tropical storms. Repeat photogrammetry and common profile metrics track scarp development and the changing geometry of the toe, face and crest."
+        },
+        {
+          "heading": "Results",
+          "text": "Storms cut scarps and lowered the dune face. Recovery typically started with deposition at the toe and lower face before ramps developed. Flatter poststorm faces gained sediment faster than steep scarps, and recovery varied substantially alongshore."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The direction of wind relative to the dune and the starting profile affect which pathways are available. The measurements provide a way to diagnose local recovery, not a universal recovery time to transfer to other storm or wind climates."
+        }
+      ]
+    },
+    "doi": "10.1016/j.geomorph.2026.110602",
+    "year": 2026,
+    "title": "UAV monitoring of geomorphic trajectories in foredune resilience",
+    "journal": "Geomorphology",
+    "authors": [
+      "Saeid K. Nezhad",
+      "Aditya Gupta",
+      "Matthew V. Bilskie"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=26979&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.003,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.geomorph.2026.110602"
+    },
+    "citation": "Nezhad, S. K., Gupta, A., & Bilskie, M. V. (2026). UAV monitoring of geomorphic trajectories in foredune resilience. Geomorphology, 515, 110602. https://doi.org/10.1016/j.geomorph.2026.110602"
+  },
+  {
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "surf zone",
+      "wave roller",
+      "radiation stress",
+      "momentum transfer"
+    ],
+    "summary": "Resolving the vertical structure of breaking waves changes the inferred location of momentum transfer.",
+    "findings": [
+      "Nonlinear estimates put the maximum radiation stress farther shoreward than linear estimates. This implies that including wave nonlinearity can delay where breaking-wave momentum is transferred to the water column."
+    ],
+    "publishedAt": "2026-09-28",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1029/2026JC024082",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Wave rollers are the foamy regions on the fronts of breaking waves that carry momentum. The paper tests what is missed by considering only depth-integrated linear wave properties."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors estimate phase-averaged vertical profiles across breaking waves and examine wave and roller contributions to radiation stress, using laboratory and field wave conditions and numerical resolution comparisons."
+        },
+        {
+          "heading": "Results",
+          "text": "Nonlinear estimates put the maximum radiation stress farther shoreward than linear estimates. This implies that including wave nonlinearity can delay where breaking-wave momentum is transferred to the water column."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The simulation does not fully resolve bubble entrainment or bursting. The result is useful for surf-zone hydrodynamics and parameter validation, not a direct assessment of surfing amenity."
+        }
+      ]
+    },
+    "doi": "10.1029/2026jc024082",
+    "year": 2026,
+    "title": "Depth‐Resolved Surfzone Wave and Roller Transformation",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "authors": [
+      "Jinshi Chen",
+      "Britt Raubenheimer",
+      "Steve Elgar"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.376,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2026jc024082"
+    },
+    "citation": "Chen, J., Raubenheimer, B., & Elgar, S. (2026). Depth‐Resolved Surfzone Wave and Roller Transformation. Journal of Geophysical Research: Oceans, 131(10), e2026JC024082. https://doi.org/10.1029/2026jc024082"
+  },
+  {
+    "topics": [
+      "shoreline-monitoring",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "SAM2",
+      "shoreline video",
+      "total water level",
+      "Bali"
+    ],
+    "summary": "Temporal video segmentation helps stabilise estimated waterline position at a complex beach.",
+    "findings": [
+      "Temporal stacking produced more stable waterlines than the tested baselines. Offshore significant wave height and tide explained much of the derived water-level signal, with a combined regression R² of 0.88 and a residual RMSE of 0.24 m."
+    ],
+    "publishedAt": "2026-09-24",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/21664250.2026.2732511",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The authors ask whether a general image-segmentation model can extract a useful coastal waterline when waves, swash and image clutter make single frames hard to interpret."
+        },
+        {
+          "heading": "Methods",
+          "text": "They use fixed-camera records at Kuta Beach, Bali, and compare segmentation variants at one cross-shore transect. SAM2_T works on temporally arranged imagery to estimate a representative waterline and derive total water level."
+        },
+        {
+          "heading": "Results",
+          "text": "Temporal stacking produced more stable waterlines than the tested baselines. Offshore significant wave height and tide explained much of the derived water-level signal, with a combined regression R² of 0.88 and a residual RMSE of 0.24 m."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Those statistics describe a regression on derived water level, not the positional accuracy of the detected shoreline. Validation on multiple transects and beaches would be necessary before treating the approach as a general monitoring product."
+        }
+      ]
+    },
+    "doi": "10.1080/21664250.2026.2732511",
+    "year": 2026,
+    "title": "Application of Segment Anything models for shoreline and total water level monitoring in a complex beach environment",
+    "journal": "Coastal Engineering Journal",
+    "authors": [
+      "Takenori Shimozono",
+      "Alvin Yesaya",
+      "Kazuki Masuda",
+      "Yoji Tanaka",
+      "Kosei Kawata"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q2",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=9500153947&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.688,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1080/21664250.2026.2732511"
+    },
+    "citation": "Shimozono, T., Yesaya, A., Masuda, K., Tanaka, Y., & Kawata, K. (2026). Application of Segment Anything models for shoreline and total water level monitoring in a complex beach environment. Coastal Engineering Journal, 68(4), 627-639. https://doi.org/10.1080/21664250.2026.2732511"
+  },
+  {
+    "topics": [
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "Hasaki",
+      "deep ensembles",
+      "predictive coverage",
+      "uncertainty"
+    ],
+    "summary": "A Hasaki comparison shows why forecast skill, interval width and empirical coverage need to be evaluated together.",
+    "findings": [
+      "Median RMSEs were 14.04 m for dropout, 11.61 m for the deep ensemble and 12.19 m for the hybrid. Mean widths of the 90% interval were 13.12, 40.24 and 44.84 m respectively. Dropout alone undercovered, so its tighter envelope did not mean it was better calibrated."
+    ],
+    "publishedAt": "2026-09-22",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://cronfa.swan.ac.uk/Record/cronfa72847/Download/72847__37792__cb3b366902df496ab74b71070b19b0ac.pdf",
+      "sections": [
+        {
+          "heading": "Study site and observations",
+          "text": "The study uses weekly shoreline position and offshore wave height and period at Hasaki Beach, Japan, over 1987–2019. A weekly record can describe seasonal change, but does not retain the chronology of every storm within a week."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors run an autoregressive LSTM with Monte Carlo dropout, independently trained bootstrap ensembles and a hybrid. They evaluate the median forecast alongside interval width and realised coverage, then use 100 stochastic wave scenarios to propagate forcing uncertainty into threshold exceedance."
+        },
+        {
+          "heading": "Results",
+          "text": "Median RMSEs were 14.04 m for dropout, 11.61 m for the deep ensemble and 12.19 m for the hybrid. Mean widths of the 90% interval were 13.12, 40.24 and 44.84 m respectively. Dropout alone undercovered, so its tighter envelope did not mean it was better calibrated."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The width varied across the seasonal forcing scenarios; this is not a climate-change projection. The authors also note that ensemble filtering can remove extremes and the realism of subweekly sequences was not tested. For another model, compare empirical coverage and width rather than transferring these intervals."
+        }
+      ]
+    },
+    "doi": "10.1016/j.apor.2026.105275",
+    "year": 2026,
+    "title": "Quantifying the uncertainty of shoreline change predictions from a deep learning model",
+    "journal": "Applied Ocean Research",
+    "authors": [
+      "Tharindu Manamperi",
+      "Alma Rahat",
+      "Doug Pender",
+      "Demetra Cristaudo",
+      "Rob Lamb",
+      "Harshinie Karunarathna"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=26776&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.284,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.apor.2026.105275"
+    },
+    "citation": "Manamperi, T., Rahat, A., Pender, D., Cristaudo, D., Lamb, R., & Karunarathna, H. (2026). Quantifying the uncertainty of shoreline change predictions from a deep learning model. Applied Ocean Research, 176, 105275. https://doi.org/10.1016/j.apor.2026.105275"
+  },
+  {
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "breaking-wave geometry",
+      "stereo imagery",
+      "crest length",
+      "Black Sea"
+    ],
+    "summary": "A field dataset tests whether breaking-wave geometry scales in the same way as in simplified experiments.",
+    "findings": [
+      "Breaking speed was only moderately associated with crest length (r about 0.4). Under the paper’s test, the estimated fraction consistent with self-similarity was about 4% ± 2%."
+    ],
+    "publishedAt": "2026-09-16",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://doi.org/10.1029/2026GL122293",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Bulk wave models need compact assumptions about breakage, but real crests may not resemble an idealised family of laboratory breakers."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors reconstruct 16,369 active breaking waves using stereo images collected in the Black Sea and examine how crest length and breaking speed vary together."
+        },
+        {
+          "heading": "Results",
+          "text": "Breaking speed was only moderately associated with crest length (r about 0.4). Under the paper’s test, the estimated fraction consistent with self-similarity was about 4% ± 2%."
+        },
+        {
+          "heading": "Discussion and conclusions",
+          "text": "The observations caution against applying one universal laboratory scaling to natural seas. This is open-sea breaker geometry, not a measurement of nearshore ride quality or peel angle; sea-state-stratified tests remain a separate question."
+        }
+      ]
+    },
+    "doi": "10.1029/2026gl122293",
+    "year": 2026,
+    "title": "Geometry of Breaking Waves Under Natural Sea Conditions",
+    "journal": "Geophysical Research Letters",
+    "authors": [
+      "P. V. Guimarães",
+      "C. E. Stringari",
+      "J.‐F. Filipot",
+      "F. Leckler",
+      "A. Benetazzo",
+      "B. Chapron"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.949,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2026gl122293"
+    },
+    "citation": "Guimarães, P. V., Stringari, C. E., Filipot, J. F., Leckler, F., Benetazzo, A., & Chapron, B. (2026). Geometry of Breaking Waves Under Natural Sea Conditions. Geophysical Research Letters, 53(18), e2026GL122293. https://doi.org/10.1029/2026gl122293"
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "foredunes",
+      "notching",
+      "restoration",
+      "aeolian sediment flux"
+    ],
+    "summary": "Monitoring of Welsh foredune notches shows that the same restoration intervention can produce different sediment responses.",
+    "findings": [
+      "Transport responses varied markedly between sites and soil responses were more modest. The work argues for repeated post-intervention monitoring rather than applying a fixed notch geometry as a universal restoration recipe."
+    ],
+    "publishedAt": "2026-07-22",
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0925857426002235",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "Opening notches in a foredune can remobilise sand, but the paper tests whether that response generalises among restoration sites."
+        },
+        {
+          "heading": "Approach",
+          "text": "The authors compare changes in sediment transport and soil after notch interventions across several dune systems in Wales, considering exposure, geometry and local sand supply."
+        },
+        {
+          "heading": "Findings",
+          "text": "Transport responses varied markedly between sites and soil responses were more modest. The work argues for repeated post-intervention monitoring rather than applying a fixed notch geometry as a universal restoration recipe."
+        }
+      ]
+    },
+    "doi": "10.1016/j.ecoleng.2026.108113",
+    "year": 2026,
+    "title": "Dynamic dune restoration: Site-specific variability in sediment transport and soil response following notch creation",
+    "journal": "Ecological Engineering",
+    "authors": [
+      "Maud A.J. van Soest",
+      "Amanda J. Holder",
+      "Michele Brentegani",
+      "Alice Fitch",
+      "Laurence Jones"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Environmental Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=20291&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.198,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.ecoleng.2026.108113"
+    },
+    "citation": "van Soest, M. A. J., Holder, A. J., Brentegani, M., Fitch, A., & Jones, L. (2026). Dynamic dune restoration: Site-specific variability in sediment transport and soil response following notch creation. Ecological Engineering, 232, 108113. https://doi.org/10.1016/j.ecoleng.2026.108113"
+  },
+  {
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "wave breaking",
+      "Lagrangian acceleration",
+      "video",
+      "surf zone"
+    ],
+    "summary": "Stereo observations test a particle-acceleration criterion for the start of shallow-water breaking.",
+    "findings": [
+      "The criterion distinguished breaking and non-breaking events in the observed set. It provides a possible diagnostic for phase-resolving models, but the evidence does not establish one numerical threshold for all beach and wave conditions."
+    ],
+    "publishedAt": "2026-03-05",
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2024JC022193",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "Can the downward acceleration of particles near an individual crest indicate breaking more directly than a bulk depth-limited criterion?"
+        },
+        {
+          "heading": "Approach",
+          "text": "The researchers track surf-zone tracers using stereo imagery at Sylt, Germany, and compare the acceleration diagnostic with visual identification of breaking for 99 events."
+        },
+        {
+          "heading": "Findings",
+          "text": "The criterion distinguished breaking and non-breaking events in the observed set. It provides a possible diagnostic for phase-resolving models, but the evidence does not establish one numerical threshold for all beach and wave conditions."
+        }
+      ]
+    },
+    "doi": "10.1029/2024jc022193",
+    "year": 2026,
+    "title": "Lagrangian Acceleration as a Diagnostic for Wave Breaking in the Nearshore Zone",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "authors": [
+      "Rosa Maria Vargas‐Magaña",
+      "Henrik Kalisch",
+      "Marc Buckley",
+      "Maria Bjørnestad",
+      "Tessa Gronemann",
+      "Karoline Holand",
+      "Jochen Horstmann",
+      "Michael Streßer",
+      "Sébastien Fromenteau"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.376,
+      "provisional": true
+    },
+    "citations": {
+      "count": 2,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1029/2024jc022193"
+    },
+    "citation": "Vargas‐Magaña, R. M., Kalisch, H., Buckley, M., Bjørnestad, M., Gronemann, T., Holand, K., Horstmann, J., Streßer, M., & Fromenteau, S. (2026). Lagrangian Acceleration as a Diagnostic for Wave Breaking in the Nearshore Zone. Journal of Geophysical Research: Oceans, 131(3), e2024JC022193. https://doi.org/10.1029/2024jc022193"
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "symbolic regression",
+      "genetic programming",
+      "satellite shoreline",
+      "interpretable models"
+    ],
+    "summary": "Symbolic regression searches for explicit shoreline forecasting laws rather than returning an opaque numerical predictor.",
+    "findings": [
+      "The approach identifies different parsimonious formulations in different regions, making it possible to compare which terms matter instead of assuming one universal equation."
+    ],
+    "publishedAt": "2026-02-28",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.nature.com/articles/s41598-026-37403-3",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A high forecast score does not necessarily reveal why a learned model works. The paper asks whether coastal variables can be linked using expressions that researchers can inspect and compare."
+        },
+        {
+          "heading": "Methods",
+          "text": "Genetic programming evolves candidate equations using shoreline observations and predictors and trades forecast skill against equation complexity. Observation and forcing aggregation target monthly and longer variations."
+        },
+        {
+          "heading": "Results",
+          "text": "The approach identifies different parsimonious formulations in different regions, making it possible to compare which terms matter instead of assuming one universal equation."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Discovering a physically plausible expression is not by itself a causal test. Monthly aggregation also discards storm-scale detail; the expressions are candidates to validate for the intended forecast window and site."
+        }
+      ]
+    },
+    "doi": "10.1038/s41598-026-37403-3",
+    "year": 2026,
+    "title": "Interpretable machine learning for shoreline forecasting",
+    "journal": "Scientific Reports",
+    "authors": [
+      "Mahmoud Al Najar",
+      "Dennis G. Wilson",
+      "Rafael Almar"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Multidisciplinary",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100200805&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.893,
+      "provisional": true
+    },
+    "citations": {
+      "count": 1,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1038/s41598-026-37403-3"
+    },
+    "citation": "Al Najar, M., Wilson, D. G., & Almar, R. (2026). Interpretable machine learning for shoreline forecasting. Scientific Reports, 16(1), 11457. https://doi.org/10.1038/s41598-026-37403-3"
+  },
+  {
+    "topics": [
+      "shoreline-monitoring",
+      "wave-climate"
+    ],
+    "keywords": [
+      "New South Wales",
+      "satellite shoreline",
+      "nearshore waves",
+      "open data"
+    ],
+    "summary": "A consistent forty-year wave and shoreline dataset spans 307 beaches in New South Wales.",
+    "findings": [
+      "A consistent forty-year wave and shoreline dataset spans 307 beaches in New South Wales."
+    ],
+    "publishedAt": "2026-02-19",
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.nature.com/articles/s41597-026-06859-3",
+      "sections": [
+        {
+          "heading": "Background and summary",
+          "text": "The dataset pairs nearshore wave conditions and shorelines at a regional scale so that beach-to-beach comparisons are not constrained to a handful of intensively surveyed sites."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors harmonise satellite shoreline positions and nearshore wave estimates along New South Wales, with transects and intersections supplied to aid reproducibility."
+        },
+        {
+          "heading": "Data records and validation",
+          "text": "The archive covers 307 beaches and includes four auxiliary GeoJSON layers. The paper compares wave inputs with buoy records and links to the auxiliary regional validation in the data archive."
+        },
+        {
+          "heading": "Usage notes",
+          "text": "Use the product for spatially consistent modelling inputs and regional analysis. It is not automatically independent validation for a model calibrated on the same shoreline series."
+        }
+      ]
+    },
+    "doi": "10.1038/s41597-026-06859-3",
+    "year": 2026,
+    "title": "A Forty-year regional-scale dataset of shoreline change and nearshore wave conditions in Southeast Australia",
+    "journal": "Scientific Data",
+    "authors": [
+      "Yongjing Mao",
+      "Kilian Vos",
+      "Laura Cagigal",
+      "Valentine Bodin",
+      "Mitchell D. Harley",
+      "Kristen D. Splinter"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Computer Science Applications",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100451321&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.907,
+      "provisional": true
+    },
+    "citations": {
+      "count": 2,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1038/s41597-026-06859-3"
+    },
+    "citation": "Mao, Y., Vos, K., Cagigal, L., Bodin, V., Harley, M. D., & Splinter, K. D. (2026). A Forty-year regional-scale dataset of shoreline change and nearshore wave conditions in Southeast Australia. Scientific Data, 13(1), 484. https://doi.org/10.1038/s41597-026-06859-3"
+  },
+  {
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "Argentina",
+      "wind-sea",
+      "swell",
+      "cyclones",
+      "ERA5"
+    ],
+    "summary": "A coastal record separates swell from wind-sea and relates the strongest locally generated events to extratropical cyclones.",
+    "findings": [
+      "Wind-sea was higher on average than swell in the observations (2.41 m versus 1.03 m). Severe cases were associated with deep extratropical cyclones; offshore heights reached 8 m in three case studies, not as the mean conditions at the recording site."
+    ],
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2352485526009576",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "The authors investigate how wind-sea and swell differ along the southeastern Buenos Aires coast and which weather patterns accompany severe wind-sea events."
+        },
+        {
+          "heading": "Approach",
+          "text": "They use approximately 7.5 years of in-situ records with a nine-year gap, then examine severe events with ERA5 pressure fields and WAVERYS wave data. Spectral wave observations were not available."
+        },
+        {
+          "heading": "Findings",
+          "text": "Wind-sea was higher on average than swell in the observations (2.41 m versus 1.03 m). Severe cases were associated with deep extratropical cyclones; offshore heights reached 8 m in three case studies, not as the mean conditions at the recording site."
+        }
+      ]
+    },
+    "doi": "10.1016/j.rsma.2026.105702",
+    "year": 2026,
+    "title": "Observed wave characteristics and synoptic patterns associated with severe wind-sea events along the southeastern coast of Buenos Aires Province, Argentina",
+    "journal": "Regional Studies in Marine Science",
+    "authors": [
+      "Alejandro Salimbeni",
+      "Guadalupe Alonso",
+      "Walter Dragani"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Animal Science and Zoology",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100390177&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.668,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.rsma.2026.105702"
+    },
+    "citation": "Salimbeni, A., Alonso, G., & Dragani, W. (2026). Observed wave characteristics and synoptic patterns associated with severe wind-sea events along the southeastern coast of Buenos Aires Province, Argentina. Regional Studies in Marine Science, 104, 105702. https://doi.org/10.1016/j.rsma.2026.105702"
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "vegetated dunes",
+      "flume",
+      "overtopping",
+      "dune erosion"
+    ],
+    "summary": "A dune-flume study finds that intact vegetation protects more effectively before frequent overtopping begins.",
+    "findings": [
+      "Without overtopping, vegetation lowered dune retreat and maximum erosion height. Frequent overtopping spread the erosion over the profile and weakened the relative vegetation effect, although deposition around the toe still changed. These responses depend on the experimental profile and plant treatment."
+    ],
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S002980182604607X",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "Does living dune vegetation provide the same erosion protection with and without repeated storm-driven overtopping?"
+        },
+        {
+          "heading": "Approach",
+          "text": "Six flume conditions vary water depth and wave height, comparing unvegetated profiles with dunes planted with Oenothera drummondii."
+        },
+        {
+          "heading": "Findings",
+          "text": "Without overtopping, vegetation lowered dune retreat and maximum erosion height. Frequent overtopping spread the erosion over the profile and weakened the relative vegetation effect, although deposition around the toe still changed. These responses depend on the experimental profile and plant treatment."
+        }
+      ]
+    },
+    "doi": "10.1016/j.oceaneng.2026.128773",
+    "year": 2026,
+    "title": "Erosion response of vegetated coastal dunes under wave action and elevated water levels: Flume experiments with Oenothera drummondii",
+    "journal": "Ocean Engineering",
+    "authors": [
+      "Zihan Sun",
+      "Mengdi Ma",
+      "Sudong Xu",
+      "Wenrui Huang",
+      "Kai Yin",
+      "Hui Xu"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=28339&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.524,
+      "provisional": true
+    },
+    "citations": {
+      "count": 1,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.oceaneng.2026.128773"
+    },
+    "citation": "Sun, Z., Ma, M., Xu, S., Huang, W., Yin, K., & Xu, H. (2026). Erosion response of vegetated coastal dunes under wave action and elevated water levels: Flume experiments with Oenothera drummondii. Ocean Engineering, 369, 128773. https://doi.org/10.1016/j.oceaneng.2026.128773"
+  },
+  {
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "PlanetScope",
+      "NDWI",
+      "erosion and deposition maps",
+      "multi-year trends"
+    ],
+    "summary": "A dense PlanetScope image record reveals multi-year erosion and deposition without extracting a shoreline from every individual scene.",
+    "findings": [
+      "For 2017–2021, spatial patterns generally agreed with the surveyed benchmarks and the estimated areas of change were within about ±20% of the field comparisons."
+    ],
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0272771426000788",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Single-date imagery can entangle persistent land change with tides, storms or temporary changes in image contrast. The study aims to make comparisons over a common interval."
+        },
+        {
+          "heading": "Methods",
+          "text": "Pixel-level NDWI series from roughly 3 m PlanetScope imagery are fitted and extrapolated to common start and end dates. The maps are compared with surveys at eight U.S. National Park Service sites and examined at four other sites."
+        },
+        {
+          "heading": "Results",
+          "text": "For 2017–2021, spatial patterns generally agreed with the surveyed benchmarks and the estimated areas of change were within about ±20% of the field comparisons."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Subtle changes below the pixel scale and periodic vegetation inundation can be missed or misclassified. This is a screening method for multi-year change rather than a way to resolve individual storms."
+        }
+      ]
+    },
+    "doi": "10.1016/j.ecss.2026.109783",
+    "year": 2026,
+    "title": "Monitoring coastal shoreline change using PlanetScope imagery",
+    "journal": "Estuarine, Coastal and Shelf Science",
+    "authors": [
+      "Boyuan Tan",
+      "Halle Cooper",
+      "Monique LaFrance Bartley",
+      "Catherine Johnson",
+      "Sergio Fagherazzi",
+      "Cédric G. Fichot"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=26844&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.83,
+      "provisional": true
+    },
+    "citations": {
+      "count": 5,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.ecss.2026.109783"
+    },
+    "citation": "Tan, B., Cooper, H., Bartley, M. L., Johnson, C., Fagherazzi, S., & Fichot, C. G. (2026). Monitoring coastal shoreline change using PlanetScope imagery. Estuarine, Coastal and Shelf Science, 334, 109783. https://doi.org/10.1016/j.ecss.2026.109783"
+  },
+  {
+    "topics": [
+      "shoreline-monitoring",
+      "shoreline-modelling"
+    ],
+    "keywords": [
+      "Bhola Island",
+      "DSAS",
+      "machine learning",
+      "held-out forecasts"
+    ],
+    "summary": "A benchmark separates observed long-term change at a deltaic coast from the ability of machine learning to predict held-out shorelines.",
+    "findings": [
+      "The authors found retreat along 1,798 of 2,244 transects over the study record, particularly in central and northern sectors. The modelled continuation of retreat is conditional on the fitted patterns and should not be read as an independently observed future outcome."
+    ],
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0378383926001882",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "Can statistical indicators and machine-learning forecasts provide a consistent assessment of the changing Bhola Island shoreline in Bangladesh?"
+        },
+        {
+          "heading": "Approach",
+          "text": "The study combines historical shoreline indicators from DSAS with several prediction models and reports held-out performance rather than only training accuracy."
+        },
+        {
+          "heading": "Findings",
+          "text": "The authors found retreat along 1,798 of 2,244 transects over the study record, particularly in central and northern sectors. The modelled continuation of retreat is conditional on the fitted patterns and should not be read as an independently observed future outcome."
+        }
+      ]
+    },
+    "doi": "10.1016/j.coastaleng.2026.105134",
+    "year": 2026,
+    "title": "Spatiotemporal shoreline dynamics and multi-model prediction using DSAS and machine learning along the Bhola island coast, Bangladesh",
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Anindo Paul Sourav",
+      "Mahfuj Ahmed",
+      "Md Manjurul Islam",
+      "Mahbubul Alam",
+      "Ummya Ayman Satil",
+      "Arabe Khan",
+      "Irteja Hasan",
+      "Nafisa Nawal Mimmi",
+      "Dhiman Kumer Roy"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 1,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2026.105134"
+    },
+    "citation": "Sourav, A. P., Ahmed, M., Islam, M. M., Alam, M., Satil, U. A., Khan, A., Hasan, I., Mimmi, N. N., & Roy, D. K. (2026). Spatiotemporal shoreline dynamics and multi-model prediction using DSAS and machine learning along the Bhola island coast, Bangladesh. Coastal Engineering, 212, 105134. https://doi.org/10.1016/j.coastaleng.2026.105134"
+  },
+  {
+    "topics": [
+      "morphodynamics",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "Delft3D-FM",
+      "unstructured grid",
+      "stratigraphy",
+      "sediment transport"
+    ],
+    "summary": "An unstructured-grid Delft3D-FM formulation couples three-dimensional flows to bed evolution across multiple scales.",
+    "findings": [
+      "Analytical, laboratory and field benchmarks test wave–current interaction, transport rates and changes in bed levels. The open implementation is a framework for site validation, not evidence that one configuration is suitable for every morphology or timescale."
+    ],
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0378383925002200",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "Can a flexible coastal grid represent flows and bed evolution from the storm scale to long-duration applications without treating all areas at one resolution?"
+        },
+        {
+          "heading": "Approach",
+          "text": "The model couples short-wave-averaged three-dimensional flow with wave and roller forcing, and evolves bed composition for multiple sediment fractions. It builds on Delft3D-FM and supports parallel computation."
+        },
+        {
+          "heading": "Findings",
+          "text": "Analytical, laboratory and field benchmarks test wave–current interaction, transport rates and changes in bed levels. The open implementation is a framework for site validation, not evidence that one configuration is suitable for every morphology or timescale."
+        }
+      ]
+    },
+    "doi": "10.1016/j.coastaleng.2025.104915",
+    "year": 2026,
+    "title": "A three-dimensional process-based morphodynamic model on orthogonal unstructured grids for coastal applications",
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Johan Reyns",
+      "Bert Jagers",
+      "Roshanka Ranasinghe",
+      "Herman Kernkamp",
+      "Dano Roelvink"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 4,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104915"
+    },
+    "citation": "Reyns, J., Jagers, B., Ranasinghe, R., Kernkamp, H., & Roelvink, D. (2026). A three-dimensional process-based morphodynamic model on orthogonal unstructured grids for coastal applications. Coastal Engineering, 204, 104915. https://doi.org/10.1016/j.coastaleng.2025.104915"
+  },
+  {
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "ShorelineS",
+      "spit",
+      "topology",
+      "sediment conservation"
+    ],
+    "summary": "A ShorelineS update improves the numerical treatment of repeated coastline splitting and merging.",
+    "findings": [
+      "The new formulation preserved symmetry in the idealised tests and improved conservation, but strong smoothing could still remove substantial area. In the estuary application, modelled landform areas were within 13% of observations."
+    ],
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://doi.org/10.1016/j.apor.2026.105343",
+      "sections": [
+        {
+          "heading": "Research question",
+          "text": "When spits or islands divide or join, changes in the ordering of vector points can create asymmetric model behaviour and artificial sediment loss."
+        },
+        {
+          "heading": "Approach",
+          "text": "The authors manipulate connections between shoreline nodes rather than relying on their ordering. They test repeated events on idealised islands and use the Fudu Estuary, China, as a field example."
+        },
+        {
+          "heading": "Findings",
+          "text": "The new formulation preserved symmetry in the idealised tests and improved conservation, but strong smoothing could still remove substantial area. In the estuary application, modelled landform areas were within 13% of observations."
+        }
+      ]
+    },
+    "doi": "10.1016/j.apor.2026.105343",
+    "year": 2026,
+    "title": "A symmetry-preserving approach for shoreline splitting and merging in a vector-based medium- to long-term shoreline evolution model",
+    "journal": "Applied Ocean Research",
+    "authors": [
+      "Shanhang Chi",
+      "Chi Zhang",
+      "Weiqiu Chen",
+      "Guoheng Chen",
+      "Gedun Chen",
+      "Lei Liu"
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=26776&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.284,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-14",
+      "url": "https://api.crossref.org/works/10.1016/j.apor.2026.105343"
+    },
+    "citation": "Chi, S., Zhang, C., Chen, W., Chen, G., Chen, G., & Liu, L. (2026). A symmetry-preserving approach for shoreline splitting and merging in a vector-based medium- to long-term shoreline evolution model. Applied Ocean Research, 177, 105343. https://doi.org/10.1016/j.apor.2026.105343"
+  },
+  {
+    "topics": [
       "shoreline-modelling",
       "morphodynamics"
     ],
