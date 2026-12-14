@@ -510,20 +510,24 @@
     ]
   },
   "10.1029/1998jc900123": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1029/1998jc900123",
+    "scope": "full-text",
+    "source": "https://falk.ucsd.edu/modeling/swan2_jgr99.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "The second SWAN paper tests whether the coastal spectral model is credible when real bathymetry, local winds and currents complicate wave transformation."
+        "heading": "1–2. Introduction and model",
+        "text": "The companion paper tests whether SWAN’s directional spectra represent coastal waves over real bathymetry. The authors use stationary runs because waves cross each domain faster than the forcing changes, not because the tide and wind are always steady."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "Stationary predictions are tested against measurements in five increasingly complex cases, including a tidal inlet with shoals, channels, currents and locally generated waves. Alternative process formulations are compared."
+        "heading": "3. Verification cases",
+        "text": "Five cases at the Haringvliet, Norderneyer Seegat and Friesche Zeegat add progressively more complicated shoals, channels and currents. In the most complex case, incoming waves pass through a barrier-island inlet while local wind generates additional waves inside."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "Across the cases, mean RMS errors were about 0.30 m for significant height and 0.7 s for mean period. This verifies spectral wave properties at the test sites, not individual wave crests or peel trajectories."
+        "heading": "4. Quantitative comparison",
+        "text": "Across the cases, root-mean-square errors average 0.30 m for significant height and 0.7 s for mean period, each about a tenth of its incident value. The comparison also uses directions and spectral shape, which bulk errors alone cannot describe."
+      },
+      {
+        "heading": "5–6. Discussion and conclusions",
+        "text": "Agreement on height and period does not guarantee a good spectrum: very short-fetch, high-frequency growth was often overestimated. These tests establish performance for the stationary cases and source formulations examined, not for rapid changes in forcing or wave-by-wave breaking."
       }
     ]
   },
@@ -803,27 +807,27 @@
   },
   "10.1029/2025jc022379": {
     "scope": "full-text",
-    "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC022379",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025JC022379",
     "sections": [
       {
-        "heading": "Introduction",
-        "text": "ForCE-LX aims to keep a days-to-decades model tractable while representing both sediment-transport directions and complex coastlines."
+        "heading": "1. Introduction",
+        "text": "ForCE-LX addresses a practical problem: at a single cross-section, an advancing or retreating shoreline can reflect either cross-shore exchange or convergence and divergence of alongshore transport. The model puts both mechanisms in one reduced-complexity framework."
       },
       {
-        "heading": "Model development",
-        "text": "The one-line framework derives parallel and shore-normal transport contributions from wave-energy dissipation. Switches and calibration terms allow separate or joint process experiments. An extended Kalman filter estimates coefficients from observations."
+        "heading": "2. Model formulation",
+        "text": "The authors relate sediment transport directly to wave-energy dissipation and integrate across the surf zone into one-line equations. Both cross-shore and alongshore disequilibrium terms can be tested, and an extended Kalman filter uses observations to estimate free parameters."
       },
       {
-        "heading": "Synthetic experiments",
-        "text": "Tests show how feedback changes the erosion-and-accretion response over time and how different survey frequencies and noise levels affect recovery of known coefficients. Denser but noisier observations did not necessarily identify the parameters faster."
+        "heading": "3. Numerical experiments",
+        "text": "Synthetic tests separate the two responses and vary the quality and frequency of shoreline sampling. In one example, more frequent but noisier observations produced slower parameter convergence and larger errors, so observation count alone did not determine calibration quality."
       },
       {
-        "heading": "Field application",
-        "text": "Perranporth simulations assign about one fifth of modelled shoreline variance to alongshore processes despite its principally cross-shore response. Skill fell when assimilation stopped, though seasonal and interannual variation persisted."
+        "heading": "4. Perranporth field test",
+        "text": "The inferred split was approximately 80% cross-shore and 20% longshore shoreline variance. With continuous assimilation, most profiles reproduced over 70% of observed variance. Skill was weaker near the southern rock and river; after assimilation stopped, the model still captured broad seasonal and interannual variation."
       },
       {
-        "heading": "Concluding remarks",
-        "text": "Local rock- or river-influenced areas performed less well, and Perranporth’s partition is site specific. Test explicitly whether adding transport processes improves validation rather than assuming independent contributions everywhere."
+        "heading": "5. Concluding remarks",
+        "text": "Perranporth favoured a longshore disequilibrium formulation and negative feedback on cross-shore change. The partition is a model-based interpretation of this site, not a universal split or independent measurement of sediment flux."
       }
     ]
   },
@@ -832,24 +836,24 @@
     "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025JF008452",
     "sections": [
       {
-        "heading": "Introduction",
-        "text": "This theory paper asks what an equilibrium shoreline model is doing to its wave input and how that can be used to interrogate both empirical and learned models."
+        "heading": "1. Introduction",
+        "text": "Vitousek and colleagues ask what equilibrium shoreline models are doing mathematically when an earlier storm still affects today’s shoreline. The goal is to make the memory in a stepwise model explicit rather than replace the underlying wave-response hypothesis."
       },
       {
-        "heading": "Formulation",
-        "text": "The authors recast discrete forward-in-time cross-shore equilibrium equations into a weighted sum of prior transformed wave forcing. The weights define a memory kernel. A stationary formulation has a simpler convolution representation than a variable-timescale formulation."
+        "heading": "2. Model setup",
+        "text": "The equilibrium equation separates wave forcing from relaxation of position. Discretisation produces a recurrence in which each new position depends on the forcing and on a damped share of its previous value."
       },
       {
-        "heading": "Numerical experiments",
-        "text": "At a cross-shore-dominated Ocean Beach transect, identical constant-timescale model formulations match to numerical precision. Shorter kernel times give faster responses, while longer times smooth anomalies. Comparing Yates and ShoreFor illustrates how the forcing transformation, not just memory weights, can change the output."
+        "heading": "3. Derivation and numerical experiments",
+        "text": "Expanding the recurrence separates a decaying initial-position term and a weighted sum of past forcing. Constant damping gives a fixed geometric kernel. At Ocean Beach, example timescales of 20 and 120 days illustrate the change from sharper responses to smoother, longer memory."
       },
       {
-        "heading": "Discussion",
-        "text": "Frequency analysis describes the shore response as attenuating short-timescale variability; a small CNN illustrates a link to interpretable learned kernels. A stationary kernel assumes the same memory after different storms, a limitation when beach state itself changes."
+        "heading": "4. Discussion",
+        "text": "The kernel acts as a low-pass filter: fast fluctuations in forcing leave a smaller imprint on shoreline position. Time-varying response rates require more involved weights, so a single fixed convolution is not an exact substitute in every formulation."
       },
       {
-        "heading": "Conclusions",
-        "text": "The result is a conceptual and computational tool for models covered by the derivation, not a claim that all shoreline processes can be represented by one universal kernel."
+        "heading": "5. Conclusions",
+        "text": "The equivalence gives a way to interpret and implement beach memory and to design physically informed learning models. For parameter interpretation, it also separates how far a shoreline can move from how quickly it responds."
       }
     ]
   },
