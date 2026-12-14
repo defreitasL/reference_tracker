@@ -641,23 +641,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "Tidal motion shifts the apparent position of the waterline in satellite imagery. Because the horizontal shift depends on foreshore slope, the tidal signal can help estimate the typical slope rather than simply obscure shoreline trends."
+        "text": "The same beach can appear to advance or retreat in satellite images simply because the water level changes. For an equal vertical tide, a gently sloping face produces a larger horizontal shift. The paper uses that dependency to infer a representative slope rather than specifying one in advance."
       },
       {
         "heading": "Methods",
-        "text": "The authors correct each satellite shoreline time series using a range of candidate slopes and use a Lomb–Scargle spectrum to select the slope that leaves least energy in the sampled tidal band. They validate the inferred mean slope using repeated field surveys at eight beaches."
+        "text": "For each candidate slope, the authors remove the horizontal displacement expected from the modelled tide. A Lomb–Scargle spectrum is suited to uneven image-acquisition times. They select the correction that minimises energy in the sampled tidal band, not the one that removes the most shoreline variability overall."
       },
       {
         "heading": "Results",
-        "text": "Satellite estimates compared well with mean survey slopes across 39 transects, with R² = 0.93. Synthetic experiments show that the method loses accuracy when the tide produces only a small measurable horizontal excursion compared with the slope."
+        "text": "Across 39 surveyed transects at eight beaches, the estimated slopes agreed well with survey-derived mean slopes (R² = 0.93). Synthetic tests showed a decline in accuracy when the expected tide-driven excursion, measured by tidal range divided by slope, was below about 10 m."
       },
       {
         "heading": "Regional application",
-        "text": "The California and eastern Australia examples show that the same workflow can map long stretches of coast without dense local surveys."
+        "text": "Applications in southeastern Australia and California show how sparse field surveys can be complemented by consistent regional estimates. The mapped quantity is a time-averaged foreshore slope, not a contemporaneous profile at each image date."
       },
       {
         "heading": "Conclusions",
-        "text": "The inferred quantity is a time-averaged face slope, not an instantaneous profile and not a direct sediment-size measurement. Check the tidal range and local image and sampling conditions before using it as a fixed input to shoreline models."
+        "text": "For shoreline correction, check whether tide generates a detectable signal and whether the acquisition record samples it adequately. An inferred grain size would require a separate empirical relationship; the satellite analysis does not measure sediment directly."
       }
     ]
   },
@@ -1015,23 +1015,23 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "A shoreline model can be tuned to reproduce an observed record without being good at predicting the next one. This study tests the difference with a coordinated competition rather than comparing skill scores from unrelated experiments."
+        "text": "The original ShoreShop asks whether models that reproduce historical shoreline observations can predict a genuinely unseen period. Testing them at the same beach with shared inputs makes differences in their behaviour easier to interpret than comparing published fit scores across sites."
       },
       {
-        "heading": "Methods",
-        "text": "At Tairua Beach, New Zealand, the teams used approximately 15 years of video-derived shoreline positions to calibrate 19 models. They submitted predictions for 2014–2017 without seeing the shoreline observations. Alongshore-mean position and rotation were assessed separately."
+        "heading": "Study design and methods",
+        "text": "Nineteen models were assessed at Tairua, New Zealand, using camera-derived daily shoreline data from 1999–2017. Participants could see the 1999–2014 calibration record but not the observations for the last three years. The alongshore-averaged position and beach rotation were assessed separately."
       },
       {
-        "heading": "Results",
-        "text": "Blind predictive skill was generally lower than calibration skill. Many process-based models struggled with fast excursions, while some machine-learning models represented them better. Multi-model means were often more reliable than individual members but could also smooth features."
+        "heading": "Calibration and blind forecast",
+        "text": "Both hybrid and machine-learning approaches represented much of the calibration variability, but skill generally declined in the blind interval. At this beach, some machine-learning predictions resolved fast, roughly monthly shoreline excursions that hybrid models tended to miss; this is not evidence that machine learning always performs better."
       },
       {
-        "heading": "Discussion",
-        "text": "Different metrics reward different behaviours, and prediction of the mean shoreline is not equivalent to prediction of beach rotation. Errors in offshore wave forcing and observations enter alongside structural and parameter uncertainty. The results are from one beach rather than a universal model ranking."
+        "heading": "Ensembles and interpretation",
+        "text": "A mean across model predictions often performed better than individual members and captured some accretion and erosion episodes. Averaging can also blur extremes. The spread diagnoses disagreement among models, but the experiment does not establish that it is a calibrated probability interval."
       },
       {
         "heading": "Practical takeaway",
-        "text": "Use a genuinely withheld prediction window and compare several aspects of skill. An ensemble can reveal disagreements or reduce some model-specific errors, but it does not replace checking whether a model captures the extremes and spatial patterns that matter."
+        "text": "Keep a truly withheld test period and check whether skill changes with timescale and with the quantity predicted. A model that follows the mean cross-shore position is not necessarily good at predicting orientation."
       }
     ]
   },
@@ -1189,19 +1189,19 @@
     "sections": [
       {
         "heading": "Introduction",
-        "text": "The paper asks how often different parts of Iberia receive waves suitable for shortboards or longboards. The key distinction is between having appreciable offshore waves and receiving swell from a direction that a specific break can use."
+        "text": "An exposed coast does not automatically produce waves that work at every break. The paper estimates regional opportunity by asking whether the incoming wave direction fits a spot and whether the offshore sea state clears a minimum height."
       },
       {
-        "heading": "Study area, data and methods",
-        "text": "The authors examined 46 surf spots that could be matched to buoy observations. They estimated a suitable incoming-swell sector for each and counted days when both the direction criterion and a 0.9 m significant-wave-height threshold were met."
+        "heading": "Data and methods",
+        "text": "The analysis matches 46 spots to buoy observations and defines a suitable incoming directional sector for each break. The counting rule uses significant wave height above 0.9 m and a direction within that sector. The authors check the rule using evidence of surfed and non-surfed days around Tarragona."
       },
       {
         "heading": "Results",
-        "text": "Expected surf days varied broadly by exposure along the peninsula. Atlantic-facing western and northern stretches generally had more opportunities, while many southern and southeastern locations were below 100 days per year; Cádiz illustrates how access to Atlantic swell complicates a simple regional ranking."
+        "text": "The highest five estimated frequencies were on the western coast, each above 300 days a year under the paper’s rule. Northern spots generally ranked next; much of the south and southeast fell below 100 days. Cádiz stood out within the lower-frequency group, which the authors relate to its exposure near the two basins."
       },
       {
-        "heading": "Discussion and conclusions",
-        "text": "The method is a useful first pass for comparing regional surfing climates. It does not resolve the local transformation, tide, winds or breaking geometry at every spot, so the results are best read as potential opportunities under a common rule, not guaranteed surfable sessions."
+        "heading": "Discussion",
+        "text": "This is a regional screening measure, not a count of successful rides or safe sessions. The buoy and directional threshold do not resolve tide, wind and local breaking geometry together. Use it to compare exposure under a common rule and then assess the selected spots with local observations or modelling."
       }
     ]
   },
