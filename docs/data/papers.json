@@ -77,23 +77,27 @@
     "publishedAt": "2026-12-04",
     "readingGuide": {
       "scope": "full-text",
-      "source": "https://doi.org/10.1029/2026EA005459",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EA005459",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "The paper asks what is lost when a shoreline record is reduced to one trend in metres per year. Shorelines can retreat episodically, recover or migrate alongshore and still give similar mean slopes."
+          "heading": "1. Introduction",
+          "text": "The authors ask whether a DSAS-style slope describes how a beach behaves, not merely whether its fitted direction differs from zero. A rate can look precise while concealing reversals, storm recovery or abrupt shifts."
         },
         {
-          "heading": "Data and methods",
-          "text": "The authors compare Landsat CoastSat shorelines from eight Pacific regions in 1984–2024, using records of at least 20 years. They contrast regressions on monthly medians and deseasonalised annual values and compare slopes estimated using different windows."
+          "heading": "2. Methods",
+          "text": "Using Landsat-derived histories from 142,822 sandy Pacific transects, the authors compare regressions on monthly medians and deseasonalized annual means. They assess explained variance and residual error, and contrast the full 1984–2024 record with its last decade."
         },
         {
-          "heading": "Results",
-          "text": "Median R² was 0.078 for monthly fits and 0.21 for annual fits. Three quarters of annual fits explained less than half the variability, while overlapping 10- and 41-year slopes differed by a median 0.98 m per year."
+          "heading": "3. Results",
+          "text": "Median R² was 0.078 monthly and 0.21 annually, although nearly three quarters of monthly fits were statistically significant. The median difference between the long-window and short-window slopes was 0.98 m/year. Residual RMSE did not track the slope magnitude."
         },
         {
-          "heading": "Discussion and conclusions",
-          "text": "Map linear trends alongside residual variability and inspect local records and alongshore–time diagrams to distinguish pulses or migration from persistent drift. A regression slope is a descriptor, not a diagnosis of the cause of erosion."
+          "heading": "4. Discussion",
+          "text": "Annual averaging removes variability, so the improved fit does not mean beaches evolve more linearly. Mapping slope alongside residual RMSE, then inspecting space–time plots, helps distinguish persistent movement from local episodes and coherent regional changes."
+        },
+        {
+          "heading": "5. Conclusion",
+          "text": "Report the fitted interval and diagnostics alongside any trend rate. This study tests descriptive adequacy across sandy Pacific beaches; it does not identify a causal driver at each transect."
         }
       ]
     },
@@ -210,20 +214,24 @@
       "source": "https://www.mdpi.com/2072-4292/18/23/4068",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "The paper asks whether statistical shoreline extrapolation can quantify confidence at each transect, rather than reporting one error value for a heterogeneous coastline."
+          "heading": "1. Introduction",
+          "text": "The paper asks how to move from a map of historical erosion rates around Hainan to a spatially detailed outlook that also shows where predictions are uncertain."
         },
         {
-          "heading": "Data and methods",
-          "text": "The authors extract Landsat shorelines spanning 1990–2019 and use DSAS to obtain transect-scale position records. Gaussian processes with automatic relevance determination are evaluated on years withheld from training."
+          "heading": "2. Materials and methods",
+          "text": "The team combines Landsat shoreline histories and annual ERA5 summaries across 11,505 transects. A Gaussian process with a Matérn component estimates shoreline positions; fitted length scales and permutation tests probe which inputs contribute. The temporal holdout covers 2015–2019."
         },
         {
-          "heading": "Results",
-          "text": "The 2015–2019 holdout gave RMSE 11.81 m, compared with 13.70 m for persistence. Removing latitude and longitude reduced R² from 0.781 to −0.015. Predictions at familiar locations are therefore different from transferring the model to an unseen beach. Longer extrapolations can revert toward the prior mean."
+          "heading": "3. Results",
+          "text": "The holdout achieves R² of 0.781 and RMSE of 11.81 m. Without geographic coordinates, RMSE rises to 25.41 m. The authors map projected changes and uncertainty for 2030 and 2050, comparing 100 m, 1 km and 5 km aggregations."
         },
         {
-          "heading": "Discussion",
-          "text": "The approach is most useful as a probabilistic statistical benchmark with explicitly held-out validation. Its envelopes do not include every unmodelled effect of future coastal works, storms or changes to sediment supply."
+          "heading": "4. Discussion",
+          "text": "Annual averages can hide monsoon reversals and short typhoon impacts, so weak predictor importance does not mean waves have little physical effect. Coordinates can proxy for persistent local morphology and exposure, but they do not let the model separate those mechanisms."
+        },
+        {
+          "heading": "5. Conclusions",
+          "text": "Read the maps as conditional extrapolations of the observed patterns, not as simulations of future storms or explicit climate scenarios. The historical holdout does not validate multi-decade forecasting skill."
         }
       ]
     },
@@ -1064,23 +1072,27 @@
     "publishedAt": "2026-02-19",
     "readingGuide": {
       "scope": "full-text",
-      "source": "https://www.nature.com/articles/s41597-026-06859-3",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13031909/",
       "sections": [
         {
           "heading": "Background and summary",
-          "text": "The dataset pairs nearshore wave conditions and shorelines at a regional scale so that beach-to-beach comparisons are not constrained to a handful of intensively surveyed sites."
+          "text": "The data descriptor addresses the gap between detailed single-beach records and the regional inputs needed to compare shoreline responses. It pairs New South Wales shoreline histories with wave forcing along the same transect system."
         },
         {
           "heading": "Methods",
-          "text": "The authors harmonise satellite shoreline positions and nearshore wave estimates along New South Wales, with transects and intersections supplied to aid reproducibility."
+          "text": "CoastSat retrieves satellite waterlines, intersects transects and corrects for tides using estimated beach-face slopes. The BinWaves workflow downscales corrected offshore spectra, then assigns wave conditions near the 10 m depth contour to each extended transect."
         },
         {
-          "heading": "Data records and validation",
-          "text": "The archive covers 307 beaches and includes four auxiliary GeoJSON layers. The paper compares wave inputs with buoy records and links to the auxiliary regional validation in the data archive."
+          "heading": "Data records",
+          "text": "Shoreline CSVs span 1984–2024; hourly waves in NetCDF span 1979–2024. The transect identifiers link the wave files to the supplied GeoJSON layers. Raw positions, tide-corrected positions and corrections are distinguished."
+        },
+        {
+          "heading": "Technical validation",
+          "text": "Survey comparisons at 12 beaches yield shoreline RMSEs of about 7–13 m. Waves are compared with seven offshore and 19 nearshore buoys. Height agrees more closely than peak period; do not assume one wave error metric applies to every variable."
         },
         {
           "heading": "Usage notes",
-          "text": "Use the product for spatially consistent modelling inputs and regional analysis. It is not automatically independent validation for a model calibrated on the same shoreline series."
+          "text": "The paired inputs enable consistent model intercomparisons, but inspect the local validation and quality flags before interpreting changes comparable to retrieval error or applying wave conditions directly to the breaking zone."
         }
       ]
     },
