@@ -214,38 +214,58 @@
     ]
   },
   "10.1016/j.coastaleng.2025.104770": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2025.104770",
+    "scope": "full-text",
+    "source": "https://pure.tudelft.nl/ws/portalfiles/portal/243669216/1-s2.0-S0378383925000754-main.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "A shoreline-rotation model calibrated mainly at microtidal sites may not transfer to beaches with different tides, monitoring or human interventions."
+        "heading": "1. Introduction",
+        "text": "A shoreline can rotate without the whole beach moving seaward or landward. This paper tests whether an equilibrium rotation model developed mainly for microtidal conditions also captures that signal in other embayments."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "The authors tested the Jaramillo equilibrium formulation at seven embayed beaches, varying observational resolution and the elevation contours used to describe the shoreline."
+        "heading": "2. Study sites",
+        "text": "Seven beaches in Australia, New Zealand, Spain and the United Kingdom span contrasting sediment sizes, tidal regimes and intervention histories."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The model captured short-term and seasonal rotation at many sites, but some high-energy or engineered locations were harder to fit. Intertidal contour choice and sampling interval matter when comparing skill across sites."
+        "heading": "3. Data",
+        "text": "Wave climate and angle histories come from different monitoring sources. The authors compare sampling cadence and elevation contours to check how observation choices affect the rotation signal."
+      },
+      {
+        "heading": "4. Methods",
+        "text": "A line fitted to normalized positions estimates orientation. JA21 relaxes that angle toward a wave-dependent equilibrium; SCE-UA searches four adjustable parameters. Performance is assessed with angular RMSE, NSE and Mielke skill."
+      },
+      {
+        "heading": "5. Results",
+        "text": "Poniente reaches NSE 0.89 and RMSE 0.18°, whereas Llevant has NSE −0.81 despite an RMSE of only 0.26°. A small absolute angular error need not mean the fitted series improves on the mean."
+      },
+      {
+        "heading": "6. Discussion",
+        "text": "Sampling interval, elevation contour and local disturbances can change apparent performance. A wave-driven model is not designed to explain all storm or intervention effects."
+      },
+      {
+        "heading": "7. Conclusions",
+        "text": "Compare orientation using consistent observational definitions and report normalized skill alongside errors in degrees before transferring the model."
       }
     ]
   },
   "10.1016/j.coastaleng.2025.104813": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2025.104813",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0378383925001188",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "One predictor may struggle to reproduce both sudden storm retreat and slower post-storm evolution."
+        "heading": "Question addressed",
+        "text": "An abrupt storm retreat and a gradual post-storm recovery need not follow one statistical relationship. The paper tests whether assigning storms their own predictor makes multi-year shoreline simulations more stable than using a single neural model."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "A threshold switches between a storm-specific linear regression and an LSTM-based approach. The model was tested over multi-year forecasts at Narrabeen and the Gold Coast against a standalone LSTM."
+        "heading": "Method reported",
+        "text": "A long short-term memory model is paired with a linear storm-response model. A wave-event threshold routes storm conditions to the specialist, keeping the architecture simpler than fitting separate large networks."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "Normalised mean-square error improved by 0.26 and 0.61 respectively. Separating response regimes was useful at these storm-dominated Australian sites; the same switching threshold is not established for other coasts."
+        "heading": "Results reported",
+        "text": "Against a standalone LSTM, the published paper reports normalized mean-squared error improvements of 0.26 at Narrabeen and 0.61 at the Gold Coast. The absolute gains differ across the two Australian sites; they should not be read as percentage improvements."
+      },
+      {
+        "heading": "Limits of this guide",
+        "text": "The final abstract does not establish how to transfer the threshold to another wave climate or reproduce all training and holdout choices. An earlier preprint reports different metrics, so the numbers here are taken from the published abstract."
       }
     ]
   },
@@ -367,19 +387,23 @@
   },
   "10.1016/j.oceaneng.2023.115606": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.oceaneng.2023.115606",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S002980182301990X",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Which submerged designs produce longer or more useful breaking sections in a physical model, and can those differences be measured consistently from a camera?"
+        "heading": "Question addressed",
+        "text": "Point gauges can miss how the breaking front progresses over a reef. The authors test whether a camera can map potential surf rides across a physical scale model, rather than assessing amenity at a few instrumented locations."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "Wave Peel Tracking was adapted to a wave basin to track moving breakpoints over two rock reefs and three sand mounds. This gives comparative observations of potential rides rather than relying solely on wave gauges or selected still images."
+        "heading": "Method reported",
+        "text": "Wave Peel Tracking is adapted to the basin using controlled artificial lighting, rectification and a revised classifier. Overhead footage provides a check. The study considers two rock reefs and three sand mounds under regular and irregular waves."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "Different structure shapes created potential rides in different ways. The experiments demonstrate a way to screen competing designs under comparable conditions; basin results do not directly establish how surfers will use a built reef."
+        "heading": "Findings reported",
+        "text": "The image tracks support comparisons of potential ride length, duration, speed and frequency. The method had similar reported accuracy to the earlier field implementation, and the authors made the basin algorithm open source."
+      },
+      {
+        "heading": "Limits of this guide",
+        "text": "A potential ride is inferred from the breaking front, not measured surfer behavior or safety. The abstract and publisher preview do not provide the full error budget, which is needed before turning these metrics into design thresholds."
       }
     ]
   },
