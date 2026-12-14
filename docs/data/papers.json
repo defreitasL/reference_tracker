@@ -484,20 +484,20 @@
       "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL126111",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "An equilibrium model calibrated at a single cross-shore transect implicitly treats that line as representative. The paper tests what changes when the open-coast shoreline is uneven alongshore."
+          "heading": "1. Introduction",
+          "text": "At a fixed transect, migrating megacusp horns and bays can look like advance or retreat even if the mean shoreline barely moves. The study asks how much this ambiguity affects model calibration and short-term interpretation."
         },
         {
-          "heading": "Methods",
-          "text": "The authors pair a roughly 30-year daily-to-weekly survey at Hasaki pier with monthly measurements at 11 transects spanning 400 m. The range of positions across those transects is used as a practical measure of non-uniformity."
+          "heading": "2. Data and methods",
+          "text": "Hasaki provides roughly 30 years of daily-to-weekly pier surveys and monthly surveys on 11 transects spaced 40 m apart. The researchers use the difference between the furthest landward and seaward shoreline positions as a proxy for megacusp scale, then compare the envelope with the pier record and equilibrium-model skill."
         },
         {
-          "heading": "Results",
-          "text": "Most short-term excursions at the pier were within the range of positions found alongshore. Equilibrium-model skill deteriorated when alongshore non-uniformity increased relative to the variation measured at the pier."
+          "heading": "3. Results and discussion",
+          "text": "About 70–76% of pier observations between surveys fall within the multi-transect range, so those movements cannot be uniquely attributed to cross-shore response. The range was not significantly correlated with the tested concurrent wave measures. Model skill declined as the range grew relative to variability at the pier."
         },
         {
-          "heading": "Discussion and conclusions",
-          "text": "Migration of megacusps can look like cross-shore change at a fixed point. Use multiple transects to test representativeness before interpreting the residual as a cross-shore process or extending a calibration to a whole beach. The study is on an open beach, not proof of rotation in an embayment."
+          "heading": "4. Conclusions",
+          "text": "Increasing spacing from 40 to 120 m captured about one quarter less alongshore range at Hasaki. The site-specific number is not a universal design rule; the transferable point is to resolve local morphological wavelengths before treating a transect as representative."
         }
       ]
     },
@@ -615,20 +615,32 @@
       "source": "https://onlinelibrary.wiley.com/doi/10.1029/2026JC024082",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "Wave rollers are the foamy regions on the fronts of breaking waves that carry momentum. The paper tests what is missed by considering only depth-integrated linear wave properties."
+          "heading": "1. Introduction",
+          "text": "A depth-integrated momentum budget can reproduce surf-zone setup while saying little about the vertical structure of undertow. The study separates momentum carried by the breaking-wave roller from transfers below it."
         },
         {
-          "heading": "Methods",
-          "text": "The authors estimate phase-averaged vertical profiles across breaking waves and examine wave and roller contributions to radiation stress, using laboratory and field wave conditions and numerical resolution comparisons."
+          "heading": "2. Field and laboratory observations",
+          "text": "Measured waves and bathymetry from a beach transect and a flume supply forcing and benchmarks for wave height, setup and offshore flow beneath breaking waves."
         },
         {
-          "heading": "Results",
-          "text": "Nonlinear estimates put the maximum radiation stress farther shoreward than linear estimates. This implies that including wave nonlinearity can delay where breaking-wave momentum is transferred to the water column."
+          "heading": "3. Numerical model and verification",
+          "text": "A two-phase OpenFOAM RANS simulation reproduces field significant wave height with 0.09 m RMSE and setup with 0.006 m RMSE. These comparisons test bulk predictions, not every internal stress term."
         },
         {
-          "heading": "Discussion",
-          "text": "The simulation does not fully resolve bubble entrainment or bursting. The result is useful for surf-zone hydrodynamics and parameter validation, not a direct assessment of surfing amenity."
+          "heading": "4. Depth-resolved momentum balances",
+          "text": "The budget separates wave and roller contributions from pressure forcing, turbulence transfer and vertical inertia at different elevations."
+        },
+        {
+          "heading": "5. Results",
+          "text": "The roller matters principally near the surface. Turbulence carries momentum downward and vertical inertia acts in the opposite direction; the mid-to-lower water-column balance can recover undertow."
+        },
+        {
+          "heading": "6. Discussion",
+          "text": "The closure does not fully resolve bubble entrainment or bursting, limiting interpretation of the smallest-scale turbulence and dissipation."
+        },
+        {
+          "heading": "7. Conclusions",
+          "text": "A useful bulk parameterization depends on location relative to the sandbar. Including vertical inertia helps reconcile the resolved budget with linear-theory estimates landward of the bar."
         }
       ]
     },
@@ -810,23 +822,27 @@
     "publishedAt": "2026-09-16",
     "readingGuide": {
       "scope": "full-text",
-      "source": "https://doi.org/10.1029/2026GL122293",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122293",
       "sections": [
         {
-          "heading": "Introduction",
-          "text": "Bulk wave models need compact assumptions about breakage, but real crests may not resemble an idealised family of laboratory breakers."
+          "heading": "1. Introduction",
+          "text": "The authors test whether laboratory scaling between foam-patch geometry and breaking speed transfers to a natural wind sea, where the breaker interacts with longer waves and variable wind."
         },
         {
-          "heading": "Methods",
-          "text": "The authors reconstruct 16,369 active breaking waves using stereo images collected in the Black Sea and examine how crest length and breaking speed vary together."
+          "heading": "2. Data and methods",
+          "text": "Stereo observations track connected whitecaps through time as individual events. Patch boundaries and enclosing ellipses yield horizontal dimensions and area; the reconstruction gives vertical extent. Centroid displacement estimates speed, and the detector misses breakers too small to leave measurable foam."
         },
         {
-          "heading": "Results",
-          "text": "Breaking speed was only moderately associated with crest length (r about 0.4). Under the paper’s test, the estimated fraction consistent with self-similarity was about 4% ± 2%."
+          "heading": "3. Results",
+          "text": "Across 16,369 events, many size variables are consistent with log-normal distributions. Crest length is only weakly related to speed (r about 0.4); alternate speed definitions did not substantially tighten the relationship."
         },
         {
-          "heading": "Discussion and conclusions",
-          "text": "The observations caution against applying one universal laboratory scaling to natural seas. This is open-sea breaker geometry, not a measurement of nearshore ride quality or peel angle; sea-state-stratified tests remain a separate question."
+          "heading": "4. Discussion",
+          "text": "The field aspect-ratio estimate of 0.56 ± 0.26 is much more variable than a classic laboratory estimate. Only about 4% of events passed the study's self-similarity test, although narrower sea-state subsets were not tested separately."
+        },
+        {
+          "heading": "5. Conclusions",
+          "text": "A single geometric scaling is not supported across the observed natural breakers. These measurements describe foam and crest geometry; transferring them to surf-break quality or peel-angle prediction would need additional validation."
         }
       ]
     },
