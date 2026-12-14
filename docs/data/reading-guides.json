@@ -84,20 +84,28 @@
     ]
   },
   "10.1016/j.coastaleng.2009.08.006": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.coastaleng.2009.08.006",
+    "scope": "full-text",
+    "source": "https://svn.oss.deltares.nl/repos/openearthtools/sandbox/DSD_2014/Documents/Literature/Roelvink_et_al_2009.pdf",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "The original XBeach paper seeks to simulate the sequence of beach and dune changes during time-varying storms rather than estimating only the final line of retreat."
+        "heading": "1. Introduction",
+        "text": "The paper introduces XBeach to model beaches and barriers through storm impacts, from swash and dune collision to overtopping and breaches. It asks which processes must be represented to carry one simulation across those regimes."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "It introduces an open-source nearshore model and checks it against analytical, laboratory and field cases. The tests cover wave-driven erosion and regimes in which water overtops or breaches a dune or barrier."
+        "heading": "2. Model approach",
+        "text": "Time-varying groups of short waves generate lower-frequency motions that drive much of storm swash. At the dune, undercutting can cause sand to avalanche onto the beach face, where the flow can move it again."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The evaluation demonstrates the ability to model distinct storm-impact regimes in one framework. It is the basis for using XBeach in dune and barrier studies, not assurance that a particular grid or calibration accurately predicts every breach."
+        "heading": "3. Formulations",
+        "text": "XBeach couples wave action and roller forcing, depth-averaged flow, sediment transport and bed evolution. It resolves the group-scale variations in wave forcing without tracking each short-wave crest."
+      },
+      {
+        "heading": "4. Validation",
+        "text": "Flume tests assess swash and erosion; field cases include contrasting erosion and overwash profiles at Assateague and inner-surf hydrodynamics at Duck. In one flume test, the way waves were generated affected long waves enough to increase estimated erosion volume by 10–15%."
+      },
+      {
+        "heading": "5. Conclusions and limitations",
+        "text": "The same modelling framework reproduced broad behaviour across analytical, lab and field tests, including widening of a sandy breach. It was less reliable for some mean currents, and the original formulation lacked some processes that transport sediment shoreward."
       }
     ]
   },
@@ -403,19 +411,23 @@
   },
   "10.1016/j.margeo.2010.10.001": {
     "scope": "abstract",
-    "source": "https://doi.org/10.1016/j.margeo.2010.10.001",
+    "source": "https://digitalcommons.usf.edu/msc_facpub/2523/",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Cliff retreat is episodic, and neighbouring sites may respond differently to similar waves. The study aims to estimate a probability of retreat rather than assign a single rate everywhere."
+        "heading": "Question addressed",
+        "text": "Cliff retreat tends to occur in discrete failures, and cliffs under similar offshore waves can respond very differently. Hapke and Plant ask whether observations of geology, cliff shape and wave exposure can identify which stretches are likely to retreat."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "A multiparameter Bayesian network relates forcing and coastal conditions to observed retreat along a study coast. Conditioning the network on known site characteristics yields different probabilities for contrasting settings."
+        "heading": "Method reported",
+        "text": "The Bayesian network combines cliff height and slope, a lithology-based proxy for material strength, and historical retreat rate. Estimated hours of wave impact represent the forcing. The approach predicts a probability distribution rather than specifying the timing of the next collapse."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The model illustrates how uncertain information can be combined to identify more vulnerable cliff segments. Dependence inferred from the data does not show that each variable causes failure, and the output is not the predicted date of the next collapse."
+        "heading": "Findings reported",
+        "text": "The authors report correct outcomes at 70–90% of modelled transects across two Southern California stretches. The model also picked out locations of high erosion, supporting use as a screening tool for regional hazard mapping."
+      },
+      {
+        "heading": "Limits of this guide",
+        "text": "The abstract reports performance for the investigated transects, not for untested regions or a specific future storm. It does not provide enough detail to compare calibration and validation performance or infer the accuracy of predictions in metres."
       }
     ]
   },
@@ -1108,20 +1120,24 @@
     ]
   },
   "10.2112/07-0958.1": {
-    "scope": "abstract",
-    "source": "https://doi.org/10.2112/07-0958.1",
+    "scope": "full-text",
+    "source": "https://bioone.org/journalArticle/Download?urlId=10.2112%2F07-0958.1",
     "sections": [
       {
-        "heading": "Research question",
-        "text": "Surfing depends on specific combinations of seabed shape and waves, yet those features may be missing from coastal-management assessments."
+        "heading": "Introduction and literature review",
+        "text": "The authors map surf science across artificial reefs, wave modelling, economics, tourism and coastal management. They report 162 references and note that many sit outside peer-reviewed journals, so the review distinguishes a growing evidence base from uniformly strong evidence."
       },
       {
-        "heading": "Approach reported in the abstract",
-        "text": "This review maps the evidence by theme, from artificial reefs and physical modelling to tourism and social studies. It explains how break type and surfer ability relate to height, peel angle, intensity and usable section length."
+        "heading": "Wave and surfer characteristics",
+        "text": "Four measures describe different aspects of rideability: breaking height, peel angle, breaking intensity and section length. One wave can change from a steep, fast section into a slower section; skill and manoeuvre categories help explain why a single quality score can miss that distinction."
       },
       {
-        "heading": "Findings and interpretation",
-        "text": "The review provides a vocabulary and examples, including measurements at Raglan, for representing surf breaks in management decisions. It does not derive one universal surf-quality threshold; the metrics describe different aspects of a ride."
+        "heading": "Break types and wave transformation",
+        "text": "The paper distinguishes point, beach, inlet-bar, reef and ledge breaks. Mount Maunganui illustrates how offshore bathymetry alters the waves reaching a break; at The Ledge in Raglan, rectified video and bathymetry show how conditions vary within a single ride."
+      },
+      {
+        "heading": "Discussion and management implications",
+        "text": "Assessing a development means examining the features that transform waves, not just the visible take-off zone. The authors identify gaps in managing conflicts, valuing breaks and monitoring reefs after construction. Their examples illustrate methods rather than supplying universal thresholds."
       }
     ]
   },
