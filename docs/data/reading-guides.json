@@ -237,27 +237,27 @@
   },
   "10.1016/j.coastaleng.2024.104460": {
     "scope": "full-text",
-    "source": "https://sapientia.ualg.pt/server/api/core/bitstreams/e605999d-05f9-4cf0-9224-759eccb528be/content",
+    "source": "https://rodin.uca.es/bitstream/handle/10498/32392/OA_2024_0343.pdf?isAllowed=y&sequence=1",
     "sections": [
       {
         "heading": "Introduction and site",
-        "text": "The authors build an operational storm-erosion warning system for Praia de Faro, distinguishing erosion impact from the more commonly forecast inundation hazard."
+        "text": "The study develops an early warning system for erosion on the urbanised sandy barrier of Praia de Faro. It estimates impacts on assets near a retreating scarp rather than using offshore wave height as an alert threshold by itself."
       },
       {
-        "heading": "Development methods",
-        "text": "Synthetic storm conditions drive SWAN and XBeach. An index based on scarp height and distance to buildings translates simulated erosion into impact classes; a Bayesian network learns the joint mapping."
+        "heading": "Development phase",
+        "text": "Synthetic storms span combinations of wave height, period, surge and duration. SWAN and XBeach transform them into erosion scenarios used to train a Bayesian network. The impact index links scarp height to its distance from buildings, converting modelled erosion into local warning classes."
       },
       {
-        "heading": "Validation and operation",
-        "text": "The surrogate is compared with process-model predictions, then linked to regional waves and tide forecasts in HIDRALERTA. It generates an hourly 72-hour prediction horizon, integrated around six-hour tide windows for colour-coded alerts."
+        "heading": "Operational phase",
+        "text": "Forecast inputs update the probabilities of impact classes from precomputed conditional tables. This avoids having to launch full wave and morphology runs each time a forecast arrives."
       },
       {
-        "heading": "Discussion",
-        "text": "Precomputing the process simulations makes each operational update take minutes instead of the hours estimated for rerunning the full model."
+        "heading": "Validation",
+        "text": "Across three major storms, the surrogate matched 65–75% of model-derived impact classes and most misses were one class away. Peak-storm cross-validation reached 63–72% with the three ocean input nodes. Reference simulations, not continuous field measurements, were the comparator."
       },
       {
-        "heading": "Limitations and conclusions",
-        "text": "Impact thresholds are site-specific, and simplified storm shapes and fixed prestorm topography matter, especially after preceding storms. A new beach would need locally adapted forcing, morphology and impact thresholds before operational use."
+        "heading": "Discussion and conclusions",
+        "text": "The workflow reduces a forecast update from hours to minutes in the tested setup. A pre-storm profile that has not recovered from a previous storm can change the impact. Local observations are needed to test the thresholds and support transfer to another beach."
       }
     ]
   },
@@ -759,27 +759,23 @@
   },
   "10.1029/2022jf006936": {
     "scope": "full-text",
-    "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JF006936",
+    "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022JF006936",
     "sections": [
       {
-        "heading": "Introduction",
-        "text": "The authors test whether a regional shoreline model can be constrained by satellite imagery when dense field surveys are unavailable."
+        "heading": "1. Introduction",
+        "text": "The study uses dense satellite-derived shoreline records to calibrate a model over roughly 1,760 km of California. It asks how far those observations can support forecasts with fine alongshore detail and how uncertainty varies by location."
       },
       {
-        "heading": "Methods",
-        "text": "CoSMoS-COAST combines longshore transport, wave-driven cross-shore change, sea-level-rise response and a residual long-term trend. The ensemble Kalman filter shares information among nearby transects within a littoral cell; process terms depend on local shoreline type."
+        "heading": "2. Model and observations",
+        "text": "CoSMoS-COAST combines wave-driven cross-shore and alongshore change with sea-level rise. A littoral-cell ensemble Kalman filter assimilates CoastSat shorelines and other surveys. The Ocean Beach GPS comparison shows why water-level corrections matter when interpreting image-derived shoreline positions."
       },
       {
-        "heading": "Results",
-        "text": "The model spans approximately 1,760 km of California. At Ocean Beach, satellite assimilation gave predictive accuracy comparable to assimilating long-term monthly surveys. Against 2015–2020 satellite observations across the region, mean RMSE was about 12 m."
+        "heading": "3. Hindcast and validation",
+        "text": "A withheld 2015–2020 interval evaluates model errors against satellite observations. The analysis separates modelled parameter uncertainty from errors inferred from validation. At Ocean Beach their relative importance varies by transect, so one spatially uniform interval would miss local differences."
       },
       {
-        "heading": "Discussion",
-        "text": "Retaining multiple mechanisms matters at statewide scale, but poorly known sediment sources and sinks and differences between coast types still limit predictions."
-      },
-      {
-        "heading": "Conclusions",
-        "text": "Under the model’s 1–3 m sea-level-rise scenarios, projections range from 24% to 75% of beaches lost by 2100. These are scenario-dependent estimates, not a measured loss rate or a local planning forecast."
+        "heading": "4. Projections and implications",
+        "text": "With calibrated parameters fixed, scenarios of 1–3 m of sea-level rise imply that about 24–75% of California beaches could lose their sandy beach by 2100. The estimate depends on the specified wave and sea-level forcing and on assumptions about management and the position of non-erodible boundaries."
       }
     ]
   },
@@ -959,27 +955,27 @@
   },
   "10.1038/s41597-024-02932-x": {
     "scope": "full-text",
-    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10799940/",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10799940/pdf/",
     "sections": [
       {
         "heading": "Background and summary",
-        "text": "The eight-member ensemble translates CMIP6 climate forcing into wave-climate variables for research and engineering comparison; it is a dataset descriptor rather than a local shoreline-impact assessment."
+        "text": "This data descriptor provides a common framework for assessing how differences among CMIP6 climate models propagate into the global wave climate. Because all members share the same wave model, their spread primarily samples atmospheric and sea-ice forcing choices, not wave-model structural uncertainty."
       },
       {
         "heading": "Methods",
-        "text": "Eight GCMs supply three-hourly winds and daily sea-ice concentration to WAVEWATCH III. One shared ST6 configuration and calibration are used for comparability, on a global grid and two polar grids."
+        "text": "Eight global climate models drive WAVEWATCH III with three-hourly winds and daily sea-ice concentration. An ST6 configuration and a common wind-input calibration are used across runs; three grids cover the global ocean, including the polar regions."
       },
       {
         "heading": "Data records",
-        "text": "Historical 1985–2014 and late-century 2071–2100 slices cover SSP1–2.6 and SSP5–8.5. Two members also run continuously over 1961–2100. Monthly NetCDF field outputs use a 0.5° grid, with wave spectra for selected points."
+        "text": "The archive includes historical and future output for significant wave height, mean period and direction, and wave energy flux. Coverage differs by member, so check the available time slices before assembling an ensemble or comparing scenarios."
       },
       {
         "heading": "Technical validation",
-        "text": "Wind speed and significant wave height were compared with satellite altimeters; wave period, direction and energy flux were assessed against ERA5H. The CMIP6 set improved on the earlier CMIP5 set in the stated comparison, though errors remained in some regions."
+        "text": "The authors compare wind and significant wave height against satellite altimeters for 1992–2014. ERA5H supplies a longer historical comparison and more wave variables. Biases vary geographically, with deficient height in the lee of some islands and continents."
       },
       {
-        "heading": "Usage",
-        "text": "The ensemble is a source of offshore boundary forcing and inter-model spread, not a replacement for nearshore transformation. Historical agreement does not imply the simulations reproduce the dates of individual storms."
+        "heading": "Usage notes",
+        "text": "The end-century maps contrast SSP1-2.6 and SSP5-8.5 with a historical baseline, weighting models equally without bias correction. Treat these as demonstrations. Site-level coastal studies need a defensible correction and nearshore transformation rather than directly reading off a global grid cell."
       }
     ]
   },
