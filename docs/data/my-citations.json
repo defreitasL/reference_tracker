@@ -587,6 +587,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.margeo.2013.11.003"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0025322713002351",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "Can an equilibrium shoreline model reproduce cross-shore beach change where a large tidal range and multiple sandbars complicate the definition of the shoreline? The study tests this question at Truc Vert in southwest France."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The authors use eight years of incident wave energy and monthly, alongshore-averaged beach surveys. They compare two behavioural models in which the shoreline responds to the difference between incident energy and the energy that would leave its current position unchanged."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "The equilibrium approach worked at this high-energy site when evaluated with a suitable shoreline proxy. The elevation corresponding to mean high water gave the best result among the proxies considered. The authors also suggest extending the equilibrium idea from one shoreline contour to the beach profile."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract does not establish how skill varies between model formulations, calibration windows or individual events. Treat mean high water as a result for the tested site, not a general rule for matching shoreline observations and models."
+        }
+      ]
     }
   },
   {
@@ -613,6 +635,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.geomorph.2020.107367"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0169555X20303408",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "An embayment can evolve differently when sediment is confined by headlands than when it occasionally passes around them. This paper investigates how the boundaries and the wave climate jointly affect equilibrium shape and the shoreline rotation signal."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The authors couple the LX-Shore shoreline model to a spectral wave model and run idealised embayments with different geometries, including different headland lengths. The experiments focus on the shoreline response driven by alongshore sediment transport."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Whether headland bypassing becomes possible changes both mean shoreline curvature and variability. The directional spread of waves also affects equilibrium planform and rotation, while the length of the embayment influences the timescale of rotation."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The simulations isolate mechanisms in idealised geometries; they do not prove that observed rotation at a specific beach is driven by bypassing rather than alongshore differences in cross-shore response. The abstract does not give enough detail to transfer a geometry or threshold to another site."
+        }
+      ]
     }
   },
   {
@@ -641,6 +685,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.geomorph.2021.107707"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://oskar-bordeaux.fr/handle/20.500.12278/187984",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "At energetic tidal beaches, the wet edge in a satellite image moves with both instantaneous water level and wave runup. The study investigates how to separate those shifts from actual shoreline change at Truc Vert without discarding most usable images."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The team compares satellite positions with a decade of repeated beach surveys and uses concurrent wave and water-level hindcasts. It tests wave runup, non-tidal water-level residuals and varying beach slopes, then uses a total-water-level threshold to screen observations."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Including runup and applying the new threshold doubled usable imagery and at least halved position errors relative to prior work at Truc Vert. Adding non-tidal residuals or a time- and elevation-varying slope did not improve the tested positions. The 1984–2019 record better reproduced field-based trends and interannual variability."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "These are local improvements against prior methods, not a GPS-level accuracy claim. The institutional abstract does not give enough detail to implement the threshold or reproduce error calculations. For other beaches the trade-off between image count and uncertainty needs validation."
+        }
+      ]
     }
   },
   {
