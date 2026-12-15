@@ -2990,24 +2990,24 @@
       "url": "https://api.crossref.org/works/10.1016/s0025-3227%2804%2900002-7"
     },
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://research-repository.uwa.edu.au/en/publications/the-southern-oscillation-index-wave-climate-and-beach-rotation/",
+      "scope": "full-text",
+      "source": "https://www.academia.edu/13820122/The_Southern_Oscillation_Index_wave_climate_and_beach_rotation",
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "Can shifts in the Southern Oscillation Index (SOI) help explain alternating erosion and accretion at opposite ends of two headland-bounded New South Wales beaches?"
+          "heading": "1. Introduction",
+          "text": "The authors ask whether beach rotation in southeast Australia follows changes in the Southern Oscillation Index (SOI), and whether alongshore redistribution alone can explain it."
         },
         {
-          "heading": "Approach reported",
-          "text": "The study combines Argus image analysis with wave and beach-width time series. It examines lags relative to shifts in the SOI and proposes a conceptual model involving both alongshore and cross-shore processes."
+          "heading": "2. Data and methods",
+          "text": "Monthly surveys at Narrabeen from 1976 to 2000 resolve longer swings in beach width. At nearby Palm Beach, daily ARGUS images selected near mean sea level capture the 1997–1999 El Niño to La Niña transition. Lagged correlations compare the shoreline records with SOI and offshore waves."
         },
         {
-          "heading": "Findings reported",
-          "text": "For these records El Niño coincided with northern accretion and southern erosion, producing clockwise rotation; La Niña reversed that pattern. Reported lags were about three months at the north and seventeen at the south. Waves most often arrived from the southeast in both phases, even though wave statistics and storm frequency changed."
+          "heading": "3. Results",
+          "text": "Narrabeen tended to rotate clockwise during El Niño and anticlockwise during La Niña. At the north and south ends, the strongest associations with SOI shifts occurred about 3 and 17 months later, respectively. Using a daily mean significant wave height above 2.5 m, the authors counted about five storm days per year during El Niño and ten during La Niña."
         },
         {
-          "heading": "Limits of this guide",
-          "text": "These lags and rotation directions describe the studied records, not a universal ENSO rule. The abstract does not quantify the separate transport contributions."
+          "heading": "4. Discussion and 5. Conclusions",
+          "text": "The Palm Beach sequence suggests that clustered storms can erode both ends unequally before more oblique waves redistribute sand. Opposite shifts in beach width do not isolate alongshore transport: local sheltering and cross-shore exchange also matter. The proposed process sequence and lag values are specific to these records, not universal ENSO predictors."
         }
       ]
     }
