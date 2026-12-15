@@ -3840,6 +3840,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.3389/fmars.2021.683535"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.683535/full",
+      "sections": [
+        {
+          "heading": "Introduction and site",
+          "text": "San Lorenzo Beach in Gijón provides a worked example of how uncertainty passes from climate projections into estimates of shoreline retreat. Cross-shore change dominates at this beach, which makes the case useful for illustrating the method without a strong rotation signal."
+        },
+        {
+          "heading": "Projection chain",
+          "text": "For 2081–2100 the authors combine two concentration pathways, six climate models, three sea-level-rise trajectories, two shoreline-response models and 1,000 synthetic wave and surge sequences per climate case. Bias correction and nearshore downscaling are applied before estimating 72,000 hourly shoreline series."
+        },
+        {
+          "heading": "Results and visualisation",
+          "text": "Retreat distributions become more distinctly multimodal toward 2100, with clusters associated with combinations of sea-level rise and emissions pathway. Some of the largest retreats arise from synthetic event sequences rather than the original chronology from a climate model. Sampling only the original chronologies can therefore truncate the tail."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Retain alternative model and climate assumptions and sample event sequencing when extreme outcomes matter for planning. A small climate-model contribution in this experiment is conditional on the design, bias correction and other sources sampled; the study illustrates uncertainty treatment rather than establishing a definitive local forecast."
+        }
+      ]
     }
   },
   {
@@ -3866,6 +3888,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.margeo.2013.08.002"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://coo.icm.csic.es/sites/default/files/documents/files/papers/Turkietal2013.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper develops an equilibrium model for rotation on small sandy pocket beaches, where an oblique wave climate can change the planform even when the beach as a whole does not move uniformly landward or seaward."
+        },
+        {
+          "heading": "Model formulation",
+          "text": "The model relates the rate of end-point adjustment to the gap between the instantaneous and equilibrium planform. Transformed wave conditions and beach characteristics control the response. The simplified derivation assumes an approximately linear shoreline and a largely preserved cross-shore profile for rotation."
+        },
+        {
+          "heading": "Barcelona applications and sensitivity",
+          "text": "The model is compared with video-derived shorelines at three Barcelona pocket beaches. In a sensitivity example, different starting positions yielded similar trajectories after about eight months. Three-day forcing averages remained close to the hourly result there, while averaging beyond a week smoothed out changes the model otherwise captured."
+        },
+        {
+          "heading": "Discussion and limits",
+          "text": "The assumptions suit the studied microtidal beaches better than long or macrotidal beaches with strongly varying alongshore wave heights. Treat the response time and forcing sensitivity as case results, not transferable constants."
+        }
+      ]
     }
   },
   {
@@ -3891,6 +3935,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.margeo.2012.10.007"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://coo.icm.csic.es/sites/default/files/documents/files/papers/Turkietal2013b.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Sites and observations",
+          "text": "Somorrostro, Nova Icaria and Bogatell are nearby artificial pocket beaches that share offshore forcing but differ in length or sediment size. Time-averaged video imagery provides a record of how shoreline position varies from one end to the other."
+        },
+        {
+          "heading": "Analysis",
+          "text": "Empirical orthogonal functions separate the dominant shoreline shapes. The authors compare rotation and cross-shore translation with incoming wave-energy flux direction and its cross-shore component, testing different averaging windows for antecedent forcing."
+        },
+        {
+          "heading": "Results",
+          "text": "The dominant mode is seasonal rotation; the second is faster cross-shore translation on roughly weekly scales. Rotation correlates most strongly with antecedent directional forcing averaged over 28, 34 and 40 days at Somorrostro, Nova Icaria and Bogatell respectively."
+        },
+        {
+          "heading": "Discussion and implications",
+          "text": "The calmer, shorter Barcelona beaches behave differently from higher-energy, longer Narrabeen, where migration dominates other analyses. Differences in wave exposure, beach length and grain size matter; the dominant mode and its best forcing window should be validated locally."
+        }
+      ]
     }
   },
   {
