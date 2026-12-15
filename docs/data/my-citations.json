@@ -1725,6 +1725,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1017/cft.2023.5"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C4AE6FA926600FC0BAADC009CDF14FDC/S2754720523000057a.pdf/shoreline-modelling-on-timescales-of-days-to-decades.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The useful model depends on the decision: forecasting erosion during one storm is not the same problem as planning for a shifting shoreline over decades. The review maps modelling approaches to the time and space scales of the changes they are intended to represent."
+        },
+        {
+          "heading": "Model classes",
+          "text": "The authors compare detailed process-based models, statistical and semi-empirical methods, and reduced-complexity approaches. Resolving more hydrodynamic and sediment processes can help with diagnosis but makes regional and long-duration ensembles harder to run. Data-driven methods depend on the relevance of the record used to fit them."
+        },
+        {
+          "heading": "Reduced-complexity shoreline models",
+          "text": "Equilibrium models provide a computationally efficient way to represent the aggregate response to waves. Adding a simple longshore balance can extend their spatial usefulness, but a successful cross-shore fit does not establish that the model captures sediment exchange across cell boundaries."
+        },
+        {
+          "heading": "Discussion and concluding remarks",
+          "text": "Long projections need credible future forcing and checks on processes that may be negligible on short windows, including geology, structures, sediment supply and headland bypassing. The review favours reduced complexity as a practical route, not one universal model. Select the processes and validation scale before choosing the model."
+        }
+      ]
     }
   },
   {
@@ -1752,6 +1774,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/2020gl090724"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2020GL090724",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "An equilibrium model calibrated during one wave regime may respond incorrectly when a different regime becomes typical. The study considers whether assimilation lets a model adapt its shoreline response rather than keeping one set of response coefficients throughout."
+        },
+        {
+          "heading": "Methods",
+          "text": "A dual state–parameter ensemble Kalman filter is coupled to ShoreFor. It uses incoming shoreline observations to update position and free parameters, including rates associated with erosion, accretion and the timescale of beach memory. Synthetic runs provide a controlled test before application to Gold Coast observations."
+        },
+        {
+          "heading": "Results",
+          "text": "In the reported eight-year Gold Coast comparison, the adaptive approach had RMSE of about 4.9 m versus 8.8 m for the stationary ShoreFor fit. That contrast shows improved performance in the tested setup with observation updates; it is not an independent estimate of skill for decades without new data."
+        },
+        {
+          "heading": "Discussion and implications",
+          "text": "An adaptive estimate can reflect genuine changes in response or compensate for other model errors. To use it for scenarios with no new shoreline observations, test separately whether parameter changes can be related to known forcing and whether improvement survives withholding the updates."
+        }
+      ]
     }
   },
   {
@@ -1778,6 +1822,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.geomorph.2023.108706"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0169555X23001265",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "An embayment may show mainly coherent advance and retreat in one period and mainly rotation in another. This study tests whether the relative prominence of these patterns is stable over the long Narrabeen–Collaroy monitoring record."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The analysis applies empirical orthogonal functions to rolling five-year windows in 43 years of shoreline observations. It compares dominant patterns with wave conditions and uses available topographic and bathymetric data to explore possible reasons for changes in dominance."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "The cross-shore coherent pattern accounted for up to 74% in some windows, while the longshore coherent pattern reached up to 62% in others. Wave intensity was mainly associated with the former and direction with the latter, although the relationships varied. The authors suggest major storms can help trigger shifts."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The percentages describe variability in different windows and are not additive or direct estimates of sediment transport. The abstract does not establish a general storm threshold or show that the same mode changes occur at other embayments."
+        }
+      ]
     }
   },
   {
