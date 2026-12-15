@@ -4460,6 +4460,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/esp.70115"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/esp.70115",
+      "sections": [
+        {
+          "heading": "Introduction · Rotation at statewide scale",
+          "text": "The authors ask whether beach rotation is detectable beyond intensively monitored sites, and whether opposite seasonal movements at the ends of small beaches reflect the same process everywhere."
+        },
+        {
+          "heading": "Methods · Satellite shorelines and wave forcing",
+          "text": "CoastSat shoreline records are separated into seasonal and longer-term components using STL. Clustering groups transects by seasonal behavior; wave-derived transport indicators then help interpret neighboring transects whose cycles oppose one another."
+        },
+        {
+          "heading": "Results · Rotating beaches",
+          "text": "The screen detected 23 rotating pocket beaches, 0.5–3.2 km long. At Salt Creek, the north end narrows in winter–spring as the south end widens, then the pattern reverses. Detection does not establish how many shorter beaches rotate."
+        },
+        {
+          "heading": "Discussion · North versus south",
+          "text": "Southern California examples show strongly seasonal wave directions and modeled reversals of alongshore transport. The northern cases illustrate why opposite shoreline movement alone does not establish sediment exchange: uneven cross-shore response can also matter."
+        },
+        {
+          "heading": "Limits and use",
+          "text": "The transport estimates are indicative: seasonal alongshore fluxes were balanced over a typical year, and the cross-shore mobility indicator used a common settling velocity rather than beach-specific grain-size observations."
+        }
+      ]
     }
   },
   {
@@ -4487,6 +4513,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.geomorph.2018.11.014"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://researchportal.plymouth.ac.uk/files/39203855/Wiggins_et_al_2018.pdf#page=1",
+      "sections": [
+        {
+          "heading": "1–2 · Question and setting",
+          "text": "Start Bay in South Devon is a gravel embayment made up of several headland-separated cells. The study distinguishes rotation within those cells from redistribution across the entire bay under opposing southerly and easterly waves."
+        },
+        {
+          "heading": "3 · Survey and forcing methods",
+          "text": "Subaerial and subtidal surveys are combined into elevation-change maps with propagated volume uncertainty. Longer profile records are compared with a directional wave-power balance and seasonal atmospheric indices."
+        },
+        {
+          "heading": "4 · Sediment budgets",
+          "text": "Southerly conditions in 2013–16 drove strong northward redistribution. The net full-bay change of −48,600 m³ was smaller than its ±91,300 m³ uncertainty. The subsequent easterly interval reversed rotation in several cells without comparable evidence of broad return transport."
+        },
+        {
+          "heading": "5 · Mechanisms and climate",
+          "text": "Winter easterly power correlates negatively with NAO (r = −0.73), while southerly power correlates positively with WEPA (r = 0.81). These relationships explain local directional variability; they are not a validated seasonal shoreline forecast."
+        },
+        {
+          "heading": "6 · Conclusions",
+          "text": "Persistent or intense forcing may move gravel past headlands. A reversal in wave direction does not necessarily restore the previous beach shape: storm sequence, sediment distribution and bypassing all matter."
+        }
+      ]
     }
   },
   {
@@ -4511,6 +4563,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1073/pnas.1311790110"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3845170/",
+      "sections": [
+        {
+          "heading": "Introduction · Design of proposal moves",
+          "text": "The authors compare symmetric one-dimensional Metropolis–Hastings proposals. Their two-peaked Bactrian kernel downweights tiny moves around the current state, aiming to reduce autocorrelation rather than maximize acceptance."
+        },
+        {
+          "heading": "Results · Efficiency across targets",
+          "text": "For a standard normal target, optimally tuned Gaussian, uniform and Bactrian proposals yielded mean-estimation efficiencies of about 0.23, 0.28 and 0.38, respectively, in the main comparison. Other targets included bounded, skewed and multimodal cases."
+        },
+        {
+          "heading": "Application · Molecular-clock dating",
+          "text": "The authors also embed the proposals in a Bayesian dating analysis. They tune scales during burn-in with different acceptance targets by kernel family, then compare how efficiently the resulting chains explore posterior quantities."
+        },
+        {
+          "heading": "Discussion · Transfer and limitations",
+          "text": "Efficiency depends on both shape and scale. The paper separates early approach to stationarity from precision once the chain is mixing. Gains in the tested one-dimensional updates do not establish the same improvements for arbitrary joint proposals or posterior geometries."
+        },
+        {
+          "heading": "Materials and methods · Comparison metric",
+          "text": "Mixing is evaluated using the asymptotic variance of estimates, with discretized transition matrices allowing comparisons across scales. This is distinct from simply measuring accepted jumps or counting draws."
+        }
+      ]
     }
   },
   {
