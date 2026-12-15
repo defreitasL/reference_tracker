@@ -3170,6 +3170,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.csr.2004.12.007"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.researchgate.net/publication/222045805_Predictive_uncertainty_of_a_nearshore_bed_evolution_model",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "How much uncertainty in nearshore bed forecasts comes from uncertain calibration parameters, and does it vary across the profile and through storms?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The study applies GLUE to the Unibest-TC cross-shore model at Egmond aan Zee. It samples feasible parameter sets, scores their simulations and finds many acceptable combinations, partly because parameters compensate for each other or have weak effects."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "After 33 days the reported 95% parameter-induced prediction interval was widest near bar crests (about 0.5–1 m) and nearly zero in troughs and offshore. It widened during storms; lack of coverage in some areas points to errors not captured by parameter spread."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract does not give the full calibration setup. These are parameter-induced intervals, not a 95% guarantee for observations or a full accounting of structural and measurement error."
+        }
+      ]
     }
   },
   {
@@ -3217,6 +3239,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1213/ane.0000000000002864"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.researchgate.net/profile/Patrick-Schober/publication/323388613_Correlation_Coefficients_Appropriate_Use_and_Interpretation/links/5b86a86a299bf1d5a730be1c/Correlation-Coefficients-Appropriate-Use-and-Interpretation.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Pearson correlation",
+          "text": "Pearson’s r measures the direction and strength of a linear association. A near-zero value can coexist with a strong curved relationship; a single outlier can also change the estimate substantially. The scatterplots explain why the coefficient alone is not enough."
+        },
+        {
+          "heading": "Spearman rank correlation",
+          "text": "Computing correlation on ranks measures whether the variables tend to increase or decrease together in a monotonic pattern, without requiring the relationship to be linear. This is often more suitable for ordinal data or when ordinary Pearson assumptions are doubtful."
+        },
+        {
+          "heading": "Inference and interpretation",
+          "text": "Report the sample coefficient with a confidence interval when making population inferences. A significance test does not measure practical strength, and broad labels such as low or high should depend on context and measurement quality."
+        },
+        {
+          "heading": "Common pitfalls",
+          "text": "Association is not causation or agreement. Two measurements can be highly correlated but consistently differ by an offset or scale factor; choosing a method therefore starts with the scientific question."
+        }
+      ]
     }
   },
   {
@@ -3241,6 +3285,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/2009wr008933"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2009WR008933#page=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Ordinary least squares assumes independent Gaussian residuals with constant variance. A poor error model can distort both the inferred rainfall–runoff parameters and the predictive intervals."
+        },
+        {
+          "heading": "Likelihood and Bayesian inference",
+          "text": "The authors jointly estimate process and residual parameters. The likelihood allows prediction-dependent variance, serial dependence and innovations with flexible tails and asymmetry; a multiplicative bias term is considered where peaks are systematically underpredicted."
+        },
+        {
+          "heading": "Humid and semiarid examples",
+          "text": "For the humid basin, a first-order correlated, heteroscedastic model with Laplace innovations gives tighter prediction bands and parameter estimates less sensitive to the calibration period. In the semiarid basin, bias adjustment addresses some large peak errors and an asymmetric distribution improves uncertainty estimates near zero flow."
+        },
+        {
+          "heading": "Discussion and transfer",
+          "text": "Check residual autocorrelation, dependence of spread on predicted values, and distribution tails before trusting nominal intervals. The approach models the combined residual; it does not identify separate contributions from measurements, forcing and model structure."
+        }
+      ]
     }
   },
   {
