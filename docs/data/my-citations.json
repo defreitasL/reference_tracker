@@ -2241,6 +2241,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2016.05.009"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://portal.research.lu.se/en/publications/simulating-cross-shore-material-exchange-at-decadal-scale-theory-/",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "How can a regional coastal-evolution model account for redistribution of sand between the dune, beach and offshore bar over decades without resolving every individual wave?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The cross-shore model links dune erosion and overwash, wind-blown transport and bar–berm exchange through conservation of sediment volume. It tracks features such as the dune foot, berm crest and shoreline, together with the volume of the nearshore bar. The component equations combine physical reasoning and empirical relationships."
+        },
+        {
+          "heading": "Demonstration reported",
+          "text": "The authors describe testing individual transport relationships against laboratory and field data. They illustrate the coupled response in a groin compartment based on Westhampton Beach, where groin shortening was considered to release sand to eroding beaches farther downdrift."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The university-hosted abstract does not report fit metrics or equations. Its groin example is not the same as the companion study’s tests at three field sites."
+        }
+      ]
     }
   },
   {
@@ -2271,6 +2293,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.3389/fmars.2016.00049"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2016.00049/full",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper asks when sea-level-driven retreat predicted by the Bruun rule could be distinguished from other beach changes. It assumes the rule for the experiment rather than treating the results as evidence that the rule is correct."
+        },
+        {
+          "heading": "Shoreline model and uncertainty",
+          "text": "A sediment-balance model combines the Bruun retreat term, which depends on sea-level rise and shoreface slope, with other cross-shore and alongshore contributions. The authors assign ranges to those processes and propagate them with probabilistic sea-level scenarios for idealised sandy coasts."
+        },
+        {
+          "heading": "Results",
+          "text": "In the modelled cases, a distinguishable Bruun signal can emerge by about mid-century on gently sloping beaches without groins under RCP4.5, 6.0 and 8.5. This is a conditional detection result, not a calendar date at which a particular beach starts eroding."
+        },
+        {
+          "heading": "Discussion and conclusion",
+          "text": "The best field tests would minimise competing signals: gently sloping, relatively undisturbed shores with low gradients in longshore drift and limited storm influence. Local sediment budgets and better observations are needed before converting the experiment into a site projection."
+        }
+      ]
     }
   },
   {
@@ -2304,6 +2348,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1038/s41598-018-37017-4"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328552/pdf/#page=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Even if local sea-level rise were known precisely, shoreline retreat estimates could disagree because models translate that rise into beach change differently. The study puts that uncertainty alongside sea-level projections, vertical land motion and background shoreline change."
+        },
+        {
+          "heading": "Projection and sensitivity methods",
+          "text": "For four contrasting relatively undisturbed beaches in southwestern France, the authors combine observed shoreline and beach-profile information with uncertain future drivers. They compare the Bruun rule with a probabilistic coastline recession model based on storm erosion and recovery, then partition the variance of projected shoreline position."
+        },
+        {
+          "heading": "Results",
+          "text": "Choice of coastal-impact model accounts for about 20–40% of the projected shoreline variance by 2100 and beyond in the study cases. This is a fraction of forecast variance, not a percentage of retreat. For site-specific curves use the corrected Figure 4 in the published author correction (DOI 10.1038/s41598-019-41667-3)."
+        },
+        {
+          "heading": "Discussion and implications",
+          "text": "The variance fractions are conditional on the sites, inputs and model alternatives tested. Unrepresented processes can push future positions outside the modelled ranges. Both sustained shoreline observations and better response models could reduce this uncertainty."
+        }
+      ]
     }
   },
   {
