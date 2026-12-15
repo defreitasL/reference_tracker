@@ -1435,6 +1435,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1111/j.1467-9868.2007.00587.x"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jrssb.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A probabilistic forecast needs to give realistic probabilities and still provide useful precision. Calibration concerns agreement between forecast probabilities and observed outcomes; sharpness measures concentration of the issued distributions, irrespective of how those outcomes turned out."
+        },
+        {
+          "heading": "Calibration and diagnostics",
+          "text": "The paper distinguishes probabilistic, marginal and exceedance calibration. Probability integral transform histograms check how observations fall within their predictive distributions, while marginal comparisons check aggregate distributions. A uniform-looking histogram alone does not establish conditional calibration or rule out compensating errors."
+        },
+        {
+          "heading": "Forecast comparison",
+          "text": "The authors combine diagnostic displays with proper scoring rules and illustrate the approach with wind-speed forecasts. The guiding principle is to seek the most informative distributions among forecasts that have credible calibration, rather than rewarding narrow intervals on their own."
+        },
+        {
+          "heading": "Practical takeaway",
+          "text": "For shoreline ensembles, compare interval coverage and width on withheld observations and inspect whether skill changes across regimes. Nominally correct coverage pooled across the record can conceal intervals that are too narrow during storms and wider than necessary in calm periods."
+        }
+      ]
     }
   },
   {
@@ -1458,6 +1480,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1198/016214506000001437"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A probabilistic score evaluates the forecast distribution against an observed outcome. A proper rule makes it optimal in expectation to issue the distribution one actually believes; a strictly proper rule makes that optimum unique within the stated class."
+        },
+        {
+          "heading": "Theory and examples",
+          "text": "The paper relates proper scores to entropy and divergence and works through scores for several types of predictions. For continuous univariate outcomes, CRPS compares the forecast cumulative distribution with the step at the observation and generalises absolute error for a point forecast."
+        },
+        {
+          "heading": "Multivariate and interval forecasts",
+          "text": "The energy score extends the distributional evaluation to multivariate outcomes. The interval score rewards a narrower interval while penalising misses, with the penalty determined by the nominal level. This prevents a method from gaining credit for coverage simply by issuing very wide intervals."
+        },
+        {
+          "heading": "Practical takeaway",
+          "text": "Match the score to the prediction you need: shoreline position at one transect, an interval, or a spatial field. A proper score is useful for ranking predictive distributions across cases; it does not by itself reveal where bias, underdispersion or poor spatial dependence caused a low score."
+        }
+      ]
     }
   },
   {
@@ -1483,6 +1527,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.jhydrol.2009.08.003"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0022169409004843",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "The paper investigates why calibrating a model to minimise mean squared error, or maximise its Nash–Sutcliffe normalisation, can still give an unsatisfactory match to important aspects of observed dynamics."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The authors decompose the squared-error criterion and illustrate its behaviour by calibrating a conceptual daily rainfall–runoff model across Austrian basins. The decomposition distinguishes agreement in timing or co-variation, differences in variability and mean bias."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "The components can interact, allowing a better overall score to hide a weakness in one component. The paper motivates a criterion that treats correlation, relative variability and mean bias as distinct dimensions of fit, rather than assuming a single squared-error optimum balances them automatically."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract does not establish the size of the improvement for individual basins or transfer the result to coastal models. For shoreline calibration, inspecting components separately can show whether a good headline score reflects a correct mean, a realistic range or the timing of excursions."
+        }
+      ]
     }
   },
   {
