@@ -3549,6 +3549,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/2010jc006382"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2010JC006382",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A sandbar may migrate offshore or landward while also developing alongshore features such as crescents and rip channels. The paper asks whether models can predict both tendencies and how the two interact over several storms."
+        },
+        {
+          "heading": "Model formulation",
+          "text": "A reduced transport model treats the sandbar as a roughly form-preserving feature. It evolves both the alongshore-mean cross-shore position and the amplitude of alongshore structure, allowing that structure to modify the magnitude of migration and the equilibrium bar position."
+        },
+        {
+          "heading": "Observations and model tests",
+          "text": "The study tests variants on 566 days of data spanning onshore and offshore movement. The version that allowed both effects of alongshore structure had the highest skill among the four compared. Observed and modelled time series showed significant coherence for periods longer than nine days."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The useful distinction is between predicting overall bar position and predicting its alongshore variability. The reduced representation supports multi-storm forecasting at the study site, not reconstruction of individual rip channels or universal validity of the fitted coefficients."
+        }
+      ]
     }
   },
   {
@@ -3577,6 +3599,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/2014jf003106"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JF003106",
+      "sections": [
+        {
+          "heading": "Introduction and data",
+          "text": "The study uses twelve shoreline records of at least five years, with co-located wave information, to test the transferability of wave-driven equilibrium modelling without a long local calibration record at every beach."
+        },
+        {
+          "heading": "ShoreFor formulation",
+          "text": "The model compares the present dimensionless fall velocity with a weighted antecedent value to determine whether waves favour erosion or accretion. It links the strength of the response and the memory timescale empirically to properties of the wave–sediment setting."
+        },
+        {
+          "heading": "Skill across sites",
+          "text": "The model reproduces seasonal variability well on the five exposed sites highlighted by the authors, with a Brier skill score of at least 0.80. Skill on semiembayed shores depends more on transect and period, where longshore transport gradients can complicate a cross-shore-only interpretation."
+        },
+        {
+          "heading": "Discussion and practical use",
+          "text": "Use the generalised coefficients as a starting point where local data are scarce, not as evidence that all sites share the same response. Check whether rotation, sediment sources or alongshore gradients matter before attributing observed movement to the equilibrium response alone."
+        }
+      ]
     }
   },
   {
@@ -3600,6 +3644,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1007/s11222-006-8769-1"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://sites.stat.columbia.edu/gelman/stuff_for_blog/cajo.pdf#page=1",
+      "sections": [
+        {
+          "heading": "From optimisation to sampling",
+          "text": "Differential evolution ordinarily seeks an optimum. Here a population of Markov chains uses differences between its members to construct proposals, with a Metropolis acceptance step so the goal is to sample a target distribution rather than maximise it."
+        },
+        {
+          "heading": "Proposal and scaling",
+          "text": "For one chain, add a scaled difference between two other chains and a small random perturbation. The difference vectors adapt the direction and spread of jumps to the target’s covariance. The suggested Gaussian-target starting scale is 2.38/√(2d), where d is the dimension being updated."
+        },
+        {
+          "heading": "Numerical and Bayesian examples",
+          "text": "Tests include Gaussian, heavy-tailed and bimodal targets, plus Bayesian hierarchical examples. The default steps struggled to cross separated modes in a mixture test; occasional larger jumps helped. Updating smaller blocks improved convergence in a difficult example."
+        },
+        {
+          "heading": "Practical interpretation",
+          "text": "Population proposals reduce the need to supply a covariance matrix upfront, but neither a default scale nor an acceptable mean acceptance rate guarantees exploration. Inspect convergence and mode coverage, and distinguish this original population method from later archive-based variants."
+        }
+      ]
     }
   },
   {
