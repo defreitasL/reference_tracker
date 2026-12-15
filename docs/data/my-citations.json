@@ -3363,6 +3363,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.2112/1551-5036%282004%29020%5B0523%3Adspibo%5D2.0.co%3B2"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.academia.edu/94884572/Decadal_Scale_Patterns_in_Beach_Oscillation_and_Rotation_Narrabeen_Beach_Australia_Time_Series_PCA_and_Wavelet_Analysis",
+      "sections": [
+        {
+          "heading": "Study site and observations",
+          "text": "The authors analyse 26 years of monthly beach profiles along the 3.6 km Narrabeen embayment. They distinguish changes in overall beach width from changes in orientation that may be missed if only one transect is observed."
+        },
+        {
+          "heading": "Time-series, PCA and wavelet methods",
+          "text": "They compare beach-width records alongshore, use principal components to separate a common signal from an end-to-end contrast, and use wavelets on width and rotation indices to show when different timescales matter."
+        },
+        {
+          "heading": "Results",
+          "text": "The northern and southern residual widths tend to vary in opposite directions, with the centre acting as an approximate pivot. The rotation component explains 58% of the variance remaining after removal of the first component, not 58% of the original variance. Width variability often has power at about 1–5 years, while rotation has stronger episodes at about 5–10 years."
+        },
+        {
+          "heading": "Conclusions and limitations",
+          "text": "The strength and period of both signals change through time. Some long-period episodes coincide but shorter-scale signals differ. The analysis distinguishes patterns of movement; it does not establish a single periodic driver or directly measure sediment flux."
+        }
+      ]
     }
   },
   {
@@ -3435,6 +3457,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2024.104685"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0378383924002333",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "Can an autoregressive neural network predict shoreline position on daily to yearly timescales without encoding a specific equilibrium shoreline equation?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The model was tested on about ten years of daily positions at Narrabeen and Tairua. At each step it feeds back the previous predicted position, so its forecast can depend on the shoreline state as well as incoming forcing."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Mean test RMSE was 4.64 m at Tairua and 5.73 m at Narrabeen over roughly two-year test periods. The corresponding NMSEs were 0.78 and 0.46. Feedback mattered for stable multistep forecasts. Learned responses resembled equilibrium behaviour, particularly at Tairua."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract and highlights support the comparison at these two sites, not transfer to unseen coasts. Read the full methods before adopting the error normalisation or selecting a training record; added observational noise reduced skill."
+        }
+      ]
     }
   },
   {
@@ -3459,6 +3503,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1137/15m1048070"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://users.iems.northwestern.edu/~staum/ShapleyEffects.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "With dependent model inputs, familiar Sobol indices do not automatically provide a clean allocation of all output variance. Shapley effects adapt a cooperative-game allocation to answer how much variability can be attributed to each input under the specified joint distribution."
+        },
+        {
+          "heading": "Theory",
+          "text": "The value of an input subset is the variance explained by conditioning on that subset. Averaging the added explained variance for each input across orders yields nonnegative effects that sum to the total variance, or one after normalisation."
+        },
+        {
+          "heading": "Computation and examples",
+          "text": "The paper develops Monte Carlo estimation for the nested conditional expectations and compares ways of allocating computational effort. Conditional samples must preserve the dependence structure. Approximation by sampling orderings avoids enumerating all permutations for larger groups."
+        },
+        {
+          "heading": "Interpretation",
+          "text": "A share can reflect both a direct model response and information an input provides about other inputs. These are global attribution measures conditional on the chosen distribution, not evidence that an intervention on the highest-ranked input would cause the largest change."
+        }
+      ]
     }
   },
   {
