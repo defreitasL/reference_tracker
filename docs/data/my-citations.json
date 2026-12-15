@@ -637,24 +637,28 @@
       "url": "https://api.crossref.org/works/10.1016/j.geomorph.2020.107367"
     },
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0169555X20303408",
+      "scope": "full-text",
+      "source": "https://hal.science/hal-02982620v1/document",
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "An embayment can evolve differently when sediment is confined by headlands than when it occasionally passes around them. This paper investigates how the boundaries and the wave climate jointly affect equilibrium shape and the shoreline rotation signal."
+          "heading": "1. Introduction",
+          "text": "The paper asks how headlands and wave climate control the average shape of an embayed beach and the way its shoreline rotates."
         },
         {
-          "heading": "Method reported",
-          "text": "The authors couple the LX-Shore shoreline model to a spectral wave model and run idealised embayments with different geometries, including different headland lengths. The experiments focus on the shoreline response driven by alongshore sediment transport."
+          "heading": "2. Method",
+          "text": "LX-Shore and SWAN simulate idealised bays driven by a 20-year Sydney wave hindcast, with 18 years analysed after spin-up. A closed sediment budget and disabled cross-shore transport isolate redistribution by alongshore transport. The authors use EOF analysis to distinguish rotation from changes in curvature."
         },
         {
-          "heading": "Findings reported",
-          "text": "Whether headland bypassing becomes possible changes both mean shoreline curvature and variability. The directional spread of waves also affects equilibrium planform and rotation, while the length of the embayment influences the timescale of rotation."
+          "heading": "3. Results",
+          "text": "In the baseline bay, simulated bypassing dropped from 23.7% of timesteps at 100 m headlands to 0.2% at 150 m, then ceased for longer headlands. In two no-bypass cases, rotation explained over 95% of shoreline variability; the short-headland case also changed curvature. Narrower directional spreading sharpened wave-shadow gradients. A 500 m bay rotated on shorter timescales than a 1,000 m bay."
         },
         {
-          "heading": "Limits of this guide",
-          "text": "The simulations isolate mechanisms in idealised geometries; they do not prove that observed rotation at a specific beach is driven by bypassing rather than alongshore differences in cross-shore response. The abstract does not give enough detail to transfer a geometry or threshold to another site."
+          "heading": "4. Discussion",
+          "text": "Identical offshore wave directions can produce different local responses if sheltering or directional spreading changes. The model omits cross-shore exchange and diffraction, and its periodic boundary recirculates bypassed sand."
+        },
+        {
+          "heading": "5. Conclusions",
+          "text": "Diagnose bypass potential before assuming a fixed pivot or a symmetric rotation mode. The simulated 150 m transition is specific to the experiment, not a threshold to transfer to field sites."
         }
       ]
     }
