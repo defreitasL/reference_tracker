@@ -2394,6 +2394,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.margeo.2012.09.010"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://storre.stir.ac.uk/retrieve/bdd85d25-a8e4-4436-87a2-fe5ed0d44a40/Loureiro_etal_2012b_PostPrintAuthorVersion.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Introduction and study sites",
+          "text": "Six mesotidal embayments in southwestern Portugal provide a comparison of beaches with different wave exposure, headland enclosure and rock constraints. The question is whether these boundaries shape beach variability as well as confining its extent."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors apply empirical orthogonal functions (EOFs) to morphological observations and compare each mode’s temporal amplitude with wave and tidal forcing, including lagged correlations. The approach separates spatial patterns without prescribing a rotation signal in advance."
+        },
+        {
+          "heading": "Results",
+          "text": "The dominant mode largely describes a cross-shore response. The second mode frequently shows alongshore contrasts consistent with rotation, but plausible mechanisms include local circulation as well as changes in incident direction. The leading mode correlates strongly with the wave-power measure that incorporates tidal variability."
+        },
+        {
+          "heading": "Discussion and conclusions",
+          "text": "Headlands can constrain longshore transport and circulation; shallow rock can limit the amount of sand available for the profile to rearrange. Different timing in the EOF modes supports a distinction between the responses, but opposite movement at the ends of a bay is not by itself proof of longshore sand redistribution."
+        }
+      ]
     }
   },
   {
@@ -2576,6 +2598,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1175/jtech-d-11-00008.1"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://e-archivo.uc3m.es/bitstreams/a93b23fa-352a-4aca-a85c-07e981633a74/download#page=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A correction calibrated across all wave directions can hide biases that matter for engineering: a hindcast may overestimate significant wave height in one sector but underestimate it in another."
+        },
+        {
+          "heading": "Nonlinear regression model",
+          "text": "The method fits a nonlinear correction to wave height, using cubic splines to vary its parameters smoothly with mean wave direction. It compares modelled and instrumental quantiles on a Gumbel scale so the upper tail is represented in fitting, and propagates regression uncertainty."
+        },
+        {
+          "heading": "Spanish case studies",
+          "text": "Buoy and satellite observations are used to assess the correction, with Cabo de Gata and Estaca de Bares as worked examples. Calibrated empirical distributions and several diagnostics are closer to observations, with improvement depending on the site and metric."
+        },
+        {
+          "heading": "Uncertainty in direction and conclusions",
+          "text": "Tests at those sites compare using observed versus reanalysis directions, with further directional perturbation experiments for Estaca de Bares. Height calibration is generally robust in these examples, but it does not restore all the short-term variability smoothed out by the numerical reanalysis. It corrects wave height conditional on direction, not the underlying directional distribution."
+        }
+      ]
     }
   },
   {
@@ -2662,6 +2706,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.csr.2016.03.007"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://researchers.mq.edu.au/en/publications/impacts-of-enhanced-central-pacific-enso-on-wave-climate-and-head/",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "Do central-Pacific and eastern-Pacific forms of ENSO create different nearshore wave climates and beach responses along southeastern Australia?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The study compares directional wave power for the two ENSO flavours and uses modelling for a headland-bay beach to connect wave forcing to erosion, recovery and the shoreline planform."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Trade-wind waves help explain the contrasting nearshore response. Energetic extratropical waves can mask their signal offshore and are more strongly refracted near shore. For the modelled bay, central-Pacific conditions led to greater erosion potential and slower post-storm recovery than eastern-Pacific conditions across an ENSO cycle."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract supports accounting for wave direction and local bay geometry rather than assigning a fixed rotation direction from the ENSO phase. It does not establish a transferable erosion rate or show that every bay responds the same way."
+        }
+      ]
     }
   },
   {
