@@ -687,24 +687,24 @@
       "url": "https://api.crossref.org/works/10.1016/j.geomorph.2021.107707"
     },
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://oskar-bordeaux.fr/handle/20.500.12278/187984",
+      "scope": "full-text",
+      "source": "https://pure.plymouth.ac.uk/ws/portalfiles/portal/38951678/20210312_CoastSat-TrucVert-REVISED-SUBMITTED.pdf#page=1",
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "At energetic tidal beaches, the wet edge in a satellite image moves with both instantaneous water level and wave runup. The study investigates how to separate those shifts from actual shoreline change at Truc Vert without discarding most usable images."
+          "heading": "1–2 · Problem and field setting",
+          "text": "At high-energy Truc Vert, a satellite sand–water boundary does not automatically represent a fixed-elevation shoreline. About a decade of repeated beach surveys provides a benchmark for testing corrections in a coast with a large tidal range."
         },
         {
-          "heading": "Method reported",
-          "text": "The team compares satellite positions with a decade of repeated beach surveys and uses concurrent wave and water-level hindcasts. It tests wave runup, non-tidal water-level residuals and varying beach slopes, then uses a total-water-level threshold to screen observations."
+          "heading": "3 · Waterline detection and correction",
+          "text": "The study retains the CoastSat detector and compares ways of converting the image waterline to a shoreline proxy. Tests isolate tide, non-tidal residuals, wave runup and slope assumptions, and vary which images are kept based on water level."
         },
         {
-          "heading": "Findings reported",
-          "text": "Including runup and applying the new threshold doubled usable imagery and at least halved position errors relative to prior work at Truc Vert. Adding non-tidal residuals or a time- and elevation-varying slope did not improve the tested positions. The 1984–2019 record better reproduced field-based trends and interannual variability."
+          "heading": "4 · Error and shoreline variability",
+          "text": "Accounting for runup and screening by total water level admitted roughly twice as many useful images and at least halved the shoreline error compared with prior local work. For 2009–2019 the surveyed trend was +0.50 m/yr versus +0.57 m/yr with the tide, residual and runup correction."
         },
         {
-          "heading": "Limits of this guide",
-          "text": "These are local improvements against prior methods, not a GPS-level accuracy claim. The institutional abstract does not give enough detail to implement the threshold or reproduce error calculations. For other beaches the trade-off between image count and uncertainty needs validation."
+          "heading": "5 · Discussion and conclusions",
+          "text": "Wet sand left by runup may explain why runup improves detection, though that mechanism was not directly validated. Local surge and varying slopes added little in this dataset. The water-level cutoff needs recalibration elsewhere, and multi-decadal trends need not persist to 2100."
         }
       ]
     }
@@ -783,24 +783,24 @@
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104761"
     },
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://ndlsearch.ndl.go.jp/books/R000000025-I012210007256980",
+      "scope": "full-text",
+      "source": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/9e3191f4-7bee-4efa-b184-cd9ccbbc6975/content",
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "At Hasaki, Japan, the authors test whether the fitted parameters of an equilibrium shoreline model vary with wave conditions and whether representing that variation improves predictions, especially for larger excursions."
+          "heading": "1–2 · Question and Hasaki observations",
+          "text": "Can one set of response coefficients capture ordinary and extreme shoreline changes? The authors pair long-running surveyed beach profiles at Hasaki, Japan, with a JRA-55 wave hindcast to examine where that assumption breaks down."
         },
         {
-          "heading": "Method reported",
-          "text": "The study uses daily-to-weekly shoreline measurements over 1991–2015. The authors fit parameters in monthly segments of a 20-year calibration period and carry the relationships into continuous simulations, including a separate five-year validation. They compare significant wave height, dimensionless fall velocity and wave energy as forcing variables."
+          "heading": "3 · Model design",
+          "text": "Short-window fits examine how erosion and accretion efficiencies vary. In the revised ShoreFor formulation, erosion efficiency stays fixed, whereas accretion efficiency varies linearly with significant wave height. The tests also compare height, fall velocity and wave power as model forcing."
         },
         {
-          "heading": "Findings reported",
-          "text": "Significant wave height was the most stable forcing in this case. Accretion efficiency varied substantially, with a weak positive relationship with significant height. Allowing parameters to vary increased the reported calibration correlation from 0.36 to 0.61 and better represented large erosion and accretion excursions."
+          "heading": "4 · Calibration and independent validation",
+          "text": "The authors report a calibration correlation increase from 0.36 to 0.61, with smaller gains in validation. In validation, the best nonstationary height-driven version had correlation 0.42 and RMSE 8.34 m; the stationary fall-velocity version also had correlation 0.42 and lower RMSE, 7.26 m."
         },
         {
-          "heading": "Limits of this guide",
-          "text": "The quoted increase is for calibration and should not be read as a validation gain of the same magnitude. The public abstract does not establish that the fitted relationship transfers to beaches with different sediment, wave climate or shoreline monitoring."
+          "heading": "5–6 · Interpretation and conclusion",
+          "text": "Allowing accretion efficiency to vary helped reproduce some extreme shoreline excursions. It did not consistently improve aggregate validation metrics. The weak empirical coefficient–wave relationship is site-specific and does not by itself identify a new sediment-transport mechanism."
         }
       ]
     }
