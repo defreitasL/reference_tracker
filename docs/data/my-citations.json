@@ -1575,6 +1575,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/2011jf001989"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2011JF001989",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Opposite changes at the two ends of an embayment are often read as sediment moving along the shore. The paper tests that explanation at Collaroy–Narrabeen, where headland sheltering can also cause stronger cross-shore retreat and recovery at one end."
+        },
+        {
+          "heading": "Data and methods",
+          "text": "The authors revisit the long shoreline survey record with an empirical orthogonal function analysis and compare dominant patterns with incident and nearshore waves. They distinguish alongshore differences in wave exposure from the changes in incident angle expected to reverse longshore transport."
+        },
+        {
+          "heading": "Results",
+          "text": "The dominant pattern was cross-shore advance and retreat with different amplitudes along the embayment. The secondary pattern, accounting for about 26% of shoreline variability, showed opposing motion at the ends and a distinct annual cycle. Wave direction varied more subtly than a simple alternation between two dominant directions would suggest."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The authors treat the secondary mode as an upper bound on the share attributable to the classic alongshore mechanism, not a direct sediment flux measurement. A rotating shape need not conserve its subaerial volume, and an alongshore gradient in cross-shore response can look like rotation."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Validate planform changes against alongshore differences in exposure and, where possible, changes in beach volume. A pivoting shoreline by itself does not reveal the sediment pathway."
+        }
+      ]
     }
   },
   {
@@ -1600,6 +1626,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/2014jf003390"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2014JF003390",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "This follow-up asks whether detailed surface surveys can separate mechanisms that appear similar if they are viewed only as a shoreline rotating around a central point."
+        },
+        {
+          "heading": "Field data and methods",
+          "text": "Five years of three-dimensional surveys cover the embayment from the foredune to mean sea level. The study considers alongshore variation in subaerial volume, width and berm slope, and compares the different modes with nearshore wave forcing at different averaging timescales."
+        },
+        {
+          "heading": "Results",
+          "text": "The leading mode accounted for about 55% of subaerial beach variability and was linked to stronger onshore–offshore exchange at the more exposed end and to an alongshore gradient in breaking wave height. Secondary patterns include a rotation signal in berm slope consistent with differences in bar behaviour between exposed and sheltered ends."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The conceptual model identifies three routes to rotation: unequal wave exposure, reversing longshore currents and different bar dissipation and recovery at the two ends. These routes need not operate on the same timescales. The embayment centre can be a transition between response regimes as well as a pivot."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Use beach-volume and slope changes with wave exposure to test the mechanism before interpreting a shoreline mode as longshore sediment transfer. The suggested bar mechanism is an interpretation supported by the observed patterns, not direct proof of the entire sediment budget."
+        }
+      ]
     }
   },
   {
@@ -1624,6 +1676,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/2007wr005949"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2007WR005949",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A good fit can be obtained for the wrong reasons when a calibration treats all mismatch as error in the measured output. The paper uses the monthly rainfall–runoff model GR2M to examine what happens when input, output and model uncertainties are represented separately."
+        },
+        {
+          "heading": "Bayesian framework",
+          "text": "The analysis treats the underlying rainfall as uncertain rather than exactly equal to its measured series. Separate probabilistic assumptions describe rainfall and discharge error. Potential evaporation uncertainty is represented by a shared multiplier in the case study, which avoids estimating a different correction at every time step."
+        },
+        {
+          "heading": "Simulation and case study",
+          "text": "The experiments compare inferences under different error assumptions and show how unrepresented or misspecified errors can be absorbed by model parameters. The available record can constrain combinations of inputs and parameters without uniquely resolving each source of uncertainty."
+        },
+        {
+          "heading": "Discussion and conclusions",
+          "text": "Changes in posterior parameters can suggest compensation, but are not enough to diagnose the missing process. In a shoreline model, the analogous question is whether uncertain wave forcing, position error and persistent residuals should be represented separately, then checked against independent evidence."
+        }
+      ]
     }
   },
   {
