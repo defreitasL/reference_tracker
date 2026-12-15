@@ -2889,6 +2889,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1137/16m1097717"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://artowen.su.domains/reports/shapleydependent.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Introduction and variance decompositions",
+          "text": "Ordinary independent-input variance decompositions no longer separate contributions cleanly if the inputs are dependent. Two correlated predictors, for example, can carry much of the same information about the output."
+        },
+        {
+          "heading": "Shapley allocation",
+          "text": "Take the value of a group of inputs to be the variance of the conditional mean of the output given those inputs. For each variable, average the extra explained variance it contributes when added in every possible order. These increments are nonnegative and together allocate the full output variance."
+        },
+        {
+          "heading": "Examples and derivations",
+          "text": "The authors work through cases including linear functions of jointly Gaussian inputs. Correlation can give an input a positive allocation even when the function does not directly use it, because observing it can reveal information about another input that the function does use."
+        },
+        {
+          "heading": "Interpretation",
+          "text": "This is an allocation for a specified model and joint input distribution, not an intervention or a causal decomposition. It is useful when independent resampling would break the dependence that is part of the problem."
+        }
+      ]
     }
   },
   {
@@ -2914,6 +2936,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2004.07.018"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0378383904000900",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "Can surf-zone patterns identify the four intermediate beach states consistently, and what drives transitions between them?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The study uses four years of time-exposure video from Palm Beach, Sydney, to classify states and relate them to waves. A depth-averaged morphodynamic model explores two transitions toward lower-energy states."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "The video-based rule exceeded 90% agreement with visual labels at the study beach, which is not an independent transfer test. High-energy waves favoured the longshore bar–trough state; lower waves promoted progression toward a low-tide terrace. Simulations suggest shoal welding during the rhythmic-to-transverse bar transition and rip-channel infill on the way to a terrace under oblique waves."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract and introduction establish the sequence, but the classification thresholds, forcing and model sensitivities should be checked in the complete paper."
+        }
+      ]
     }
   },
   {
@@ -2940,6 +2984,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/s0025-3227%2804%2900002-7"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://research-repository.uwa.edu.au/en/publications/the-southern-oscillation-index-wave-climate-and-beach-rotation/",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "Can shifts in the Southern Oscillation Index (SOI) help explain alternating erosion and accretion at opposite ends of two headland-bounded New South Wales beaches?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The study combines Argus image analysis with wave and beach-width time series. It examines lags relative to shifts in the SOI and proposes a conceptual model involving both alongshore and cross-shore processes."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "For these records El Niño coincided with northern accretion and southern erosion, producing clockwise rotation; La Niña reversed that pattern. Reported lags were about three months at the north and seventeen at the south. Waves most often arrived from the southeast in both phases, even though wave statistics and storm frequency changed."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "These lags and rotation directions describe the studied records, not a universal ENSO rule. The abstract does not quantify the separate transport contributions."
+        }
+      ]
     }
   },
   {
