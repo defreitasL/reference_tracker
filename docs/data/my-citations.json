@@ -2047,6 +2047,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.5194/hess-23-4323-2019"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://hess.copernicus.org/articles/23/4323/2019/",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Nash–Sutcliffe efficiency (NSE) is often interpreted against a constant observed mean. The note asks whether the same interpretation is justified for the original Kling–Gupta efficiency (KGE), which combines correlation, relative variability and mean bias."
+        },
+        {
+          "heading": "Deriving the mean-flow benchmark",
+          "text": "A constant predictor equal to the observed mean has the correct mean and no variability. The authors assign zero to the otherwise undefined correlation for this benchmark. The resulting KGE is 1 − √2, about −0.41, whereas mean-flow NSE is zero."
+        },
+        {
+          "heading": "Consequences and examples",
+          "text": "Sampling the component space shows that NSE and KGE do not share a unique conversion: the mapping partly depends on the observed coefficient of variation. A negative KGE can therefore beat the mean benchmark, while the same aggregate KGE may hide quite different combinations of bias, variability and correlation."
+        },
+        {
+          "heading": "Conclusions and practical use",
+          "text": "Name and score the reference predictor explicitly, compare it on the same evaluation period, and inspect the component errors separately. A benchmark-scaled skill score can put the comparison back on a scale where zero means a tie. Neither zero nor −0.41 is a universal adequacy threshold."
+        }
+      ]
     }
   },
   {
@@ -2071,6 +2093,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1061/%28asce%290733-950x%281993%29119%3A2%28204%29"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://ascelibrary.org/doi/10.1061/%28ASCE%290733-950X%281993%29119%3A2%28204%29",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "How much beach or dune retreat can occur during a storm of finite duration, rather than after forcing has persisted long enough for the profile to reach equilibrium?"
+        },
+        {
+          "heading": "Method reported",
+          "text": "The analytical approach uses convolution to combine a time-varying potential erosion response with an assumed exponential adjustment. An idealised storm-surge hydrograph allows a closed-form calculation, intended as a preliminary estimate rather than a detailed sediment-transport simulation."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Under this assumption, retreat lags the driving conditions and does not reach the full equilibrium response. This is a useful distinction between the peak erosion potential implied by the forcing and the amount of time the beach has to adjust."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "This guide is based on the abstract. The exact profile and storm assumptions, parameter values and comparisons for the illustrative cases should be checked in the article before applying the method."
+        }
+      ]
     }
   },
   {
@@ -2099,6 +2143,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2020.103673"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://pure.tudelft.nl/ws/portalfiles/portal/84863859/manuscript_review_v2_nomarkup.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper tests whether natural fluctuations in waves dominate the uncertainty of a large nourishment forecast, or whether the shoreline model itself contributes comparable spread."
+        },
+        {
+          "heading": "Study site and observations",
+          "text": "At the Dutch Sand Engine, the authors use monthly surveys to estimate volume change in the eroding centre of the nourishment, rather than the net sediment balance of the whole coastal cell. Separate roughly 2.5-year periods are used for calibration and forecasting."
+        },
+        {
+          "heading": "Methods",
+          "text": "Synthetic sequences from long-term wave observations drive a one-line model. GLUE uses survey-based skill to screen plausible values of the sediment-transport coefficient K. Ensembles vary either input or both, and Sobol indices assess contributions to the variance of cumulative volume change."
+        },
+        {
+          "heading": "Results",
+          "text": "The forecast spreads widen when both inputs vary. The published estimate is near one million cubic metres of central-zone loss in 2.5 years with a relative standard deviation of about 15%. In the global analysis, excluding model uncertainty at that horizon would omit at least half the variance."
+        },
+        {
+          "heading": "Discussion and implications",
+          "text": "K is the only stochastic model parameter and can absorb structural inadequacy and observational error. The analysis demonstrates why both uncertainty sources matter here, not a universal split or a separate estimate of each source folded into K."
+        }
+      ]
     }
   },
   {
