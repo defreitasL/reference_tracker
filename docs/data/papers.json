@@ -14,24 +14,28 @@
     ],
     "publishedAt": "2026-12-09",
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://api.crossref.org/works/10.1029/2026JC024688",
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1029/2026JC024688",
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "The paper separates two angular distributions that are easy to conflate: where a crest travels as it starts breaking, and in which directions breaking removes energy from a modeled sea state."
+          "heading": "1–2 · Breaking direction versus dissipation direction",
+          "text": "A breaking crest propagates in a direction, but that direction need not describe the distribution of energy loss. The paper treats the two quantities separately and builds descriptors for their angular spread."
         },
         {
-          "heading": "Model design reported",
-          "text": "A phase-resolving, fully nonlinear 3D potential-flow model is forced with JONSWAP spectra spanning narrow and broad directional spreading. The authors compare crest behavior at the onset of breaking with longer integrations used to estimate dissipation."
+          "heading": "3 · Deep-water simulations",
+          "text": "Fully nonlinear, phase-resolving simulations use JONSWAP sea states with varied steepness and directional spreading. One configuration stops at the first near-vertical surface to identify propagation at onset. A second uses a dissipation closure and continues for 200–250 peak periods."
         },
         {
-          "heading": "Findings reported",
-          "text": "Both steepness and directional spreading significantly influence the angular distributions. The authors fit parameterizations for the modeled deep-water sea states, rather than assuming an angular distribution fixed across all conditions."
+          "heading": "4 · Extracting the angular distributions",
+          "text": "The onset calculation groups the propagation directions of simulated events. The dissipation calculation instead analyzes spectral energy loss across angles. Fitted spread measures let the authors compare both with the initial directional spectrum."
         },
         {
-          "heading": "Limits of this guide",
-          "text": "The abstract does not give the coefficients, goodness of fit or independently observed skill. The modeled regime is open-ocean deep water, so this is not evidence that the same relationships recover breaking geometry or peel angle over a reef or sandbar."
+          "heading": "5 · Results",
+          "text": "Narrower input spectra produced narrower angular distributions in both analyses, with steepness also contributing significantly. Propagation at onset was more tightly concentrated than dissipation, whose distribution was more similar to the input spectrum around its peak."
+        },
+        {
+          "heading": "6 · Scope of the parameterizations",
+          "text": "The relationships are for the modeled deep-water sea states. The dissipation estimate depends on the closure used, and the simulations omit wind input. The paper does not test depth-limited surf-zone breakers or predict surfing quality."
         }
       ]
     },
