@@ -730,6 +730,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1017/cft.2022.2"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.cambridge.org/core/journals/cambridge-prisms-coastal-futures/article/morphodynamics-of-wavedominated-beaches/337BEAE64CFAC46C1BA9283A4E6195FD",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The review revisits the reflective-to-dissipative framework for wave-dominated sandy beaches. Its starting point is that morphology changes wave breaking and currents, which then redistribute sediment and reshape the beach. The framework is clearest where tide, geology and sediment supply do not impose strong additional controls."
+        },
+        {
+          "heading": "Nearshore processes",
+          "text": "The review links wave transformation, breaking and surf-zone currents to sediment transport. Nonlinear wave motion can drive transport landward; undertow can move sediment seaward. Their balance changes across the profile and as waves and morphology evolve."
+        },
+        {
+          "heading": "Static beach states",
+          "text": "Beach states range from steep reflective profiles to broad dissipative surf zones, with intermediate forms involving bars and rip channels. The classification describes recurring configurations; it is not a forecast made from one offshore wave height."
+        },
+        {
+          "heading": "Beach morphodynamics",
+          "text": "Cross-shore change reflects the difference between present conditions and the state inherited from earlier waves. Alongshore patterns can also emerge through feedback: a small perturbation changes breaking and currents, which can reinforce features such as crescentic bars, rip channels or cusps."
+        },
+        {
+          "heading": "Conclusions and future perspectives",
+          "text": "Wave sequences and climate affect both the dominant state and the timescales on which it changes. The value of the framework is to formulate process hypotheses and pick observations that can test them; one equilibrium predictor cannot resolve every bar, current and shoreline response."
+        }
+      ]
     }
   },
   {
@@ -755,6 +781,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104761"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://ndlsearch.ndl.go.jp/books/R000000025-I012210007256980",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "At Hasaki, Japan, the authors test whether the fitted parameters of an equilibrium shoreline model vary with wave conditions and whether representing that variation improves predictions, especially for larger excursions."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The study uses daily-to-weekly shoreline measurements over 1991–2015. The authors fit parameters in monthly segments of a 20-year calibration period and carry the relationships into continuous simulations, including a separate five-year validation. They compare significant wave height, dimensionless fall velocity and wave energy as forcing variables."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Significant wave height was the most stable forcing in this case. Accretion efficiency varied substantially, with a weak positive relationship with significant height. Allowing parameters to vary increased the reported calibration correlation from 0.36 to 0.61 and better represented large erosion and accretion excursions."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The quoted increase is for calibration and should not be read as a validation gain of the same magnitude. The public abstract does not establish that the fitted relationship transfers to beaches with different sediment, wave climate or shoreline monitoring."
+        }
+      ]
     }
   },
   {
@@ -816,6 +864,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2014.08.003"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378383914001550",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "The paper asks whether diffraction alone accounts for the curved shoreline in the sheltered part of an embayment, or whether the broader wave climate can produce a similar pattern."
+        },
+        {
+          "heading": "Method reported",
+          "text": "Numerical experiments apply both steady and varying incident waves to a schematic embayed beach. The authors vary direction, directional spreading and wave height to examine energy redistribution in and around the headland shadow and the resulting change in beach shape."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Diffraction was dominant mainly when the incident wave directions occupied a narrow band. With other wave climates, variation in direction, spreading and height redistributed energy across the embayment. The authors link short-term and seasonal rotation to the longer-term shoreline form."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The experiments isolate mechanisms in an idealised bay rather than identifying a universal optimum shape or attributing curvature at a real site. The abstract does not give enough information to use the model setup or transfer a quantitative rotation response."
+        }
+      ]
     }
   },
   {
