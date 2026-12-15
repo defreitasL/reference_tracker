@@ -914,6 +914,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/esp.4854"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ENGINEERING/Maritime/LXshoreModelTrucVert-DAnna2020.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper asks what limits confidence in a two-decade shoreline hindcast: model calibration, the past rate of sea-level rise, or the depth of closure used to translate rising water level to retreat. That distinction helps decide what data would most improve a hindcast."
+        },
+        {
+          "heading": "Site, model and methods",
+          "text": "The authors apply LX-Shore to Truc Vert, a high-energy sandy beach on the French Atlantic coast. Ensembles vary the free parameters governing wave-driven cross-shore response, the sea-level rise rate and depth of closure. A variance-based sensitivity analysis estimates each input's contribution to shoreline-position spread."
+        },
+        {
+          "heading": "Results",
+          "text": "Uncertainty in the wave-driven model parameters accounted for most of the spread over the 20-year hindcast. Under the historical conditions and parameter ranges tested, uncertainties in the past sea-level trend and depth of closure contributed much less."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The ranking concerns sources of uncertainty, not the physical insignificance of sea-level rise. A slow change can be obscured over a short record but become important on a longer projection horizon. The ranking is conditional on the uncertainty ranges and the model used."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "For comparable hindcasts, first test whether the wave-driven parameters are well constrained and whether their ranges match the available observations. Do not extrapolate the hindcast ranking to 2100 without retesting with future sea-level scenarios."
+        }
+      ]
     }
   },
   {
@@ -943,6 +969,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/2021jf006160"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006160",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A projection to 2100 combines relatively fast erosion and recovery driven by waves with slower retreat associated with sea-level rise. The study examines whether uncertainty in those components matters at different horizons and whether that answer depends on the equilibrium model."
+        },
+        {
+          "heading": "Study design and methods",
+          "text": "At Truc Vert, ensembles combine Yates-type and ShoreFor cross-shore models with sea-level-driven retreat and vary model parameters, sea-level rise and depth of closure. Time-varying first-order Sobol indices compare contributions under RCP4.5 and RCP8.5; a deterministic high-end rise scenario is also examined."
+        },
+        {
+          "heading": "Results",
+          "text": "Free-parameter uncertainty dominates initially, while sea-level rise uncertainty becomes influential in the second half of the century. The transition depends on waveform history, model choice and emissions scenario. A single time-averaged sensitivity number would hide these differences."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Depth-of-closure uncertainty has relatively small first-order effects in the tested setup, but this does not exclude interactions with sea-level rise. The Bruun response embodies assumptions about sediment and profile adjustment, and neither equilibrium model explicitly resolves beach-to-dune sediment exchange."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Report uncertainty by projection horizon and model, and compare plausible wave chronologies rather than interpreting one forcing sequence as definitive. The study provides a case-specific sensitivity ranking, not a calendar date at which sea-level rise takes over on every coast."
+        }
+      ]
     }
   },
   {
@@ -972,6 +1024,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2022.104149"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://oskar-bordeaux.fr/bitstream/handle/20.500.12278/170235/EPOC_CE_2022_DAnna_preprint.pdf?isAllowed=y&sequence=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Two futures can have similar offshore wave statistics but place severe waves in a different order. Because the beach retains memory of earlier erosion and recovery, this can produce different shoreline histories even under the same sea-level scenario."
+        },
+        {
+          "heading": "Methods",
+          "text": "At cross-shore-dominated Truc Vert, the authors drive equilibrium shoreline ensembles with stochastic wave sequences. They vary model parameters and sea-level rise alongside wave chronology and decompose the resulting shoreline variance. The imposed future wave climate retains the statistical properties of the recent historical climate."
+        },
+        {
+          "heading": "Results",
+          "text": "Variation in wave chronology was the largest contribution to shoreline variance until around mid-century in the simulations. Uncertainty in future sea-level rise became dominant after about 2060 in the tested scenarios. Dependence and interactions among uncertain inputs can affect how the variance is attributed."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Storm sequencing is a distinct source of spread from parameter uncertainty or differences in mean future climate. Preserving realistic temporal structure matters; independent draws of wave heights would not necessarily reproduce the clustering and recovery opportunities that the shoreline experiences."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "For a probabilistic projection, carry multiple wave chronologies into the shoreline model rather than varying parameters under one common wave history only. The timing of the change in dominant uncertainty is specific to the tested site, forcing assumptions and sea-level scenarios."
+        }
+      ]
     }
   },
   {
