@@ -1533,24 +1533,24 @@
       "url": "https://api.crossref.org/works/10.1016/j.jhydrol.2009.08.003"
     },
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0022169409004843",
+      "scope": "full-text",
+      "source": "https://ag.purdue.edu/hydrology/wiki/environmental-informatics/modeling-resources/attachments/47221569/51249899.pdf#page=1",
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "The paper investigates why calibrating a model to minimise mean squared error, or maximise its Nash–Sutcliffe normalisation, can still give an unsatisfactory match to important aspects of observed dynamics."
+          "heading": "Introduction",
+          "text": "A high Nash–Sutcliffe efficiency (NSE) can hide a model that tracks fluctuations but dampens their magnitude. Gupta and colleagues ask how the choice of calibration objective creates those trade-offs."
         },
         {
-          "heading": "Method reported",
-          "text": "The authors decompose the squared-error criterion and illustrate its behaviour by calibrating a conceptual daily rainfall–runoff model across Austrian basins. The decomposition distinguishes agreement in timing or co-variation, differences in variability and mean bias."
+          "heading": "Decomposition of model performance criteria",
+          "text": "The authors separate mean squared error into terms for correlation, spread and mean bias. Holding correlation fixed, NSE prefers a simulated-to-observed standard deviation ratio equal to the correlation, not necessarily one. Their original Kling–Gupta efficiency (KGE) instead measures distance from the ideal point for correlation, standard deviation ratio and mean ratio."
         },
         {
-          "heading": "Findings reported",
-          "text": "The components can interact, allowing a better overall score to hide a weakness in one component. The paper motivates a criterion that treats correlation, relative variability and mean bias as distinct dimensions of fit, rather than assuming a single squared-error optimum balances them automatically."
+          "heading": "Case study",
+          "text": "An HBV-type rainfall–runoff model was tested across 49 Austrian basins using daily observations, a five-year calibration and three-year evaluation. KGE calibration matched mean and spread better while retaining high correlation. After optimisation, correlation often accounted for most of the remaining error under either score; KGE still tended to underestimate peaks, though less severely."
         },
         {
-          "heading": "Limits of this guide",
-          "text": "The abstract does not establish the size of the improvement for individual basins or transfer the result to coastal models. For shoreline calibration, inspecting components separately can show whether a good headline score reflects a correct mean, a realistic range or the timing of excursions."
+          "heading": "Discussion and conclusions",
+          "text": "Treat a single score as a summary, not a diagnosis. Equal NSE values can conceal different failures. For shoreline anomalies near a zero mean, the original KGE mean ratio can be unstable; report correlation, spread ratio and a bias in metres separately."
         }
       ]
     }
