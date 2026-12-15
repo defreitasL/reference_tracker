@@ -1250,6 +1250,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1038/srep19401"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725897/",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Pearson correlation measures whether two series move together, not whether they give the same values. This paper compares agreement measures for cases where neither dataset should be privileged as the reference."
+        },
+        {
+          "heading": "Methods",
+          "text": "The authors compare symmetric indices against desired properties such as boundedness, lack of units and interpretability. A modified Mielke index, lambda, reads as a bias-adjusted correlation when correlation is positive. Its penalty reflects differences in means and spread."
+        },
+        {
+          "heading": "Numerical and applied examples",
+          "text": "The synthetic comparisons and satellite vegetation example show that two highly correlated series can still agree poorly in magnitude. The modified index avoids negative agreement values: profiles with negative correlation receive zero rather than an increasingly negative score."
+        },
+        {
+          "heading": "Discussion",
+          "text": "A single agreement value cannot say whether the mismatch comes from bias, unequal variability or missed timing. For model comparison, read lambda alongside correlation, bias and an error in physical units. In particular, zero values can collapse several quite different poor fits into a tie."
+        }
+      ]
     }
   },
   {
@@ -1276,6 +1298,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/wrcr.20284"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wrcr.20284",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Hydrological residuals can grow with discharge and persist from one date to the next. Modelling only changing spread or only serial dependence risks misrepresenting prediction uncertainty. The paper shows that the order in which the two are combined also matters."
+        },
+        {
+          "heading": "Error model",
+          "text": "One likelihood adds autoregression to raw errors and lets the innovation variance change with flow. The alternative first divides each residual by its expected standard deviation, then puts a constant-variance AR(1) process on the standardised series. This avoids carrying large raw errors unchanged into times expected to be less variable."
+        },
+        {
+          "heading": "Catchment examples",
+          "text": "Theory and three hydrological cases show that autoregressing raw residuals can produce excessively wide predictive distributions. Standardising first reduced this instability but left strong interactions between variance, serial dependence and parameters of the physical model."
+        },
+        {
+          "heading": "Discussion and conclusions",
+          "text": "Remaining skew and heavy tails can still matter. For shoreline calibration this suggests comparing residual formulations through posterior predictive checks, especially when error scale changes between calm and stormy periods. It does not show that the same AR(1) coefficients apply to irregularly spaced beach observations."
+        }
+      ]
     }
   },
   {
@@ -1300,6 +1344,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1214/ss/1177011136"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/ConvergeDiagnostics/GelmanRubinStatSci1992.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "A chain can look stable while remaining in one part of a target distribution. Gelman and Rubin propose comparing multiple independent simulations from deliberately dispersed starting points instead of trusting the appearance of one trajectory."
+        },
+        {
+          "heading": "Method",
+          "text": "The diagnostic compares variation between chain means with the average variation within chains. If chains still explore different regions, a pooled variance estimate can exceed the typical within-chain estimate. The potential scale reduction factor expresses how much the resulting scale estimate might decrease with longer runs."
+        },
+        {
+          "heading": "Application",
+          "text": "The original analysis illustrates how between-chain comparison can reveal problems that are harder to see in separate traces, and how the simulations can be pooled after sufficiently good agreement. The calculation is for quantities of interest, so check important posterior summaries rather than relying on one global number."
+        },
+        {
+          "heading": "Limits and use",
+          "text": "Values close to one support agreement among these runs, not proof they have visited every important region. If all starts miss the same mode, the diagnostic may miss it too. Inspect traces and mixing; modern implementations often use a split, rank-normalised refinement rather than exactly the original statistic."
+        }
+      ]
     }
   },
   {
