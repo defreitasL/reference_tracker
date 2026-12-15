@@ -3690,6 +3690,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1007/s11222-008-9104-9"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://link.springer.com/content/pdf/10.1007/s11222-008-9104-9.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Original differential evolution MCMC draws directions from current chains, so a small population provides few directions relative to a high-dimensional target. The paper tries to reduce the number of simultaneous chains without losing that proposal diversity."
+        },
+        {
+          "heading": "Archive and snooker updates",
+          "text": "The archive version constructs proposals using pairs of previously visited states rather than only the current population. A complementary snooker move projects an archive difference onto a line through the current state and an archive anchor. Its Metropolis–Hastings correction accounts for the change in distance from the anchor."
+        },
+        {
+          "heading": "Numerical and applied examples",
+          "text": "Experiments include heavy-tailed targets and Bayesian analyses. Three chains worked in examples in roughly 50–100 dimensions. For a selected upper quantile of Student t targets in 25–50 dimensions, the reported efficiency was about 5–26 times that of the comparison Gaussian random walk."
+        },
+        {
+          "heading": "Interpretation",
+          "text": "These are target- and statistic-specific comparisons, not evidence that three chains always suffice. The archive and the additional move change how the space is explored; convergence and mixing still need to be checked on the actual posterior."
+        }
+      ]
     }
   },
   {
@@ -3719,6 +3741,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.5194/nhess-21-2257-2021"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://nhess.copernicus.org/articles/21/2257/2021/",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Some inputs to shoreline projections can be described with probability distributions, but disagreements about sea-level rise and the appropriate impact model make one distribution hard to justify. The paper treats this lack of knowledge separately from ordinary variability."
+        },
+        {
+          "heading": "Projection framework",
+          "text": "The shoreline estimate combines a background trend, variability and a response to relative sea-level rise. The approach propagates distributions where supported and sets of plausible distributions or assumptions elsewhere. Lower and upper cumulative probability bounds form a probability box, rather than one forecast curve."
+        },
+        {
+          "heading": "Aquitaine and Castellón results",
+          "text": "The authors first compare the framework with past shoreline changes, then project both sites under several emissions scenarios. By 2050, uncertainty in slopes and coastal-response assumptions already matters; by 2100 the scenario contrast is much larger. The conventional probabilistic model misses a high-end outcome retained by the extra-probabilistic analysis."
+        },
+        {
+          "heading": "Discussion and adaptation",
+          "text": "A probability box communicates how much a result depends on assumptions that cannot yet be weighted confidently. High-end values can inform stress tests, but are not expected retreat lines or universal safety margins. Better constraints on sea level and impact models could narrow the bounds."
+        }
+      ]
     }
   },
   {
@@ -3746,6 +3790,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1177/0309133310397415"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://journals.sagepub.com/doi/10.1177/0309133310397415",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "What accounts for short-term changes at opposite ends of the Tenby embayment in West Wales, and how are those changes related to wave direction and the North Atlantic Oscillation (NAO)?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The study relates repeat subaerial volume estimates from beach profiles to offshore waves and atmospheric variability. It considers diffraction around offshore islands and Giltar Headland as a link between the offshore wave direction and local beach response."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Volumetric changes at the two ends were negatively correlated at zero lag (r = −0.67); the abstract reports a stronger cross-correlation with a one-month lag. Changes around the predominant southwest wave direction could switch the dominant sheltering feature and the direction of the rotational response."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract indicates a pathway from atmospheric variability to local morphology, not a universal NAO-to-rotation rule. Detailed survey timing and interpretation of the lagged statistic should be checked in the complete paper."
+        }
+      ]
     }
   },
   {
