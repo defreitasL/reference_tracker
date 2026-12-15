@@ -2753,6 +2753,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1371/journal.pone.0118571"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118571",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper separates two questions: how many people live on low-lying coastal land, and how many live in the smaller area potentially reached by an extreme coastal flood. Either can change as population shifts toward the coast."
+        },
+        {
+          "heading": "Data and methods",
+          "text": "Gridded baseline population and elevation data define a low-elevation coastal zone below 10 m. Four scenarios combine demographic and urban growth with sea-level assumptions to estimate exposure to the 1-in-100-year coastal flood in 2030 and 2060, relative to 2000."
+        },
+        {
+          "heading": "Results",
+          "text": "The low-elevation-zone population rises from an estimated 625 million in 2000 to over one billion even in the lower-growth case by 2060, and approaches 1.4 billion in the highest-growth case. Asia remains the largest exposed region in absolute numbers; Africa has the fastest projected coastal population growth."
+        },
+        {
+          "heading": "Discussion and limitations",
+          "text": "Living in the low-elevation zone is not the same as living in the modelled flood footprint. The latter is potential exposure, not expected damage or people actually flooded; the scenarios do not explicitly simulate displacement or out-migration triggered by rising seas."
+        }
+      ]
     }
   },
   {
@@ -2776,6 +2798,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1126/science.1185782"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://ftp.soest.hawaii.edu/coastal/Coastal%20Geology%20Class%20GG420/Sea%20level%20review%20Science%202010.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Observed sea-level rise",
+          "text": "The review juxtaposes the long tide-gauge record with the then-shorter satellite-altimetry era. It explains how ocean expansion and land-ice loss contribute to the global mean while ocean circulation, temperature and salinity redistribute rise regionally."
+        },
+        {
+          "heading": "Future rise and local departures",
+          "text": "Future mass loss from Greenland and West Antarctica was a major source of projection uncertainty. Coastal impacts depend on relative sea level: land subsidence, including human-induced subsidence, can make local rise much larger than the global mean."
+        },
+        {
+          "heading": "Impacts and vulnerability",
+          "text": "Flooding, erosion, wetland change and saltwater intrusion respond to different physical controls. The review singles out low-lying, densely populated and subsiding coasts, especially where the capacity to adapt is limited."
+        },
+        {
+          "heading": "Adaptation and conclusions",
+          "text": "The authors distinguish potential impacts without adaptation from what may occur with protection or changes in how coasts are used. This is a 2010 synthesis; its projection ranges document the knowledge at publication, not current scenario guidance."
+        }
+      ]
     }
   },
   {
@@ -2800,6 +2844,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.margeo.2008.03.010"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0025322708001011",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "What drives changes in shoreline position and angle at three artificial embayed beaches in Barcelona, and how do these compare with processes often described for natural bays?"
+        },
+        {
+          "heading": "Approach reported",
+          "text": "The team monitored the emerged beach with Argus video over three years to examine shoreline shifts and apparent rotation on multiple timescales."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Artificial sediment inputs were an important difference from natural bays in the comparison. Nourishment advanced the shore and temporarily altered its orientation; slower subsequent changes and persistent megacusps also influenced the observed shorelines."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "This abstract-level guide does not provide the rotation amplitudes or individual storm responses. The useful diagnostic distinction is that a changing angle can arise from uneven erosion, accretion or fill placement; it is not direct evidence that a known volume of sand moved between bay ends."
+        }
+      ]
     }
   },
   {
