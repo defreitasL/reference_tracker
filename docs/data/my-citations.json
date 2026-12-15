@@ -3984,6 +3984,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1214/20-ba1221"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://arxiv.org/html/1903.08008",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "Traditional split R-hat can miss chains with similar means but different spreads, or shifted chains with heavy tails. The authors demonstrate both failures in controlled simulations."
+        },
+        {
+          "heading": "2 · Recommendations for practice",
+          "text": "Run at least four chains from dispersed starting points. Use R-hat below 1.01 and ESS around 400 or higher as initial checks, then assess Monte Carlo error for the quantities you actually report."
+        },
+        {
+          "heading": "3 · R-hat and effective sample size",
+          "text": "Splitting chains helps detect drift within a run. R-hat checks agreement; ESS estimates the precision lost to serial dependence. Neither substitutes for the other."
+        },
+        {
+          "heading": "4 · Improved diagnostics",
+          "text": "Rank normalization avoids unstable moments; folding around the pooled median exposes between-chain differences in spread. Bulk ESS tracks central estimates and tail ESS checks the 5th and 95th percentiles. Rank histograms reveal which chains favor particular ranges."
+        },
+        {
+          "heading": "5 · Worked examples",
+          "text": "In centered Eight Schools, the group-scale parameter had bulk and tail ESS of 67 and 82. The non-centered fit passed the suggested checks, illustrating why reparameterization can work better than extending a poorly mixing chain."
+        }
+      ]
     }
   },
   {
@@ -4012,6 +4038,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/2016jf004065"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016JF004065",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "The study asks whether a computationally economical model can capture seasonal variability and still support regional projections of shoreline change through 2100."
+        },
+        {
+          "heading": "2 · CoSMoS-COAST model",
+          "text": "Each transect combines wave-driven cross-shore adjustment, gradients in alongshore transport and recession driven by sea-level rise. An additional fitted rate represents unresolved long-term effects rather than a separately measured sediment source."
+        },
+        {
+          "heading": "3 · Data assimilation",
+          "text": "A Kalman-filter approach uses shoreline observations to update model states and selected parameters. Seasonal response can be informed by shorter records than the slowly evolving transport and trend terms."
+        },
+        {
+          "heading": "4 · Southern California application",
+          "text": "The model spans roughly 500 km. For the fall 2009 comparison, assimilation reduced regional shoreline RMS error from 20.7 m to 14.5 m, with larger improvements where surveys were denser. This is hindcast performance, not independent validation through 2100."
+        },
+        {
+          "heading": "5 · Conclusions",
+          "text": "Scenarios with 0.93–2.0 m of sea-level rise and limited intervention produced a broad 31–67% beach-loss envelope by 2100. The outcome changes with management and whether temporary winter erosion is counted; it is not a single probability of loss."
+        }
+      ]
     }
   },
   {
@@ -4338,6 +4390,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1038/s41561-022-01117-8"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.researchgate.net/profile/Kilian-Vos/publication/375594587_Pacific_shoreline_erosion_and_accretion_patterns_controlled_by_El_NinoSouthern_Oscillation/links/65514b673fa26f66f4f750f4/Pacific-shoreline-erosion-and-accretion-patterns-controlled-by-El-Nino-Southern-Oscillation.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Introduction · Basin-scale question",
+          "text": "The study uses decades of satellite imagery to test whether seasonal beach positions vary coherently with ENSO around the Pacific and whether the same phase has opposite effects on different coasts."
+        },
+        {
+          "heading": "Results · Regional shoreline anomalies",
+          "text": "The Eastern Pacific generally retreated during El Niño, while southeastern Australia showed its clearest erosion during La Niña. Responses were less coherent across the island regions analyzed."
+        },
+        {
+          "heading": "Results · Waves and water levels",
+          "text": "During El Niño winters, wave energy flux increased by 22% off the US study coast and 14% off Mexico; positive sea-level anomalies also occurred along the Eastern Pacific. The correspondence supports a forcing explanation without isolating the causal share of each driver."
+        },
+        {
+          "heading": "Results · Major events and recovery",
+          "text": "The 1997–98 event put 43% of US and 57% of Mexican transects below their local extreme-erosion threshold. Retreat could persist into the next phase, so the current ENSO index alone does not capture antecedent conditions."
+        },
+        {
+          "heading": "Methods and interpretation",
+          "text": "CoastSat mapped tide-corrected shorelines at 83,677 transects across roughly 8,367 km. Screening excluded small pocket beaches and situations where water-level correction was less reliable. The results characterize sampled sandy coasts, not all Pacific beach types."
+        }
+      ]
     }
   },
   {
