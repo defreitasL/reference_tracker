@@ -1914,6 +1914,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2015.02.006"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://web.unican.es/portal-investigador/en/publications/publication-detail?pi=ART1784",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "An equilibrium shoreline model needs a relationship between wave energy and the position at which that forcing would produce no further movement. The paper asks whether that relationship can come from measurable beach properties rather than from fitting several coefficients."
+        },
+        {
+          "heading": "Method reported",
+          "text": "The authors derive an analytical equilibrium energy function from a theoretical bi-parabolic beach profile. A kinetic equation proportional to energy disequilibrium then describes cross-shore movement. The resulting model has one free calibration parameter."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "At Nova Icària, two years of video monitoring supported calibration and validation. The authors report that the analytical energy function fitted observations comparably to a calibrated function and that the one-parameter model achieved skill similar to the more heavily parameterised models tested."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "This is a one-site comparison. The abstract does not establish how the results depend on the assumed profile geometry or whether the approach is equally useful at beaches with different sediment, exposure or alongshore transport."
+        }
+      ]
     }
   },
   {
@@ -1938,6 +1960,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1111/1467-9868.00294"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.asc.ohio-state.edu/statistics/comp_exp/jour.club/kennedy01.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Calibration estimates unknown inputs to a computer simulator using observations of the real system. The paper asks how to make subsequent predictions without pretending either that the fitted inputs are exact or that the simulator reproduces reality perfectly."
+        },
+        {
+          "heading": "Bayesian formulation",
+          "text": "The framework combines computer runs and physical observations. A Gaussian-process emulator represents the response of an expensive simulator between runs. A separate discrepancy process relates the simulator at its calibration inputs to the real system; observation error is a further component, not another name for discrepancy."
+        },
+        {
+          "heading": "Uncertainty and prediction",
+          "text": "Rather than plugging in one fitted parameter set, prediction propagates uncertainty in calibration inputs, the emulator and the discrepancy. The paper illustrates how this differs from fitting the simulator and interpreting its output as an exact estimate of the real process."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The data may not uniquely separate changing a calibration input from changing discrepancy. The framework makes that issue explicit but does not remove it. In shoreline work, an emulator is useful when model calls are expensive; a discrepancy model has a different role and needs independent checks, especially for extrapolation."
+        }
+      ]
     }
   },
   {
@@ -1957,7 +2001,29 @@
     "journal": "Journal of Coastal Research",
     "url": "https://agris.fao.org/search/en/providers/125814/records/6942757af2f3b97244067d2f",
     "kind": "journal-article",
-    "citationStyle": "Elsevier author–date"
+    "citationStyle": "Elsevier author–date",
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://agris.fao.org/search/en/providers/125814/records/6942757af2f3b97244067d2f",
+      "sections": [
+        {
+          "heading": "Question addressed",
+          "text": "The paper compares the short-term behaviour of three headland-bay beach systems in Brazil to see how curvature, sheltering and beach state affect where beach width and volume gain or lose sediment."
+        },
+        {
+          "heading": "Method reported",
+          "text": "At Balneário Camboriú, Brava and Taquaras/Taquarinhas, the team surveyed profiles roughly every 15 days and made daily visual wave and beach observations. The analysis compares beach geometry, exposure, width and volume between sectors."
+        },
+        {
+          "heading": "Findings reported",
+          "text": "Out-of-phase changes at opposite ends indicated short-term rotation at the dissipative Balneário Camboriú and reflective Taquaras/Taquarinhas beaches, with reported amplitudes around 20 m. Brava showed sectors with different magnitudes of change but no clear short-term rotation. The authors interpret some erosion episodes as redistribution rather than net beach-system loss."
+        },
+        {
+          "heading": "Limits of this guide",
+          "text": "The abstract does not quantify a full sediment budget or establish the transport pathway for every episode. A sector retreating during rotation does not by itself show whether the system lost sediment or redistributed it."
+        }
+      ]
+    }
   },
   {
     "title": "Technical note: Inherent benchmark or not? Comparing Nash–Sutcliffe and Kling–Gupta efficiency scores",
