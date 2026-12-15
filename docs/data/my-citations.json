@@ -1074,6 +1074,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2012.11.002"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.academia.edu/15011937/A_simple_equilibrium_model_for_predicting_shoreline_change",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper develops the one-dimensional equilibrium model commonly called ShoreFor. It asks why similar waves can cause recovery at one time and erosion at another, even without explicitly simulating the changing beach profile."
+        },
+        {
+          "heading": "Model formulation",
+          "text": "The instantaneous dimensionless fall velocity is compared with an equilibrium value estimated from earlier conditions. This difference sets the direction of change, while wave power and the size of the disequilibrium affect its magnitude. A fitted decay timescale controls how quickly past waves lose influence."
+        },
+        {
+          "heading": "Calibration and results",
+          "text": "The authors applied the model to multiyear observations at the Gold Coast and Narrabeen. It reproduced about 60% of the total shoreline variability. The Gold Coast record primarily showed a seasonal cycle; Narrabeen responded more strongly on storm timescales."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The authors relate fitted memory to the efficiency of exchanges between the beach and bars and to circulation differences. That is a physical interpretation of a fitted bulk timescale, not a direct measurement of a specific sediment pathway."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "The model offers a transparent test of whether antecedent waves improve cross-shore hindcasts. Fit and validate the memory parameter locally and independently; the approach does not explicitly resolve alongshore sediment exchange or the changing sandbar geometry."
+        }
+      ]
     }
   },
   {
@@ -1100,6 +1126,32 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1109/4235.996017"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://web.njit.edu/~horacio/Math451H/download/2002-6-2-DEB-NSGA-II.pdf",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "NSGA-II addresses problems in which improving one objective can make another worse. The goal is to preserve a useful range of non-dominated compromises rather than reduce all criteria to a single score in advance."
+        },
+        {
+          "heading": "Algorithm",
+          "text": "Each generation combines parents and offspring and sorts the pooled candidates into dominance fronts. Complete fronts enter in order of rank. When a front only partly fits, crowding distance favours solutions in less densely populated parts of objective space. Keeping the better candidates in the pool provides elitism."
+        },
+        {
+          "heading": "Complexity and constraints",
+          "text": "The paper gives a sorting cost of order M times N squared for M objectives and N candidates, and removes the need to set the earlier sharing parameter. For constrained problems, the comparison prioritises feasible candidates and uses constraint violation to distinguish infeasible ones."
+        },
+        {
+          "heading": "Experiments and interpretation",
+          "text": "Benchmarks assess both closeness to the reference Pareto front and the distribution of solutions along it. Strong performance on those tests does not establish convergence for any single coastal calibration. Repeat runs and examine whether the compromises persist."
+        },
+        {
+          "heading": "Practical takeaway",
+          "text": "The Pareto set shows trade-offs, such as error versus skill at extremes. Its members are not posterior samples, and crowding distance does not assign probability. A separate criterion is needed to pick a solution or justify a subsequent uncertainty analysis."
+        }
+      ]
     }
   },
   {
@@ -1152,6 +1204,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.envsoft.2025.106686"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S1364815225003706",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Offshore buoys and models provide valuable wave information, but a headland or shelf can substantially change what reaches the nearshore. The New South Wales tool is designed to make geographically detailed wave information easier to obtain for science and management."
+        },
+        {
+          "heading": "Transformation methods",
+          "text": "Precomputed WaveWatch III transfer matrices connect offshore forcing to 10,679 nearshore points spaced about 250 m apart along the 10 m and 30 m depth contours. Using those matrices avoids repeating the full wave model for every interactive query."
+        },
+        {
+          "heading": "Tool outputs",
+          "text": "A fast parametric transformation supplies the map's bulk wave information. The more detailed spectral route supports historical requests for directional spectra in NetCDF; bulk height, period and direction can be supplied as CSV. Treat the two routes as different products rather than assuming that a map display represents a full spectrum."
+        },
+        {
+          "heading": "Limits and coastal use",
+          "text": "The transfer matrices were designed for the local offshore range and performance weakens for periods below about 3.6 s. The outputs sit on depth contours, not in the inner surf zone. For surfability or erosion analysis, their natural role is to supply nearshore boundary forcing rather than direct estimates of breaking waves or peel angle."
+        }
+      ]
     }
   },
   {
