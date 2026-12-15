@@ -3029,6 +3029,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1038/s41598-020-58376-x"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.nature.com/articles/s41598-020-58376-x.pdf#page=1",
+      "sections": [
+        {
+          "heading": "Motivation and timescales",
+          "text": "The perspective argues that local adaptation requires projections at scales below roughly 10 km. It distinguishes episodic changes such as storm erosion, medium-term changes such as bay realignment, and persistent changes such as chronic recession. Sea level alone does not capture how waves, surges and river flows combine across those scales."
+        },
+        {
+          "heading": "Review of modelling approaches",
+          "text": "Simple rules can support screening but omit locally important processes. Strongly aggregated models may prescribe the equilibrium and offer limited insight into how it is reached. Detailed process-based models retain more physics but are expensive to run repeatedly over decades."
+        },
+        {
+          "heading": "Proposed direction",
+          "text": "The author considers ways to retain relevant interactions while making long ensemble simulations feasible, including aggregating flow and transport over active features and developing reduced-complexity representations. The intended output is a range of local outcomes that can inform risk-based adaptation."
+        },
+        {
+          "heading": "Use and limits",
+          "text": "This is a research agenda, not a validation of a new forecasting model. Its practical test is whether a model can capture interactions across timescales and still run enough realisations to quantify uncertainty."
+        }
+      ]
     }
   },
   {
@@ -3053,6 +3075,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1002/2014gl061680"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014GL061680",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper asks whether multiyear fluctuations in embayed shorelines require a matching climate oscillation, or can arise as the shore responds to random waves."
+        },
+        {
+          "heading": "Numerical experiments and analysis",
+          "text": "An idealised Coastline Evolution Model represents rocky headlands, wave shadowing and alongshore sediment transport. Principal components separate spatial modes in detrended beach widths, and wavelet spectra identify characteristic scales in their amplitudes."
+        },
+        {
+          "heading": "Rotation and breathing",
+          "text": "Rotation changes the mean shoreline orientation as the two ends move in opposite ways. Breathing changes curvature, with the centre and flanks exchanging prominence. In the illustrated white-noise case the modes explain 40.0% and 31.4% of variance respectively; in the low-angle example rotation is much more dominant."
+        },
+        {
+          "heading": "Timescales and implications",
+          "text": "Rotation commonly peaks around 1,000–3,000 days in these simulations. Characteristic scales emerge under statistically stationary forcing and shift with wave climate, headland geometry and shoreface depth. A spectral peak alone therefore does not identify a periodic external driver."
+        }
+      ]
     }
   },
   {
@@ -3080,6 +3124,28 @@
       "source": "Crossref",
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1016/j.margeo.2020.106118"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://oskar-bordeaux.fr/bitstream/handle/20.500.12278/187427/postprint_Robinet_2020.pdf?sequence=1#page=1",
+      "sections": [
+        {
+          "heading": "Introduction and site",
+          "text": "Narrabeen is used to ask why neighbouring transects in one embayment move differently. The 3.6 km bay has emerging headlands, submerged platforms and a distinct rocky outcrop offshore of its centre."
+        },
+        {
+          "heading": "Model and experiments",
+          "text": "LX-Shore combines wave-driven cross-shore response with longshore transport. The authors compare modelled and observed shoreline variability using empirical orthogonal functions, then progressively simplify the bathymetry to test the role of individual geological features."
+        },
+        {
+          "heading": "Results",
+          "text": "Cross-shore processes dominate the first mode, coherent migration over storm-to-month scales. Longshore processes principally support the second, rotation, and a third mode potentially related to breathing, on monthly to seasonal scales in the model. The central outcrop suppresses rotation; submerged headland platforms enhance it and make migration less uniform alongshore."
+        },
+        {
+          "heading": "Discussion and practical use",
+          "text": "Bedrock affects the response through spatial patterns of exposure and wave transformation, not just by fixing the ends of the bay. The estimated process roles are conditional on this site and model; use the bathymetry experiments to understand the sign of the effects rather than assume it transfers to another bay."
+        }
+      ]
     }
   },
   {
