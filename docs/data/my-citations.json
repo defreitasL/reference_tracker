@@ -2007,24 +2007,24 @@
     "kind": "journal-article",
     "citationStyle": "Elsevier author–date",
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://agris.fao.org/search/en/providers/125814/records/6942757af2f3b97244067d2f",
+      "scope": "full-text",
+      "source": "https://journals.flvc.org/jcr/article/download/81303/78442",
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "The paper compares the short-term behaviour of three headland-bay beach systems in Brazil to see how curvature, sheltering and beach state affect where beach width and volume gain or lose sediment."
+          "heading": "Introduction and study sites",
+          "text": "The authors compare three Santa Catarina beaches to see whether short-term rotation is a shared response or depends on bay geometry. Balneário Camboriú, Brava and Taquaras/Taquarinhas differ in curvature, wave exposure and beach type."
         },
         {
-          "heading": "Method reported",
-          "text": "At Balneário Camboriú, Brava and Taquaras/Taquarinhas, the team surveyed profiles roughly every 15 days and made daily visual wave and beach observations. The analysis compares beach geometry, exposure, width and volume between sectors."
+          "heading": "Field methods",
+          "text": "Repeated profiles quantify beach width and subaerial volume, with fortnightly surveys at Brava and Taquaras/Taquarinhas and a separate survey record at Camboriú. Aerial photos describe planform. Visual wave observations at Brava help link the surveys to changes in incident direction."
         },
         {
-          "heading": "Findings reported",
-          "text": "Out-of-phase changes at opposite ends indicated short-term rotation at the dissipative Balneário Camboriú and reflective Taquaras/Taquarinhas beaches, with reported amplitudes around 20 m. Brava showed sectors with different magnitudes of change but no clear short-term rotation. The authors interpret some erosion episodes as redistribution rather than net beach-system loss."
+          "heading": "Results and discussion",
+          "text": "Opposite sectors at Camboriú and Taquaras/Taquarinhas could widen and narrow out of phase, with width changes of roughly 20 m associated with rotation. Brava showed no clear rotation in the record, although its sectors had different degrees of mobility. Shelter, submerged bars and rip currents can complicate the expected response to wave-direction shifts."
         },
         {
-          "heading": "Limits of this guide",
-          "text": "The abstract does not quantify a full sediment budget or establish the transport pathway for every episode. A sector retreating during rotation does not by itself show whether the system lost sediment or redistributed it."
+          "heading": "Implications for monitoring",
+          "text": "A single transect can mistake local retreat for erosion of the whole bay. Survey exposed and sheltered sectors and track volume as well as width. The subaerial profiles do not establish a closed sediment budget, and the proposed rotation–length relationship is based on few cases."
         }
       ]
     }
