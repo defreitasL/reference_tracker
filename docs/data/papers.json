@@ -1,5 +1,359 @@
 [
   {
+    "doi": "10.1038/s41597-026-09045-7",
+    "year": 2026,
+    "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
+    "journal": "Scientific Data",
+    "authors": [
+      "Carolina Codato",
+      "Sara Tuozzo",
+      "Mariano Buccino",
+      "Mario Calabrese",
+      "Paolo De Girolamo",
+      "Andrea Lira Loarca",
+      "Giovanni Besio"
+    ],
+    "citation": "Codato, C., Tuozzo, S., Buccino, M., Calabrese, M., De Girolamo, P., Lira Loarca, A., & Besio, G. (2026). A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast. Scientific Data. https://doi.org/10.1038/s41597-026-09045-7",
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-16",
+      "url": "https://api.crossref.org/works/10.1038/s41597-026-09045-7"
+    },
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "bias adjustment",
+      "wave forcing",
+      "WAVEWATCH III",
+      "Italy",
+      "RCP8.5"
+    ],
+    "summary": "Wave products are collocated with 15 Italian directional buoys, with raw and corrected time series provided.",
+    "findings": [
+      "Wave products are collocated with 15 Italian directional buoys, with raw and corrected time series provided.",
+      "The corrected products distinguish seasonal adjustment of significant wave height from joint adjustment of wave height and peak period; neither adjusts wave direction.",
+      "On the reported buoy overlap, corrected CMEMS wave heights had the lowest average RMSE (0.22 m) among the compared reanalysis and hindcast products."
+    ],
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.nature.com/articles/s41597-026-09045-7",
+      "sections": [
+        {
+          "heading": "Background & Summary",
+          "text": "The data descriptor brings buoy references, reanalyses, hindcasts and climate scenarios onto a common set of locations along Italy. It addresses systematic differences between products rather than predicting how any specific beach will change."
+        },
+        {
+          "heading": "Methods",
+          "text": "Reference data come from 15 directional buoys with uneven time coverage. The authors fit seasonal distribution mappings for significant wave height or, for selected products, jointly adjust height and peak period using dynamical optimal transport. Projections are corrected against the already buoy-adjusted 10 km hindcast."
+        },
+        {
+          "heading": "Data Records and Data Overview",
+          "text": "The archive supplies station-matched raw products and separate corrected variants. It includes ERA5, CMEMS, two WAVEWATCH III hindcasts and 21 regional climate simulations under RCP8.5. Direction is available for some raw products, not adjusted in the two correction workflows."
+        },
+        {
+          "heading": "Technical Validation",
+          "text": "The study checks errors and quantile agreement over periods of overlap with the relevant reference. Corrected CMEMS wave heights averaged 0.22 m RMSE, versus 0.30 m for the corrected unstructured hindcast. Seasonal correction reduced ERA5 height RMSE by about 10% on average."
+        },
+        {
+          "heading": "Use and limitations",
+          "text": "This is a recipe for comparing or preparing coastal wave forcing, not evidence that the same correction works in another region. The future corrections assume the fitted historical relationship is transferable, and the checks on overlapping observations do not validate future conditions."
+        }
+      ]
+    },
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Computer Science Applications",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100451321&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.907,
+      "provisional": true
+    },
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "doi": "10.3390/rs18244316",
+    "year": 2026,
+    "title": "Hyperspectral Shoreline Extraction in Posidonia Banquette Environments",
+    "journal": "Remote Sensing",
+    "authors": [
+      "Sabrina Terracciano",
+      "Riccardo Brunetta",
+      "Juan Montes",
+      "Paolo Ciavola",
+      "Clara Armaroli"
+    ],
+    "citation": "Terracciano, S., Brunetta, R., Montes, J., Ciavola, P., & Armaroli, C. (2026). Hyperspectral Shoreline Extraction in Posidonia Banquette Environments. Remote Sensing, 18(24), 4316. https://doi.org/10.3390/rs18244316",
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-16",
+      "url": "https://api.crossref.org/works/10.3390/rs18244316"
+    },
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "PRISMA",
+      "hyperspectral imagery",
+      "Posidonia",
+      "waterline",
+      "observation uncertainty"
+    ],
+    "summary": "Two Sardinian beaches yielded shoreline-proxy RMSE ranges of 1.8–7.4 m at Arborea and 4.7–20.5 m at Mare Morto in two coincident satellite–field acquisitions.",
+    "findings": [
+      "Two Sardinian beaches yielded shoreline-proxy RMSE ranges of 1.8–7.4 m at Arborea and 4.7–20.5 m at Mare Morto in two coincident satellite–field acquisitions.",
+      "The clustering method can pick up a wet–dry or seagrass-deposit boundary rather than the instantaneous waterline; which proxy is extracted matters when assimilating observations."
+    ],
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.mdpi.com/2072-4292/18/24/4316",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Seagrass wrack can alter the spectrum of the beach enough that automatic methods follow a different boundary from the waterline. The study treats boundary definition and positional error as distinct questions."
+        },
+        {
+          "heading": "Materials and Methods",
+          "text": "At Arborea and Mare Morto, the team compared a spectral-profile method and K-means clustering on PRISMA imagery against RTK-GNSS field boundaries in May 2023 and April 2024. The evaluation distinguishes instantaneous waterlines, wet–dry lines and deposit boundaries and measures both positional errors and alongshore coverage."
+        },
+        {
+          "heading": "Results",
+          "text": "The best K-means results at Arborea gave 1.8 m RMSE, but for different proxies on the two dates. Across methods and proxies, errors were larger and more variable at Mare Morto, reaching 20.5 m."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Clustering can benefit from the spectral contrast of deposits while confusing which coast-parallel edge it follows. The profile method was more robust in less favourable imagery. Narrow beaches, cloud contamination, mixed pixels and georegistration still matter."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Validate not only the line position but which feature it represents before using it as a shoreline observation. Two coincident acquisitions at two sites cannot establish a general relationship between organic content and positional error."
+        }
+      ]
+    },
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth and Planetary Sciences (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=86430&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.011,
+      "provisional": true
+    },
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "doi": "10.1016/j.coastaleng.2026.105123",
+    "year": 2026,
+    "title": "Towards a robust approach for satellite-derived waterline definition in complex macrotidal beaches",
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Carlos Cabezas-Rabadán",
+      "Albert Gallego",
+      "Paula Gomes da Silva",
+      "Erica Pellón",
+      "Mª Carmen Millán",
+      "Jesús Palomar-Vázquez",
+      "Ana Silió-Calzada",
+      "Martínez Sánchez Jara",
+      "Josep E. Pardo-Pascual"
+    ],
+    "citation": "Cabezas-Rabadán, C., Gallego, A., Gomes da Silva, P., Pellón, E., Millán, M. C., Palomar-Vázquez, J., Silió-Calzada, A., Jara, M. S., & Pardo-Pascual, J. E. (2026). Towards a robust approach for satellite-derived waterline definition in complex macrotidal beaches. Coastal Engineering, 212, 105123. https://doi.org/10.1016/j.coastaleng.2026.105123",
+    "citations": {
+      "count": 2,
+      "source": "Crossref",
+      "asOf": "2026-12-16",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2026.105123"
+    },
+    "topics": [
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "Sentinel-2",
+      "El Puntal",
+      "Salinas",
+      "macrotidal beaches",
+      "waterline error"
+    ],
+    "summary": "Of 12 tested extraction combinations, SCoWI with modified Otsu was the most robust across El Puntal and Salinas, with RMSEs of 5.7 and 7.6 m respectively.",
+    "findings": [
+      "Of 12 tested extraction combinations, SCoWI with modified Otsu was the most robust across El Puntal and Salinas, with RMSEs of 5.7 and 7.6 m respectively.",
+      "Low and ebb tides at Salinas strongly affected errors; particular configurations could misclassify wet intertidal surfaces and produce biases beyond 50 m."
+    ],
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0378383926001778",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Automatic optical extraction can follow wet sand, foam or another shoreline proxy instead of the instantaneous waterline. This ambiguity is especially important on broad macrotidal beaches."
+        },
+        {
+          "heading": "Study setting and data",
+          "text": "The experiments contrast El Puntal and Salinas, two northern Spanish beaches with different hydrodynamics and intertidal morphology. The study uses 285 waterlines from Sentinel-2 scenes between 2015 and 2024."
+        },
+        {
+          "heading": "Methods",
+          "text": "Twelve spectral index and threshold combinations are tested against simultaneous manually interpreted Sentinel-2 waterlines. The reference interpretation itself is checked against very-high-resolution imagery at other European sites, rather than treated as perfect ground truth."
+        },
+        {
+          "heading": "Results",
+          "text": "SCoWI with modified Otsu provides stable cross-site performance: 5.7 m RMSE at El Puntal and 7.6 m at Salinas. Larger Salinas outliers depend on index and tidal state; water levels and wave effects do not affect every method equally."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Segmentation of water and land can matter more than subpixel contour refinement. Site-specific filters for unreliable scenes are preferable to assuming that one index is invariably best."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "An extraction workflow for energetic macrotidal beaches should validate local conditions and flag likely failures, particularly at low or ebb tide. The study evaluates instantaneous waterlines, not tidal normalization to a long-term shoreline datum."
+        }
+      ]
+    },
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.653,
+      "provisional": true
+    }
+  },
+  {
+    "doi": "10.1029/2026jc024108",
+    "year": 2026,
+    "title": "High‐Resolution Ensemble Projections of Extreme Ocean Wave Events for the Chinese Marginal Seas Under Different Global Warming Levels",
+    "journal": "Journal of Geophysical Research: Oceans",
+    "authors": [
+      "Hao Liu",
+      "Delei Li",
+      "Jianlong Feng",
+      "Ga‐Yeong Seo",
+      "Seung‐Ki Min",
+      "Yuchao Zhu",
+      "Jifeng Qi",
+      "Baoshu Yin"
+    ],
+    "citation": "Liu, H., Li, D., Feng, J., Seo, G. Y., Min, S. K., Zhu, Y., Qi, J., & Yin, B. (2026). High‐Resolution Ensemble Projections of Extreme Ocean Wave Events for the Chinese Marginal Seas Under Different Global Warming Levels. Journal of Geophysical Research: Oceans, 131(12), e2026JC024108. https://doi.org/10.1029/2026jc024108",
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-16",
+      "url": "https://api.crossref.org/works/10.1029/2026jc024108"
+    },
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "extreme wave events",
+      "regional climate ensemble",
+      "WAM",
+      "internal variability",
+      "uncertainty decomposition"
+    ],
+    "summary": "At higher warming levels, the ensemble projects stronger extreme wave events, especially in the East China Sea; the projected decline in frequency has much weaker model agreement.",
+    "findings": [
+      "At higher warming levels, the ensemble projects stronger extreme wave events, especially in the East China Sea; the projected decline in frequency has much weaker model agreement.",
+      "For the Chinese marginal seas studied, internal variability usually dominates uncertainty, while frequency is the exception highlighted by the authors."
+    ],
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2026JC024108",
+      "sections": [
+        {
+          "heading": "Question and approach",
+          "text": "The authors study extreme wave events in the Bohai, Yellow and East China seas at global warming levels from 1.5 to 4 °C. Six regional wind simulations force WAM at 0.1°, followed by multivariate adjustment of significant wave height and mean period."
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "Projected intensity tends to increase at higher warming, most consistently in the East China Sea. Frequency trends are less consistent across models. Internal variability accounts for 20–90% of estimated uncertainty depending on the quantity and setting; scenario differences contribute least in this ensemble."
+        },
+        {
+          "heading": "How to use it",
+          "text": "Intensity and event count should be evaluated separately. These values describe a specific regional ensemble, not a transferable uncertainty budget for other coasts."
+        }
+      ]
+    },
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 1.376,
+      "provisional": true
+    },
+    "publishedAt": "2026-11-26"
+  },
+  {
+    "doi": "10.1016/j.rsma.2026.105626",
+    "year": 2026,
+    "title": "Coastal evolution modeling through the coupling of longshore and cross-shore sediment transport processes: The IODA framework",
+    "journal": "Regional Studies in Marine Science",
+    "authors": [
+      "Ana Margarida Ferreira",
+      "Carlos Coelho",
+      "Paulo A. Silva"
+    ],
+    "citation": "Ferreira, A. M., Coelho, C., & Silva, P. A. (2026). Coastal evolution modeling through the coupling of longshore and cross-shore sediment transport processes: The IODA framework. Regional Studies in Marine Science, 103, 105626. https://doi.org/10.1016/j.rsma.2026.105626",
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-16",
+      "url": "https://api.crossref.org/works/10.1016/j.rsma.2026.105626"
+    },
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "IODA",
+      "coupled cross-shore and alongshore transport",
+      "beach nourishment",
+      "Costa Nova–Vagueira"
+    ],
+    "summary": "The IODA framework couples longshore transport with cross-shore bar, berm and dune dynamics in a reduced-complexity model.",
+    "findings": [
+      "The IODA framework couples longshore transport with cross-shore bar, berm and dune dynamics in a reduced-complexity model.",
+      "At the Portuguese study site, coupling improved the shoreline comparison relative to longshore-only runs; boundary treatment and nourishment influenced modeled sediment redistribution."
+    ],
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2352485526008819",
+      "sections": [
+        {
+          "heading": "Study design",
+          "text": "IODA combines the LTC and CS-Model approaches to represent alongshore and cross-shore exchange on multi-year timescales. Five surveys from 2018 to 2024 support a comparison at the nourished Costa Nova–Vagueira coast."
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "Observations show alternating erosion and accretion and contrasting nourishment responses. The coupled simulations reproduced shoreline changes better than runs with longshore transport alone; sediment inputs and boundary conditions affected redistribution."
+        },
+        {
+          "heading": "How to use it",
+          "text": "This is a useful structural comparison for combined-process shoreline models. The abstract does not establish a transferable improvement or supply enough information to infer the magnitude of the skill gain."
+        }
+      ]
+    },
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q2",
+      "category": "Aquatic Science",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100390177&tip=sid",
+      "dataset": "https://doi.org/10.5281/zenodo.22954453",
+      "score": 0.668,
+      "provisional": true
+    }
+  },
+  {
     "topics": [
       "wave-propagation"
     ],
