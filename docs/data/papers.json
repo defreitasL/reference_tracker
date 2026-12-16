@@ -1,5 +1,84 @@
 [
   {
+    "doi": "10.1016/j.aeolia.2026.101090",
+    "title": "A new ecomorphodynamic framework for process-based modeling that incorporates vegetation dynamics in coastal dune evolution",
+    "year": 2026,
+    "journal": "Aeolian Research",
+    "authors": [
+      "Bart van Westen",
+      "Christa van IJzendoorn",
+      "Jenny Hamilton",
+      "Meagan Wengrove",
+      "Sierd de Vries",
+      "Peter Ruggiero",
+      "Sally Hacker",
+      "Nicholas Cohn"
+    ],
+    "citation": "van Westen, B., van IJzendoorn, C., Hamilton, J., Wengrove, M., de Vries, S., Ruggiero, P., Hacker, S., & Cohn, N. (2026). A new ecomorphodynamic framework for process-based modeling that incorporates vegetation dynamics in coastal dune evolution. Aeolian Research, 77, 101090. https://doi.org/10.1016/j.aeolia.2026.101090",
+    "topics": [
+      "morphodynamics"
+    ],
+    "keywords": [
+      "AeoLiS",
+      "foredunes",
+      "vegetation feedbacks",
+      "sediment bypass",
+      "equifinality"
+    ],
+    "publishedAt": "2026-10-16",
+    "summary": "AeoLiS connects vegetation growth to sediment redistribution and dune change, with a calibrated test at five artificial foredune notches.",
+    "findings": [
+      "The implementation separates shoot height and density and allows sand to bypass vegetation, spreading deposition farther inland than when all transport is exposed to canopy shelter.",
+      "The calibrated Dutch case reproduced notch erosion totals reasonably closely (94,263 versus 91,887 m³ observed), but underestimated backdune deposition (172,095 versus 292,409 m³).",
+      "Different combinations of vegetation growth and sediment mobility can reproduce similar morphology, so the case demonstrates behaviour rather than predictive skill."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=18400156701&tip=sid",
+      "score": 1.031,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-16",
+      "url": "https://api.crossref.org/works/10.1016/j.aeolia.2026.101090"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://repository.tudelft.nl/file/File_f89c6033-6490-469e-8953-bad2ee2423d9",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "Dune shape depends on where vegetation slows airflow and traps sand, and plants respond differently to burial and exposure. The paper asks whether explicit feedbacks can replace a more static treatment of vegetation in process-based dune simulations."
+        },
+        {
+          "heading": "2 · New ecomorphodynamic framework",
+          "text": "The AeoLiS implementation treats shoot height and shoot density separately, distinguishes seed from clonal establishment, allows wind stress to recover downwind of plants, and divides transport into components that experience different canopy shelter."
+        },
+        {
+          "heading": "3 · Numerical experiments: Setup",
+          "text": "Idealized experiments isolate plant growth, shelter and sediment bypass before combining them in a simplified profile. The real-world illustration simulates a decade of change at five artificial notches in Zuid-Kennemerland, with sensitivity cases for growth and spreading."
+        },
+        {
+          "heading": "4 · Numerical experiments: Results",
+          "text": "The Dutch simulation reproduced the main pathway moving sand through notches and depositing it inland. Notch erosion totals were close, but backdune deposition was substantially underestimated. Faster growth could close the entrances prematurely; slower growth maintained transport corridors and expanded bare sand."
+        },
+        {
+          "heading": "5 · Discussion",
+          "text": "The available observations do not independently constrain all the parameters. Different mixes of sediment mobility and vegetation growth can give similar morphology, and missing groundwater and moisture effects limit interpretation in inland blowouts."
+        },
+        {
+          "heading": "6 · Conclusion",
+          "text": "The framework makes vegetation–sediment interactions testable within AeoLiS. The calibrated case is not an independent forecast validation; species-specific measurements and out-of-sample tests are needed for quantitative management predictions."
+        }
+      ]
+    }
+  },
+  {
     "doi": "10.1038/s41597-026-09045-7",
     "year": 2026,
     "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
