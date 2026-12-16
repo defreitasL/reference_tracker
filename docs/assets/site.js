@@ -69,10 +69,14 @@ function readingGuideFor(p) {
   const guide = p.readingGuide || (hasDoi(p.doi) && readingGuides[p.doi.toLowerCase()]);
   const source = validHttps(guide?.source);
   const scope = guide?.scope;
-  if (!source || !['full-text','abstract'].includes(scope)) return null;
+  if (!source || !['full-text','abstract','abstract-data'].includes(scope)) return null;
   const sections = Array.isArray(guide.sections) ? guide.sections.filter(x =>
     typeof x?.heading === 'string' && x.heading.trim() && typeof x?.text === 'string' && x.text.trim()) : [];
-  return sections.length ? {scope, source, sections} : null;
+  const sources = Array.isArray(guide.sources) ? guide.sources.flatMap(item => {
+    const url = validHttps(item?.url);
+    return url && typeof item?.label === 'string' && item.label.trim() ? [{label:item.label, url}] : [];
+  }) : [];
+  return sections.length ? {scope, source, sections, sources} : null;
 }
 
 function guideBlock(p) {
@@ -84,7 +88,8 @@ function guideBlock(p) {
     return section;
   }
   const full = guide.scope === 'full-text';
-  section.append(node('p',full ? 'Based on the full paper' : 'Based on the abstract only · not a full-text section summary','eyebrow'));
+  const combined = guide.scope === 'abstract-data';
+  section.append(node('p',full ? 'Based on the full paper' : combined ? 'Based on the abstract and companion data · full text not reviewed' : 'Based on the abstract only · not a full-text section summary','eyebrow'));
   for (const [index, item] of guide.sections.entries()) {
     const part = node('details');
     part.open = index === 0;
@@ -93,6 +98,15 @@ function guideBlock(p) {
     section.append(part);
   }
   section.append(link(full ? 'Read the full-text source ↗' : 'Read the abstract source ↗',guide.source));
+  if (guide.sources.length) {
+    const evidence = node('ul');
+    for (const item of guide.sources) {
+      const row = node('li');
+      row.append(link(item.label + ' ↗',item.url));
+      evidence.append(row);
+    }
+    section.append(evidence);
+  }
   return section;
 }
 
@@ -248,7 +262,7 @@ function makeCard(p, personal=false, sample=false) {
   meta.append(node('span',publicationLine(p)));
   if (mode === 'newsletter' && !sample) meta.append(node('span','Published '+formatDay(p.publishedAt)));
   const guide = readingGuideFor(p);
-  if (guide) meta.append(node('span',guide.scope === 'full-text' ? 'Full-text guide' : 'Abstract-only guide','badge personal-badge'));
+  if (guide) meta.append(node('span',guide.scope === 'full-text' ? 'Full-text guide' : guide.scope === 'abstract-data' ? 'Abstract + data guide' : 'Abstract-only guide','badge personal-badge'));
   const heading = node('h2');
   const trigger = node('button',p.title,'paper-trigger');
   trigger.type = 'button';

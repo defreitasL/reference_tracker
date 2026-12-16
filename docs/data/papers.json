@@ -794,30 +794,55 @@
       "transport components",
       "climate indices"
     ],
-    "summary": "A three-site comparison evaluates which transport mechanisms matter for shoreline predictions over more than a decade.",
+    "summary": "ShEPreMo tests whether explicit climate modulation adds decadal shoreline forecast skill beyond local forcing. The companion data make it possible to distinguish a calibration-only climate index from one informed by the full shoreline record.",
     "findings": [
-      "The comparison includes blind forecasts exceeding ten years. Climate variability had a persistent effect on the decadal change not explained by waves alone, but waves, water level and climate differed in relative importance. When reusing the companion data, distinguish a climate index fit using only the calibration interval from one fit over the whole record."
+      "The authors report that climate variability changed cross-shore and alongshore transport rates in a site-dependent way without switching the dominant transport process.",
+      "Narrabeen–Collaroy and Madeira each have published model runs with no explicit climate modulation and with two composite indices: one fit using calibration-period shoreline observations and one fit using the whole record. Only the calibration-period fit is independent of held-out shoreline observations at the index-fitting step.",
+      "At Madeira Beach, the USGS metadata report held-out RMSE ranges of 4.0–6.4 m (no explicit modulation), 4.2–8.1 m (calibration-only index) and 4.1–7.2 m (whole-record index). The overlap and the reported skill ranges do not support a blanket claim that adding the index improved every forecast.",
+      "Ontonagon is a lake-shoreline comparison with large water-level variability. The public release documents the climate-unmodified run there; it does not provide the same three-way test as the ocean sites."
     ],
     "publishedAt": "2026-11-11",
     "readingGuide": {
-      "scope": "abstract",
-      "source": "https://pubs.usgs.gov/publication/70283950",
+      "scope": "abstract-data",
+      "source": "https://usgs.gov/publications/climate-modulated-sediment-transport-processes-decadal-shoreline-evolution-across",
+      "sources": [
+        {
+          "label": "USGS companion data and model outputs",
+          "url": "https://doi.org/10.5066/P1TDIJVV"
+        },
+        {
+          "label": "Narrabeen–Collaroy site metadata and metrics",
+          "url": "https://cmgds.marine.usgs.gov/catalog/spcmsc/Narrabeen_Collaroy_Beach_AUS_predictions_metadata.html"
+        },
+        {
+          "label": "Madeira Beach site metadata and metrics",
+          "url": "https://cmgds.marine.usgs.gov/catalog/spcmsc/Madeira_Beach_FL_predictions_metadata.html"
+        },
+        {
+          "label": "Ontonagon site metadata",
+          "url": "https://cmgds.marine.usgs.gov/catalog/spcmsc/Ontonagon_MI_predictions_metadata.html"
+        }
+      ],
       "sections": [
         {
-          "heading": "Question addressed",
-          "text": "An equilibrium model can track beach movement over individual energetic events and still miss its slower trajectory. The authors ask whether waves alone explain the decadal component, or whether climate and water levels also need to enter the sediment-transport description."
+          "heading": "Research question and study sites",
+          "text": "A model that tracks short-lived storm erosion and recovery can still miss a beach’s slower drift. The authors ask whether local waves and water levels are sufficient to explain longer trajectories, or whether the rates of cross-shore and alongshore sediment transport also need explicit climate modulation. The comparison spans Narrabeen–Collaroy (an exposed Australian embayment), Madeira Beach (a lower-energy Florida barrier coast) and Ontonagon (a Lake Superior shoreline with substantial water-level variability)."
         },
         {
-          "heading": "Study design reported",
-          "text": "The reduced-complexity model is tested across an exposed Australian embayment (Narrabeen–Collaroy), a lower-energy Florida barrier island (Madeira Beach) and a Michigan lake frontage with large water-level changes (Ontonagon). The analysis separates short fluctuations from slower evolution and includes blind forecasts exceeding ten years."
+          "heading": "Model components and climate experiment",
+          "text": "The reduced-complexity ShEPreMo outputs separate cross-shore and alongshore transport, shoreline response to water levels, and an unresolved contribution. The climate-modified ocean runs use a PCA-based composite index to modulate both transport terms. The Australian metadata identify ENSO, IOD, MJO and SAM among the input indices. The baseline omits explicit index-based modulation; it is not climate-free, because observed or reconstructed local forcing can already carry climate variability. Ontonagon’s public metadata document only the climate-unmodified model."
         },
         {
-          "heading": "Main result reported",
-          "text": "The authors conclude that the persistent evolution cannot be explained by waves alone at these sites; water levels and climate modulation also help explain long-term transport. The comparison matters for long holdouts: comparable short-term skill does not establish a model's ability to recover decadal change."
+          "heading": "Validation design: which runs are independent?",
+          "text": "Narrabeen–Collaroy was calibrated from January 1980 to June 1997 and tested from July 1997 to October 2014. Madeira and Ontonagon were calibrated from January 2000 to June 2011 and tested from July 2011 to December 2022. At the two ocean sites, the ‘partial’ index uses shoreline observations from calibration only; the ‘whole’ index uses shoreline observations from the full record. The latter informs the predictor with held-out observations at the index-fitting step, so it is a retrospective sensitivity comparison, not equally strong evidence of blind forecast skill. These are historical holdouts, not tests of unknown future wave or water-level inputs."
         },
         {
-          "heading": "What is not established by the abstract",
-          "text": "Site-by-site error metrics, the climate predictors and the relative contribution of each forcing are not quantified here; the paper and its companion USGS data release are needed to judge those details."
+          "heading": "Results: compare sites and scores",
+          "text": "The authors’ published key points report that modulation changed transport rates without changing which mechanism dominated, and that its influence varied with setting. At Narrabeen, the calibration-only climate run had a held-out RMSE of 6.8–12.4 m and skill of 0.39–0.75 across transects. At Madeira, held-out RMSE and skill were 4.0–6.4 m and 0.38–0.52 without explicit modulation, 4.2–8.1 m and 0.38–0.57 for the calibration-only climate index, and 4.1–7.2 m and 0.27–0.60 for the whole-record index. These are ranges across transects, not paired improvements or uncertainty intervals. The USGS composite skill score combines agreement, Mielke’s lambda and a normalized loss; it is not interchangeable with RMSE."
+        },
+        {
+          "heading": "What to reuse in shoreline modelling",
+          "text": "Use the baseline and calibration-only variant as a matched-transect benchmark, and assess long-term trend and shorter variability separately. Fit any climate-index construction and model tuning inside each training window; the whole-record version is useful as a sensitivity check, not as the main validation score. For model-component uncertainty, the published component series offer a way to ask whether a similar shoreline trajectory can arise from different transport balances; the component outputs themselves are model estimates, not direct observations. The USGS release provides input series, calibrated settings, and NetCDF outputs for calibration and forecast periods. The article’s full methods and figures were not independently reviewed."
         }
       ]
     },
@@ -850,7 +875,8 @@
       "asOf": "2026-12-14",
       "url": "https://api.crossref.org/works/10.1029/2026jc024208"
     },
-    "citation": "Sogut, E., Sogut, D. V., Palmsten, M. L., Vitousek, S. F., Ashton, A. D., Doran, K. S., & Splinter, K. D. (2026). Climate‐Modulated Sediment Transport Processes in Decadal Shoreline Evolution Across Contrasting Coasts. Journal of Geophysical Research: Oceans, 131(11), e2026JC024208. https://doi.org/10.1029/2026jc024208"
+    "citation": "Sogut, E., Sogut, D. V., Palmsten, M. L., Vitousek, S. F., Ashton, A. D., Doran, K. S., & Splinter, K. D. (2026). Climate‐Modulated Sediment Transport Processes in Decadal Shoreline Evolution Across Contrasting Coasts. Journal of Geophysical Research: Oceans, 131(11), e2026JC024208. https://doi.org/10.1029/2026jc024208",
+    "featureNote": "A useful benchmark for long shoreline holdouts: compare the baseline against a climate index fit without test-period shoreline observations, and check errors and slow trends separately."
   },
   {
     "topics": [
