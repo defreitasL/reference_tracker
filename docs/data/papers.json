@@ -4294,5 +4294,470 @@
       "asOf": "2026-12-10",
       "url": "https://api.crossref.org/works/10.1029/1998jc900123"
     }
+  },
+  {
+    "doi": "10.3389/fmars.2026.2053454",
+    "title": "Multi-decadal shoreline evolution around coastal structures in Cyprus",
+    "year": 2026,
+    "journal": "Frontiers in Marine Science",
+    "authors": [
+      "Sotia Demetriade",
+      "Dimitris Stagonas"
+    ],
+    "citation": "Demetriade, S., & Stagonas, D. (2026). Multi-decadal shoreline evolution around coastal structures in Cyprus. Frontiers in Marine Science, 13, 2053454. https://doi.org/10.3389/fmars.2026.2053454",
+    "topics": [
+      "shoreline-monitoring",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "historical shorelines",
+      "positional uncertainty",
+      "breakwaters",
+      "Cyprus"
+    ],
+    "publishedAt": "2026-12-17",
+    "summary": "Robinson gained about 15,642 m², concentrated behind breakwaters, even though its median transect change remained close to zero.",
+    "findings": [
+      "Robinson gained about 15,642 m², concentrated behind breakwaters, even though its median transect change remained close to zero.",
+      "The historical and satellite records matched trend class for 56 of 65 paired transects, mostly stable; the satellite sampling could not resolve short compartments.",
+      "No matched unprotected controls were available, so changes cannot be attributed to the structures alone."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100790929&tip=sid",
+      "score": 0.959,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-19",
+      "url": "https://api.crossref.org/works/10.3389/fmars.2026.2053454"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2053454/full",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper asks how shoreline patterns are arranged around works, not which defence type works best."
+        },
+        {
+          "heading": "Study setting and data",
+          "text": "Six historical shorelines from 1963–2019 and construction records cover five Cyprus sites. Wave, sediment and independent Landsat-derived records provide context."
+        },
+        {
+          "heading": "Methodology",
+          "text": "Transect rates were compared within construction phases and functional sectors, then combined with polygon-based net area change. Sensitivity tests varied the nominal positional uncertainty around ±2 m."
+        },
+        {
+          "heading": "Results",
+          "text": "Coral Bay accreted updrift and Limassol eroded downdrift beyond measurement uncertainty. At Robinson, short lee-side gains were visible in the area total but not the median transect."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Coarse satellite sampling and the broad stable class explain why agreement at site scale does not guarantee local agreement. Two sites lacked pre-construction records."
+        },
+        {
+          "heading": "Conclusions",
+          "text": "Use a pre-construction baseline and monitor individual sediment compartments. Evidence supports spatial patterns of change, not a causal ranking of structures."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.3389/fmars.2026.2039374",
+    "title": "Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure",
+    "year": 2026,
+    "journal": "Frontiers in Marine Science",
+    "authors": [
+      "Ayse Nur Karayel",
+      "Milad Zabihi Kooykheily",
+      "Michael O’Shea",
+      "Fiona Cawkwell",
+      "Jimmy Murphy"
+    ],
+    "citation": "Karayel, A. N., Zabihi Kooykheily, M., O’Shea, M., Cawkwell, F., & Murphy, J. (2026). Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure. Frontiers in Marine Science, 13, 2039374. https://doi.org/10.3389/fmars.2026.2039374",
+    "topics": [
+      "wave-climate",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "Ireland",
+      "MIKE 21 SW",
+      "headland sheltering",
+      "hindcast"
+    ],
+    "publishedAt": "2026-12-17",
+    "summary": "Modelled wave-height reductions were about 26–49% at headlands and 44–93% in bays; the overlap shows that landform class alone does not determine shelter.",
+    "findings": [
+      "Modelled wave-height reductions were about 26–49% at headlands and 44–93% in bays; the overlap shows that landform class alone does not determine shelter.",
+      "At the sole validation buoy, significant wave-height RMSE was 0.281 m over January–August 2022.",
+      "Across 17 regional pairs, separation broadly tracked height contrast, but pairs at similar distances differed substantially; the regressions were descriptive."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100790929&tip=sid",
+      "score": 0.959,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-19",
+      "url": "https://api.crossref.org/works/10.3389/fmars.2026.2039374"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/full",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "Tests whether straight-line separation explains contrasts in nearshore wave heights along irregular headland–bay coasts."
+        },
+        {
+          "heading": "Study area",
+          "text": "Cork offers exposed and sheltered sites, including Bantry Bay, where the only in-domain validation buoy was located."
+        },
+        {
+          "heading": "Materials and methods",
+          "text": "An hourly MIKE 21 SW hindcast for 2000–2023 used ERA5 winds and Copernicus wave boundaries. It sampled 1,543 points along the 15 m contour; 24 groups and 17 pairs characterised exposure contrasts."
+        },
+        {
+          "heading": "Results",
+          "text": "Sheltered bays often attenuated more strongly, but ranges overlapped. A Kinsale experiment showed larger contrasts at greater separation, with bathymetry adjusted as part of the test; it is not an isolated distance effect."
+        },
+        {
+          "heading": "Discussion",
+          "text": "Geometry, orientation and offshore shelter affect exposure independently of distance. One semi-sheltered buoy cannot validate the mapped field everywhere; the model did not resolve low-frequency harbour oscillations."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The regional comparisons are useful for choosing exposure points but do not validate universal distance curves or estimate ride quality."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.3390/jmse14242464",
+    "title": "Analysis of Wave Climate Conditions Along the Mediterranean Coast of Israel",
+    "year": 2026,
+    "journal": "Journal of Marine Science and Engineering",
+    "authors": [
+      "Michael Sladkevich",
+      "Anna Levin",
+      "Daniel Drori",
+      "Andrey Zavadsky"
+    ],
+    "citation": "Sladkevich, M., Levin, A., Drori, D., & Zavadsky, A. (2026). Analysis of Wave Climate Conditions Along the Mediterranean Coast of Israel. Journal of Marine Science and Engineering, 14(24), 2464. https://doi.org/10.3390/jmse14242464",
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "directional buoys",
+      "wave extremes",
+      "seasonality",
+      "Mediterranean"
+    ],
+    "publishedAt": "2026-12-17",
+    "summary": "Neither 30-year record showed a significant trend in annual mean wave height or annual mean wave power.",
+    "findings": [
+      "Neither 30-year record showed a significant trend in annual mean wave height or annual mean wave power.",
+      "Annual maximum wave height rose significantly only at Ashdod in an individual test (0.024 m/year, p = 0.042); multiple testing tempers that result.",
+      "Fitted 100-year wave heights differed by method and site: 7.2–7.8 m at Ashdod versus 7.8–9.0 m at Haifa."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q2",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100830140&tip=sid",
+      "score": 0.605,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-19",
+      "url": "https://api.crossref.org/works/10.3390/jmse14242464"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.mdpi.com/2077-1312/14/24/2464",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The authors revisit the eastern Mediterranean nearshore wave climate using consistent directional observations at two locations."
+        },
+        {
+          "heading": "Materials and methods",
+          "text": "Directional buoys at approximately 24 m depth provided 30 hydrological years from 1994 to 2024. The study analyses seasonal wave statistics, Sen slopes and Mann–Kendall tests, and extremes using annual maxima and peaks over threshold."
+        },
+        {
+          "heading": "Results",
+          "text": "Mean heights were 0.82 m at Ashdod and 0.86 m at Haifa. The larger Haifa waves shifted toward westerly directions, and uniform three-hour sampling yielded lower return levels than sampling interval maxima."
+        },
+        {
+          "heading": "Summary and conclusions",
+          "text": "Estimate extremes separately from mean climate. Finite records, data gaps, storm selection and sampling limit confidence in century-scale return levels."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1175/jtech-d-26-0004.1",
+    "title": "High-Resolution Nearshore Wave Direction Retrievals from X-Band Radar Using an Adapted Slope-Array Method",
+    "year": 2026,
+    "journal": "Journal of Atmospheric and Oceanic Technology",
+    "authors": [
+      "Kaley C. Mudd",
+      "William C. O’Reilly",
+      "Sean Celona",
+      "Merrick Haller",
+      "Pieter Smit",
+      "Sophia T. Merrifield"
+    ],
+    "citation": "Mudd, K. C., O’Reilly, W. C., Celona, S., Haller, M., Smit, P., & Merrifield, S. T. (2026). High-Resolution Nearshore Wave Direction Retrievals from X-Band Radar Using an Adapted Slope-Array Method. Journal of Atmospheric and Oceanic Technology, 43(12), 1433–1453. https://doi.org/10.1175/jtech-d-26-0004.1",
+    "topics": [
+      "wave-propagation",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "X-band radar",
+      "wave direction",
+      "refraction",
+      "Point Sal"
+    ],
+    "publishedAt": "2026-12-04",
+    "summary": "At Point Sal, the adapted radar slope array produced 12 m directional estimates versus 543 m for the 3-D FFT method.",
+    "findings": [
+      "At Point Sal, the adapted radar slope array produced 12 m directional estimates versus 543 m for the 3-D FFT method.",
+      "Against the Spotter buoy, directional RMSE was 13° for the quality-controlled slope-array method and 11° for 3-D FFT.",
+      "The finer slope-array maps were closer to the spectral refraction model, even though pointwise buoy RMSE was not lower."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=13549&tip=sid",
+      "score": 0.906,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-19",
+      "url": "https://api.crossref.org/works/10.1175/jtech-d-26-0004.1"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://journals.ametsoc.org/view/journals/atot/43/12/JTECH-D-26-0004.1.xml",
+      "sections": [
+        {
+          "heading": "Question",
+          "text": "Can a four-point method originally used for pressure sensors resolve bathymetrically driven changes in wave direction from X-band radar backscatter?"
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "The California comparison used a buoy, a spectral refraction model and a conventional FFT retrieval. Screening weak signals was part of the method; the main advantage was spatial detail rather than lower error at the buoy. This is wave-direction evidence, not a test of peel angle or ride quality."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1175/jtech-d-25-0137.1",
+    "title": "UAS-Based Mapping of Nearshore Bathymetry Using PIV–POD under Complex Wave Conditions",
+    "year": 2026,
+    "journal": "Journal of Atmospheric and Oceanic Technology",
+    "authors": [
+      "Ting-Chu Wu",
+      "Alec Torres-Freyermuth",
+      "Kuang-An Chang"
+    ],
+    "citation": "Wu, T.-C., Torres-Freyermuth, A., & Chang, K.-A. (2026). UAS-Based Mapping of Nearshore Bathymetry Using PIV–POD under Complex Wave Conditions. Journal of Atmospheric and Oceanic Technology, 43(11), 1371–1386. https://doi.org/10.1175/jtech-d-25-0137.1",
+    "topics": [
+      "shoreline-monitoring",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "drone video",
+      "bathymetry inversion",
+      "breaking-wave celerity",
+      "Sisal"
+    ],
+    "publishedAt": "2026-11-17",
+    "summary": "At Sisal, drone imagery provided breaker speeds inside the surf zone and wavelengths and periods outside it to estimate depth with currents accounted for.",
+    "findings": [
+      "At Sisal, drone imagery provided breaker speeds inside the surf zone and wavelengths and periods outside it to estimate depth with currents accounted for.",
+      "GPS comparisons gave a 0.20 m RMSE where depths were less than 1.5 m; the quoted accuracy does not extend to the offshore reconstruction.",
+      "The authors demonstrated inversion for kh < 1.2 under the sampled conditions."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=13549&tip=sid",
+      "score": 0.906,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-19",
+      "url": "https://api.crossref.org/works/10.1175/jtech-d-25-0137.1"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://journals.ametsoc.org/view/journals/atot/43/11/JTECH-D-25-0137.1.xml",
+      "sections": [
+        {
+          "heading": "Question",
+          "text": "Can complementary analyses of drone video estimate nearshore depth during short-crested, high-angle sea-breeze waves at a low-energy barred beach?"
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "The method combines particle image velocimetry of breaking crests with decomposition of wave patterns outside the breakers, then inverts wave dispersion. The strongest quantitative validation is the shallow-water comparison at Sisal."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.aeolia.2026.101088",
+    "title": "Anatomy of foredunes progradation: successive phases of erosion and recovery related to storm scarping and post-event reconstruction (Normandy, France)",
+    "authors": [
+      "N. Robin",
+      "J. Baumann",
+      "P. A. Hesp",
+      "M. Schuster",
+      "M. Bano",
+      "J. R. Dujardin",
+      "P. Duringer"
+    ],
+    "year": 2026,
+    "journal": "Aeolian Research",
+    "citation": "Robin, N., Baumann, J., Hesp, P. A., Schuster, M., Bano, M., Dujardin, J. R., & Duringer, P. (2026). Anatomy of foredunes progradation: successive phases of erosion and recovery related to storm scarping and post-event reconstruction (Normandy, France). Aeolian Research, 77, 101088. https://doi.org/10.1016/j.aeolia.2026.101088",
+    "topics": [
+      "morphodynamics"
+    ],
+    "keywords": [
+      "foredunes",
+      "storm response",
+      "aeolian sediment transport"
+    ],
+    "summary": "Ground-penetrating radar and trenching in western Cotentin distinguish storm-cut surfaces from the deposits laid down as the dune rebuilt.",
+    "findings": [
+      "Ground-penetrating radar and trenching in western Cotentin distinguish storm-cut surfaces from the deposits laid down as the dune rebuilt.",
+      "Collapsed sand blocks and debris fans were later covered by inclined layers; crest accumulation and near-horizontal deposits mark renewed dune growth."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=18400156701&tip=sid",
+      "score": 1.031,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-19",
+      "url": "https://api.crossref.org/works/10.1016/j.aeolia.2026.101088"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S1875963726000583",
+      "sections": [
+        {
+          "heading": "Question",
+          "text": "Can internal dune layers record the sequence of erosion and recovery after known storms?"
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "Radar and trench observations from Normandy show that storms left steep-topped concave erosion surfaces. Slumped deposits were then covered by windblown sediment, with crest growth and subsequent progradation recorded separately."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.aeolia.2026.101063",
+    "title": "Suspended aeolian sand transport across a remobilized coastal dune system, Zuid-Kennemerland, The Netherlands",
+    "authors": [
+      "O. Verhage",
+      "S. M. Arens",
+      "C. J. Beets",
+      "J. B. W. Stuut",
+      "G. van Zijl",
+      "M. A. Prins"
+    ],
+    "year": 2026,
+    "journal": "Aeolian Research",
+    "citation": "Verhage, O., Arens, S. M., Beets, C. J., Stuut, J. B. W., van Zijl, G., & Prins, M. A. (2026). Suspended aeolian sand transport across a remobilized coastal dune system, Zuid-Kennemerland, The Netherlands. Aeolian Research, 77, 101063. https://doi.org/10.1016/j.aeolia.2026.101063",
+    "topics": [
+      "morphodynamics"
+    ],
+    "keywords": [
+      "foredunes",
+      "storm response",
+      "aeolian sediment transport"
+    ],
+    "summary": "Storm intervals accounted for up to 89% of captured suspended sand at some inland locations, and deposition was detected 1,200 m inland of the foredune.",
+    "findings": [
+      "Storm intervals accounted for up to 89% of captured suspended sand at some inland locations, and deposition was detected 1,200 m inland of the foredune.",
+      "Captured loads fell downwind of widening foredune notches but grew behind migrating depositional lobes of reactivated parabolic dunes."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=18400156701&tip=sid",
+      "score": 1.031,
+      "provisional": true
+    },
+    "citations": {
+      "count": 1,
+      "source": "Crossref",
+      "asOf": "2026-12-19",
+      "url": "https://api.crossref.org/works/10.1016/j.aeolia.2026.101063"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.sciencedirect.com/science/article/pii/S1875963726000339",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "text": "The paper asks how remobilisation changes the pathways by which wind carries sand from a restored foredune into the hinterland."
+        },
+        {
+          "heading": "Research area",
+          "text": "The Noordwest Natuurkern project cut five notches and remobilised three parabolic dunes in winter 2012–13 at Zuid-Kennemerland."
+        },
+        {
+          "heading": "Methods",
+          "text": "Fifteen elevated sand traps tracked suspended transport for about a decade alongside wind series, satellite delineation of bare-sand lobes and elevation-model volume estimates."
+        },
+        {
+          "heading": "Results",
+          "text": "Notches and migrating lobes showed contrasting trajectories, while the largest measured storm contributions were inland. The depositional lobes did not all expand at the same rate or in the same direction."
+        },
+        {
+          "heading": "Discussion",
+          "text": "The alignment of migrating lobes and increases in downstream captures is consistent with linked transport pathways. Uneven sampling in parts of the network limits comparisons; sand traps record local suspended load, not a full sediment budget."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Remobilised corridors can carry sediment well beyond the foredune; models should account for episodic suspension when estimating inland redistribution."
+        }
+      ]
+    }
   }
 ]
