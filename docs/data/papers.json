@@ -4759,5 +4759,797 @@
         }
       ]
     }
+  },
+  {
+    "doi": "10.3390/rs18244421",
+    "title": "Sea Wave Reconstruction in Coastal Areas by Using a Wave Radar System",
+    "year": 2026,
+    "journal": "Remote Sensing",
+    "authors": [
+      "Gianmarco Lunghi",
+      "Francesco Serafino"
+    ],
+    "citation": "Lunghi, G., & Serafino, F. (2026). Sea Wave Reconstruction in Coastal Areas by Using a Wave Radar System. Remote Sensing, 18(24), 4421. https://doi.org/10.3390/rs18244421",
+    "topics": [
+      "wave-propagation",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "X-band radar",
+      "wave elevation",
+      "inverse problem",
+      "variable bathymetry",
+      "phase-resolved wave fields"
+    ],
+    "publishedAt": "2026-12-20",
+    "summary": "Partitioned regularized inversion reconstructs radar-derived wave elevation fields in variable-depth coastal waters under linear wave assumptions.",
+    "findings": [
+      "Partitioned regularized inversion reconstructs radar-derived wave elevation fields in variable-depth coastal waters under linear wave assumptions.",
+      "In a synthetic constant-depth 2D experiment, elevation correlation averaged 0.808 and RMSE was 0.133 m.",
+      "Livorno field imagery had mean spectral-amplitude correlation 0.708 against simulations; no co-located independent phase-resolved elevation measurements were available."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth and Planetary Sciences (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=86430&tip=sid",
+      "score": 1.011,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.3390/rs18244421"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.mdpi.com/2072-4292/18/24/4421",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "Radar backscatter is not a direct measurement of sea surface height. The study aims to retrieve space-time elevation fields rather than only wave statistics."
+        },
+        {
+          "heading": "2 · Surface simulations",
+          "text": "Directional spectra and depth maps generate synthetic wave fields, providing exact simulated reference elevations."
+        },
+        {
+          "heading": "3 · Radar acquisition",
+          "text": "Tilt and shadowing distort the signal; the inversion concentrates on illuminated regions."
+        },
+        {
+          "heading": "4 · Inversion",
+          "text": "Regularization constrains a harmonic decomposition satisfying linear dispersion; locally constant-depth subdomains allow application over irregular bathymetry."
+        },
+        {
+          "heading": "5 · One-dimensional tests",
+          "text": "Depth variability motivates adaptive partitioning, and a calibration factor adjusts recovered amplitudes."
+        },
+        {
+          "heading": "6 · Two-dimensional tests",
+          "text": "Synthetic tests examine orientation and seabed dependence; the constant-depth case yields 0.133 m RMSE."
+        },
+        {
+          "heading": "7 · Field imagery",
+          "text": "Livorno radar amplitudes are scaled with offshore buoy Hs. Spectral agreement is compared without phase alignment; limited shoreline and shadowed-region performance remains."
+        },
+        {
+          "heading": "8 · Conclusions",
+          "text": "The approach is promising outside the nonlinear breaking zone; field comparisons are consistency checks, not pointwise validation."
+        }
+      ]
+    },
+    "featureNote": "A possible observation method for local wave fields, but not a direct surf-break or peel-angle validation."
+  },
+  {
+    "doi": "10.3390/jmse14242462",
+    "title": "WA-WAVE: Western Australia Warning and Assessment for Vulnerability to Extremes",
+    "year": 2026,
+    "journal": "Journal of Marine Science and Engineering",
+    "authors": [
+      "Mohamed M. Abouelnasr",
+      "Shasha Wang",
+      "Kumari Gamage"
+    ],
+    "citation": "Abouelnasr, M. M., Wang, S., & Gamage, K. (2026). WA-WAVE: Western Australia Warning and Assessment for Vulnerability to Extremes. Journal of Marine Science and Engineering, 14(24), 2462. https://doi.org/10.3390/jmse14242462",
+    "topics": [
+      "wave-propagation",
+      "wave-climate",
+      "coastal-hazards"
+    ],
+    "keywords": [
+      "coastal early warning",
+      "nearshore propagation",
+      "reef",
+      "calibration",
+      "runup",
+      "sea level"
+    ],
+    "publishedAt": "2026-12-17",
+    "summary": "The Perth prototype translates offshore forecasts into nearshore wave and empirical runup estimates; Rottnest Island buoy Hs RMSE is 0.408 m during 2025 calibration and 0.419 m in August 2026 validation.",
+    "findings": [
+      "The Perth prototype translates offshore forecasts into nearshore wave and empirical runup estimates; Rottnest Island buoy Hs RMSE is 0.408 m during 2025 calibration and 0.419 m in August 2026 validation.",
+      "The effective friction parameter and depth cap can compensate for omitted processes, including premature attenuation of long-period swells.",
+      "Combined high-water scenarios are deterministic stress tests, not present-day joint-probability return levels."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q2",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100830140&tip=sid",
+      "score": 0.605,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.3390/jmse14242462"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.mdpi.com/2077-1312/14/24/2462",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "The prototype targets rapid localized coastal hazard screening using offshore forecast forcing rather than expensive fully coupled storm simulations."
+        },
+        {
+          "heading": "2 · Materials and methods",
+          "text": "A stationary spectral energy solver propagates directional spectra over bathymetry, with bulk friction and breaking. An empirical runup calculation follows shoreline extraction. Parameters are fitted against one buoy, with a later month reserved for evaluation."
+        },
+        {
+          "heading": "3 · Results and discussion",
+          "text": "Fixed-parameter Hs error was 0.419 m over August 2026; removing dissipative terms homogenizes predicted exposure along the coast. Extreme wave-plus-SLR cases illustrate sensitivity, not probabilistic design events."
+        },
+        {
+          "heading": "4 · Conclusions",
+          "text": "Computational efficiency is useful for operational screening. Missing currents, wave interactions and local validation constrain transfer; the effective dissipation coefficient is not a directly identified physical property."
+        }
+      ]
+    },
+    "featureNote": "Relevant to fast local wave-climate tools and compensation between parameters and omitted physics."
+  },
+  {
+    "doi": "10.1007/s42241-026-0104-z",
+    "title": "Wave characteristics in Macao coastal waters with special reference to wave evolution during Typhoons Yagi and Ragasa",
+    "year": 2026,
+    "journal": "Journal of Hydrodynamics",
+    "authors": [
+      "Yibin Liu",
+      "Jie Hu",
+      "Adrian C. H. Lai",
+      "Joseph H. W. Lee"
+    ],
+    "citation": "Liu, Y., Hu, J., Lai, A. C. H., & Lee, J. H. W. (2026). Wave characteristics in Macao coastal waters with special reference to wave evolution during Typhoons Yagi and Ragasa. Journal of Hydrodynamics. https://doi.org/10.1007/s42241-026-0104-z",
+    "topics": [
+      "wave-climate",
+      "wave-propagation"
+    ],
+    "keywords": [
+      "Macao",
+      "Pearl River Estuary",
+      "swell",
+      "wave spectra",
+      "typhoon",
+      "FVCOM-SWAVE"
+    ],
+    "publishedAt": "2026-12-17",
+    "summary": "One year of buoy observations at Hac Sa and Kau Yi Chau reveals distinct short-period and long-period wave regimes.",
+    "findings": [
+      "One year of buoy observations at Hac Sa and Kau Yi Chau reveals distinct short-period and long-period wave regimes.",
+      "Model-derived spectra indicate sustained swell during Yagi, versus a transition toward local wind waves as Ragasa approached."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Mechanical Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=28521&tip=sid",
+      "score": 0.856,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.1007/s42241-026-0104-z"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://link.springer.com/article/10.1007/s42241-026-0104-z",
+      "sections": [
+        {
+          "heading": "Question (abstract)",
+          "text": "How do local and remotely generated waves combine near the Pearl River Estuary, including during typhoons?"
+        },
+        {
+          "heading": "Data and approach (abstract)",
+          "text": "The authors describe monthly and seasonal buoy statistics, joint height-period distributions, swell tracing, and coupled FVCOM-SWAVE calculations for two storms."
+        },
+        {
+          "heading": "Reported findings (abstract)",
+          "text": "Both stations show bimodal period distributions, with longer waves especially common in autumn and winter. The simulated spectra show contrasting contributions from swell and wind sea during Yagi and Ragasa."
+        },
+        {
+          "heading": "Reading caution",
+          "text": "A single annual observational record does not establish a long-term climate trend. Full methods and model error metrics are not available in the abstract."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.3389/fmars.2026.2014757",
+    "title": "Non-stationary typhoon wave climate can amplify design-life exceedance risk in the northern South China Sea",
+    "year": 2026,
+    "journal": "Frontiers in Marine Science",
+    "authors": [
+      "Yu Chen",
+      "Feifan Fang",
+      "Liangsheng Zhu"
+    ],
+    "citation": "Chen, Y., Fang, F., & Zhu, L. (2026). Non-stationary typhoon wave climate can amplify design-life exceedance risk in the northern South China Sea. Frontiers in Marine Science, 13, 2014757. https://doi.org/10.3389/fmars.2026.2014757",
+    "topics": [
+      "wave-climate",
+      "coastal-hazards",
+      "statistics"
+    ],
+    "keywords": [
+      "nonstationary extremes",
+      "ERA5",
+      "Poisson-Gumbel",
+      "bootstrap",
+      "return period",
+      "typhoons"
+    ],
+    "publishedAt": "2026-12-02",
+    "summary": "For a 100-year wave standard over 50 years, fitted risk increases at about 49% of 1,750 cells under the chosen scale-varying model, but no cell passes multiple-testing correction.",
+    "findings": [
+      "For a 100-year wave standard over 50 years, fitted risk increases at about 49% of 1,750 cells under the chosen scale-varying model, but no cell passes multiple-testing correction.",
+      "East of the Pearl River Estuary, median reliability-equivalent height adjustments are 7.1% with the endpoint fixed and 15.5% with trend persistence; uncertainty intervals include no change.",
+      "The results depend strongly on model form and sampling; wave-threshold exceedance is not structural failure."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100790929&tip=sid",
+      "score": 0.959,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.3389/fmars.2026.2014757"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2014757/full",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "A fixed historical return level does not necessarily retain the same lifetime exceedance probability if the distribution changes."
+        },
+        {
+          "heading": "2 · Data and methods",
+          "text": "The analysis uses ERA5 Hs, 1979–2024, and cyclone tracks. Compound event-frequency/intensity models compare stationary conditions with a frozen fitted endpoint and continued scale trend. Shared-year bootstrap draws retain dependence across grid cells."
+        },
+        {
+          "heading": "3 · Results",
+          "text": "The illustrative increases concentrate in northern waters. Regional estimates carry broad intervals, and none of the conditional scale-trend tests survives false-discovery-rate correction."
+        },
+        {
+          "heading": "4 · Discussion",
+          "text": "Results are sensitive to event-selection radius, extreme-value specification and reanalysis biases; trend persistence is a scenario assumption."
+        },
+        {
+          "heading": "5 · Conclusions",
+          "text": "Risk-equivalent design heights support location screening, not definitive adjustment of engineering standards without local validation."
+        }
+      ]
+    },
+    "featureNote": "A useful caution for interpreting non-stationary wave-climate risk and uncertainty."
+  },
+  {
+    "doi": "10.3390/jmse14222164",
+    "title": "Wave Dissipation and Directional Processes as Key Controls in XBeach Hydrodynamic Calibration",
+    "year": 2026,
+    "journal": "Journal of Marine Science and Engineering",
+    "authors": [
+      "Isabella Casadei",
+      "Renata Archetti"
+    ],
+    "citation": "Casadei, I., & Archetti, R. (2026). Wave Dissipation and Directional Processes as Key Controls in XBeach Hydrodynamic Calibration. Journal of Marine Science and Engineering, 14(22), 2164. https://doi.org/10.3390/jmse14222164",
+    "topics": [
+      "wave-propagation",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "XBeach surfbeat",
+      "calibration",
+      "wave friction",
+      "wave direction",
+      "multi-metric evaluation"
+    ],
+    "publishedAt": "2026-11-14",
+    "summary": "In three northern Adriatic storms, changing wave friction from 0.2 to 0.02 materially improved the model; explicit directional propagation modestly improved current direction.",
+    "findings": [
+      "In three northern Adriatic storms, changing wave friction from 0.2 to 0.02 materially improved the model; explicit directional propagation modestly improved current direction.",
+      "Validated wave height RMSE was 0.11–0.20 m across stations and storms, while current speed and direction errors remained important.",
+      "Wave-current coupling did not help this setup and introduced numerical instability; do not generalize this result to other sites."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q2",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100830140&tip=sid",
+      "score": 0.605,
+      "provisional": true
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.mdpi.com/2077-1312/14/22/2164",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "XBeach surfbeat offers a compromise between spectral and phase-resolving models; evaluating waves alone can hide circulation errors."
+        },
+        {
+          "heading": "2 · Study area and data",
+          "text": "The Ravenna sandy coast was sampled using a directional offshore buoy and two shallower ADCPs during Bora and Scirocco conditions."
+        },
+        {
+          "heading": "3 · Materials and methods",
+          "text": "Parameter configurations are compared using normalized RMSE, bias, MAE and correlation; wave and current measurements receive time-aligned treatment."
+        },
+        {
+          "heading": "4 · Results",
+          "text": "Wave friction dominates height response. Directional options affect current directions, and tested wave-current interaction becomes unstable."
+        },
+        {
+          "heading": "5 · Discussion",
+          "text": "The preferred parameter choice depends on weighting and physical plausibility; sparse storms and sites limit independent evaluation."
+        },
+        {
+          "heading": "6 · Conclusions",
+          "text": "Joint hydrodynamic metrics improve transparency in site-specific tuning. The study does not resolve individual short-wave crests."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.coastaleng.2026.104954",
+    "title": "A generalized method based on transfer learning and human-in-the-loop for wave-by-wave identification of nearshore wave breaking patterns",
+    "year": 2026,
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Francisco J. Sáez",
+      "Patricio A. Catalán",
+      "Carlos Valle",
+      "A. Spicer Bak",
+      "Raúl P. Flores",
+      "Florent Fournier",
+      "Sebastián Veliz"
+    ],
+    "citation": "Sáez, F. J., Catalán, P. A., Valle, C., Bak, A. S., Flores, R. P., Fournier, F., & Veliz, S. (2026). A generalized method based on transfer learning and human-in-the-loop for wave-by-wave identification of nearshore wave breaking patterns. Coastal Engineering, 206, 104954. https://doi.org/10.1016/j.coastaleng.2026.104954",
+    "topics": [
+      "wave-propagation",
+      "shoreline-monitoring"
+    ],
+    "keywords": [
+      "wave breaking",
+      "roller segmentation",
+      "U-Net",
+      "transfer learning",
+      "video",
+      "human in the loop"
+    ],
+    "summary": "The Wave Breaking Detector adapts a Duck-trained U-Net to other imagery using limited initial annotations and iterative expert correction.",
+    "findings": [
+      "The Wave Breaking Detector adapts a Duck-trained U-Net to other imagery using limited initial annotations and iterative expert correction.",
+      "The authors report wave-breaking identification accuracy of 80–90% across Duck, Maipo River mouth and Palavas-les-Flots, including challenging lighting and wave-structure interactions."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 3,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2026.104954"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378383926000086",
+      "sections": [
+        {
+          "heading": "Question (abstract and publisher excerpts)",
+          "text": "Can a common segmentation pipeline track short-lived breaking rollers across contrasting sites with fewer manual labels?"
+        },
+        {
+          "heading": "Approach (abstract and publisher excerpts)",
+          "text": "Previously learned weights are refined using transfer learning and user feedback. Fixed-camera or aerial images can characterize roller occurrence and geometry."
+        },
+        {
+          "heading": "Reported findings (abstract)",
+          "text": "Reported accuracies vary by site from 80% to 90%; the abstract describes qualitative robustness under difficult image conditions."
+        },
+        {
+          "heading": "Reading caution",
+          "text": "A roller detector is an observation proxy. No inference of proven peel-angle, breaking height or ride-length accuracy follows from the reported detection metric."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1029/2026jf009384",
+    "title": "Process-Based Modeling of Coastal Dune Blowout Initiation, Development, and Stabilization",
+    "year": 2026,
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "authors": [
+      "Bruno Castelle",
+      "Sierd de Vries",
+      "Olivier Burvingt",
+      "Alexandre Nicolae Lerma",
+      "Patrick Hesp"
+    ],
+    "citation": "Castelle, B., de Vries, S., Burvingt, O., Nicolae Lerma, A., & Hesp, P. (2026). Process-Based Modeling of Coastal Dune Blowout Initiation, Development, and Stabilization. Journal of Geophysical Research: Earth Surface, 131(9), e2026JF009384. https://doi.org/10.1029/2026jf009384",
+    "topics": [
+      "morphodynamics"
+    ],
+    "keywords": [
+      "AeoLiS",
+      "foredunes",
+      "blowouts",
+      "vegetation",
+      "ecomorphodynamics",
+      "sediment transport"
+    ],
+    "publishedAt": "2026-09-01",
+    "summary": "In idealized AeoLiS runs, uneven vegetation coverage initiates blowout development even without initial topographic irregularities.",
+    "findings": [
+      "In idealized AeoLiS runs, uneven vegetation coverage initiates blowout development even without initial topographic irregularities.",
+      "Wind strength, slope and vegetation control activation, while vegetation vertical growth governs stabilization; stochastic spreading produces divergent landforms."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "score": 1.437,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.1029/2026jf009384"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2026JF009384",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "The study tests why formerly uniform foredunes develop preferential pathways for wind-driven sediment loss and landward deposition."
+        },
+        {
+          "heading": "2 · Methods",
+          "text": "Idealized dune simulations couple sediment transport, evolving elevation and vegetation height, establishment and lateral expansion. Parameter experiments isolate controls."
+        },
+        {
+          "heading": "3 · Results",
+          "text": "Small gaps in vegetation promote erosion and downwind lobes; subsequent incipient seaward dune formation and plant recolonization can stabilize depressions."
+        },
+        {
+          "heading": "4 · Discussion",
+          "text": "Stochastic establishment, wind direction variability and species differences limit transfer. Constant high winds and fast growth accelerate simulated development relative to natural decades."
+        },
+        {
+          "heading": "5 · Conclusions",
+          "text": "Blowouts emerge from coupled biotic and abiotic feedback. The simulations suggest hypotheses for field tests rather than calibrated predictions of recovery times."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1029/2025jc022340",
+    "title": "Multidecadal Oscillation Masks Ocean Wave Climate Trends in 75-Year Global Wave Hindcast",
+    "year": 2026,
+    "journal": "Journal of Geophysical Research: Oceans",
+    "authors": [
+      "Tomoya Shimura",
+      "Nobuhito Mori",
+      "Takuya Miyashita"
+    ],
+    "citation": "Shimura, T., Mori, N., & Miyashita, T. (2026). Multidecadal Oscillation Masks Ocean Wave Climate Trends in 75-Year Global Wave Hindcast. Journal of Geophysical Research: Oceans, 131(4), e2025JC022340. https://doi.org/10.1029/2025jc022340",
+    "topics": [
+      "wave-climate"
+    ],
+    "keywords": [
+      "JRA-3Q",
+      "WAVEWATCH III",
+      "multidecadal variability",
+      "ERA5",
+      "climate indices",
+      "trend uncertainty"
+    ],
+    "publishedAt": "2026-03-30",
+    "summary": "North Pacific wave-height trends reverse between 1948–1984 and 1985–2022, yielding little net trend over 75 years.",
+    "findings": [
+      "North Pacific wave-height trends reverse between 1948–1984 and 1985–2022, yielding little net trend over 75 years.",
+      "Southern Ocean wave heights increase, with slower growth in the later interval; trends covary with atmospheric circulation indices.",
+      "ERA5 agreement with satellite-era observations is stronger, but changing assimilation can contaminate long-record wave trends."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Oceanography",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038511&tip=sid",
+      "score": 1.376,
+      "provisional": true
+    },
+    "citations": {
+      "count": 4,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.1029/2025jc022340"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025JC022340",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "Short historical trend estimates are hard to reconcile with future projections and may sample part of a low-frequency oscillation."
+        },
+        {
+          "heading": "2 · Data and hindcast",
+          "text": "An unstructured WAVEWATCH III hindcast uses JRA-3Q atmospheric forcing from 1948–2022. ERA5, satellite altimetry and buoy measurements provide comparison."
+        },
+        {
+          "heading": "3 · Results",
+          "text": "North Pacific Hs reverses trend signs between periods; North Pacific Index and Southern Annular Mode track regional variability. At 138 of 210 buoy locations, hindcast Hs correlation exceeds 0.9."
+        },
+        {
+          "heading": "4 · Discussion on comparison with observations",
+          "text": "Changing satellite coverage and reanalysis assimilation can distort trends; the study examines the sampling problem using the longer hindcast."
+        },
+        {
+          "heading": "5 · Conclusions",
+          "text": "Assess timescale and forcing consistency before attributing observed trends to long-term climate change. The study does not resolve future projection discrepancies."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.coastaleng.2025.104856",
+    "title": "Predicting shoreline changes using deep learning techniques with Bayesian optimisation",
+    "year": 2026,
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Tharindu Manamperi",
+      "Alma Rahat",
+      "Doug Pender",
+      "Demetra Cristaudo",
+      "Rob Lamb",
+      "Harshinie Karunarathna"
+    ],
+    "citation": "Manamperi, T., Rahat, A., Pender, D., Cristaudo, D., Lamb, R., & Karunarathna, H. (2026). Predicting shoreline changes using deep learning techniques with Bayesian optimisation. Coastal Engineering, 203, 104856. https://doi.org/10.1016/j.coastaleng.2025.104856",
+    "topics": [
+      "shoreline-modelling",
+      "optimization"
+    ],
+    "keywords": [
+      "LSTM",
+      "CNN-LSTM",
+      "Bayesian optimization",
+      "Hasaki",
+      "ensemble forecasting",
+      "observation frequency"
+    ],
+    "publishedAt": "2025-08-16",
+    "summary": "Autoregressive models that include the antecedent shoreline slightly outperform wave-only inputs at Hasaki.",
+    "findings": [
+      "Autoregressive models that include the antecedent shoreline slightly outperform wave-only inputs at Hasaki.",
+      "Seasonal decomposition and reduced residual fluctuations improve performance against the corresponding processed shoreline targets; two-week sampling performs comparably to weekly at this site.",
+      "Means of selected hyperparameter-trial models provide useful alternatives to a single optimized model; their envelopes are not posterior credible intervals."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 6,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104856"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://cronfa.swansea.ac.uk/Record/cronfa70210/Download/70210__35198__8ed141ed6a8e49f7861db72b15930a4a.pdf",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "The study examines recurrent neural networks for monthly-to-interannual shoreline forecasting and sensitivity to input and target data quality."
+        },
+        {
+          "heading": "2 · Study site and data",
+          "text": "Weekly profiles and wave forcing at Hasaki span 1987–2018; the final two years are reserved for testing."
+        },
+        {
+          "heading": "3 · Methods",
+          "text": "LSTM and CNN-LSTM architectures are trained using either Hs/Tp or also previous shoreline estimates. Bayesian hyperparameter search uses cross-validation and a modified Mielke loss."
+        },
+        {
+          "heading": "4 · Results and discussion",
+          "text": "Autoregression modestly improves predictions. Ensemble means smooth weekly fluctuations; seasonal filtering improves fit to smoothed targets and can narrow model spread. Coarser sampling degrades performance."
+        },
+        {
+          "heading": "5 · Concluding remarks",
+          "text": "Observation resolution, noise definition and model diversity matter for forecasts. Hyperparameter optimization is not Bayesian posterior calibration; independent site transfer remains untested."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.oceaneng.2025.124117",
+    "title": "Nearshore wave breaking limit for gentle bottom slopes",
+    "year": 2026,
+    "journal": "Ocean Engineering",
+    "authors": [
+      "Siyu Liu",
+      "Guangxue Li",
+      "Lulu Qiao",
+      "Jiejun Yang",
+      "Xiangdong Wang"
+    ],
+    "citation": "Liu, S., Li, G., Qiao, L., Yang, J., & Wang, X. (2026). Nearshore wave breaking limit for gentle bottom slopes. Ocean Engineering, 348, 124117. https://doi.org/10.1016/j.oceaneng.2025.124117",
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "depth-induced breaking",
+      "breaker index",
+      "gentle slope",
+      "field observations",
+      "Yellow River Delta"
+    ],
+    "summary": "Field observations at the Yellow River Delta show H/d approaching 1 during extremes, exceeding a conventional 0.78 threshold.",
+    "findings": [
+      "Field observations at the Yellow River Delta show H/d approaching 1 during extremes, exceeding a conventional 0.78 threshold.",
+      "A slope-dependent upper envelope fitted to 16,624 observations applies to beds gentler than 1/200; the authors report a 31.8% improvement in estimates for waves above 5 m at relative depths below 0.2 versus the conventional 0.78 threshold."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=28339&tip=sid",
+      "score": 1.524,
+      "provisional": true
+    },
+    "citations": {
+      "count": 3,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.1016/j.oceaneng.2025.124117"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0029801825037990",
+      "sections": [
+        {
+          "heading": "Question (abstract)",
+          "text": "Do existing depth-limited breaking criteria underestimate individual extreme waves over very gently sloping shelves?"
+        },
+        {
+          "heading": "Reported approach (abstract)",
+          "text": "The authors examine measured relative wave heights and seabed slope and fit a revised asymptotic upper limit for slopes below 1/200."
+        },
+        {
+          "heading": "Reported findings (abstract)",
+          "text": "Near-unity H/d observations challenge a fixed 0.78 cap. The revised criterion places breaking in shallower water in their comparison."
+        },
+        {
+          "heading": "Reading caution",
+          "text": "A field-derived upper limit for individual wave heights on mild beds is not a universally validated significant-wave-height breaking coefficient or a surf-quality metric."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.coastaleng.2025.104933",
+    "title": "Influence of Posidonia oceanica accumulation on beach morphodynamics: A remote sensing study",
+    "year": 2026,
+    "journal": "Coastal Engineering",
+    "authors": [
+      "S. Terracciano",
+      "J. Montes",
+      "R. Brunetta",
+      "P. Cabrita",
+      "P. Ciavola",
+      "C. Armaroli"
+    ],
+    "citation": "Terracciano, S., Montes, J., Brunetta, R., Cabrita, P., Ciavola, P., & Armaroli, C. (2026). Influence of Posidonia oceanica accumulation on beach morphodynamics: A remote sensing study. Coastal Engineering, 205, 104933. https://doi.org/10.1016/j.coastaleng.2025.104933",
+    "topics": [
+      "shoreline-monitoring",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "Posidonia banquettes",
+      "SAET",
+      "CoastSat",
+      "dune toe",
+      "Arborea",
+      "satellite shorelines"
+    ],
+    "publishedAt": "2025-12-17",
+    "summary": "The Arborea beach study combines approximately 68 years of aerial shoreline positions with higher-frequency satellite mapping of the waterline and seagrass accumulations.",
+    "findings": [
+      "The Arborea beach study combines approximately 68 years of aerial shoreline positions with higher-frequency satellite mapping of the waterline and seagrass accumulations.",
+      "For the tested scenes, SAET with AWEInsh gave mean RMSE 3.30 m against RTK waterline versus 13.62 m for CoastSat with its default MNDWI; algorithms and index settings both differ.",
+      "Shoreline advance alone cannot distinguish wrack deposition from actual sand accretion; dune toe observations help identify vulnerable reaches."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 5,
+      "source": "Crossref",
+      "asOf": "2026-12-22",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2025.104933"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://rodin.uca.es/bitstream/handle/10498/41192/1-s2.0-S0378383925002388-main.pdf?isAllowed=y&sequence=1",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "Seagrass wrack can shape beach and dune evolution while complicating the meaning of optically retrieved shorelines."
+        },
+        {
+          "heading": "2 · Materials and methods",
+          "text": "Arborea in the Gulf of Oristano is divided into sectors; aerial photography, satellite waterlines, field references and wave conditions support analysis across timescales."
+        },
+        {
+          "heading": "3 · Results",
+          "text": "Longer records show contrasting sector erosion and accumulation. Satellite-derived positions capture short-lived shifts alongside dune-toe changes and storm exposure."
+        },
+        {
+          "heading": "4 · Discussion",
+          "text": "SAET with a selected index outperformed default CoastSat in the examined wrack-affected imagery, but the comparison does not isolate algorithm effects. Shoreline advance may be organic rather than mineral sediment."
+        },
+        {
+          "heading": "5 · Conclusions",
+          "text": "Combined time series and dune-toe diagnostics offer better monitoring context. Independent topographic observations are needed to separate wrack and sand volume changes."
+        }
+      ]
+    }
   }
 ]
