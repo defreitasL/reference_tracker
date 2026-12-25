@@ -5551,5 +5551,502 @@
         }
       ]
     }
+  },
+  {
+    "doi": "10.1029/2025jf009083",
+    "title": "An Equilibrium Shoreline Model for Combined Longshore and Cross-Shore Transport",
+    "year": 2026,
+    "journal": "Journal of Geophysical Research: Earth Surface",
+    "authors": [
+      "Sean Vitousek",
+      "Mohsen Taherkhani",
+      "Erdinc Sogut",
+      "Yongjing Mao",
+      "Kristen Splinter",
+      "Margaret L. Palmsten",
+      "Peter Ruggiero"
+    ],
+    "citation": "Vitousek, S., Taherkhani, M., Sogut, E., Mao, Y., Splinter, K., Palmsten, M. L., & Ruggiero, P. (2026). An Equilibrium Shoreline Model for Combined Longshore and Cross-Shore Transport. Journal of Geophysical Research: Earth Surface, 131(12), e2025JF009083. https://doi.org/10.1029/2025jf009083",
+    "topics": [
+      "shoreline-modelling",
+      "morphodynamics"
+    ],
+    "keywords": [
+      "equilibrium shoreline models",
+      "convolution",
+      "longshore transport",
+      "cross-shore transport",
+      "beach rotation",
+      "one-line model"
+    ],
+    "publishedAt": "2026-12-22",
+    "summary": "The proposed formulation represents the cross-shore and alongshore contributions through distinct weighted histories of wave energy and direction.",
+    "findings": [
+      "The proposed formulation represents the cross-shore and alongshore contributions through distinct weighted histories of wave energy and direction.",
+      "The authors relate the alongshore component mathematically to one-line shoreline theory for beaches with lateral boundaries.",
+      "The abstract reports successful, efficient simulations and describes compatibility with supplementary processes, including changing water levels and sediment availability."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth-Surface Processes",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101038509&tip=sid",
+      "score": 1.437,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-25",
+      "url": "https://api.crossref.org/works/10.1029/2025jf009083"
+    },
+    "featureNote": "A particularly relevant theoretical benchmark for separating cross-shore and rotational shoreline responses; not an uncertainty decomposition.",
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2025JF009083",
+      "sections": [
+        {
+          "heading": "Question",
+          "text": "Can the equilibrium-model framework describe transport in both directions while retaining the simplicity of a compact wave-driven model?"
+        },
+        {
+          "heading": "Abstract-based approach",
+          "text": "Two parameterized convolution terms describe changes associated with incident energy and direction. Their sum recasts the response in terms of temporal memory rather than treating each wave condition independently."
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "The paper reports agreement in idealized and observed examples and a connection between the alongshore term and one-line theory in bounded beaches."
+        },
+        {
+          "heading": "Relevance and evidence limits",
+          "text": "A useful comparison when constructing separate response components, but the abstract does not establish parameter identifiability, uncertainty coverage, validation scores or how the model handles interactions between components. The full article is not publicly available from the source consulted."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1029/2026gl124401",
+    "title": "Barrier Vulnerability Following Outwash: A Balance of Overwash and Dune Gap Recovery",
+    "year": 2026,
+    "journal": "Geophysical Research Letters",
+    "authors": [
+      "A. G. Van Blunk",
+      "K. A. Anarde",
+      "A. B. Murray",
+      "L. J. Moore",
+      "C. R. Sherwood"
+    ],
+    "citation": "Van Blunk, A. G., Anarde, K. A., Murray, A. B., Moore, L. J., & Sherwood, C. R. (2026). Barrier Vulnerability Following Outwash: A Balance of Overwash and Dune Gap Recovery. Geophysical Research Letters, 53(24), e2026GL124401. https://doi.org/10.1029/2026gl124401",
+    "topics": [
+      "morphodynamics",
+      "coastal-hazards"
+    ],
+    "keywords": [
+      "CASCADE",
+      "Barrier3D",
+      "outwash",
+      "overwash",
+      "dune recovery",
+      "sediment retention",
+      "storm sequences"
+    ],
+    "publishedAt": "2026-12-20",
+    "summary": "With slower dune growth, simulated 100-year drowning frequencies were 15%, 62% and 89% for complete, half and zero nearshore sediment retention, respectively; none drowned without outwash.",
+    "findings": [
+      "With slower dune growth, simulated 100-year drowning frequencies were 15%, 62% and 89% for complete, half and zero nearshore sediment retention, respectively; none drowned without outwash.",
+      "Retained sand buffers shoreline recession and favors dune rebuilding. Faster dune closure can reduce sediment delivery to the barrier interior through overwash."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Geophysics",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=27962&tip=sid",
+      "score": 1.949,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-25",
+      "url": "https://api.crossref.org/works/10.1029/2026gl124401"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124401?af=R",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "Bay-driven seaward flows cut channels through dunes and can remove large sediment volumes. Earlier models omit this feedback."
+        },
+        {
+          "heading": "2 · Implementing outwash in CASCADE",
+          "text": "The authors extend Barrier3D with seaward flow routing, lateral dune erosion and shoreface deposition, tuning on three domains and testing a fourth with Hurricane Dorian observations at North Core Banks."
+        },
+        {
+          "heading": "3 · Initial conditions and scenarios",
+          "text": "They vary retained washout sediment and dune-growth rates in 100 synthetic century-long storm sequences on a 500 m segment, prescribing potential outwash at 20-year intervals."
+        },
+        {
+          "heading": "4 · Results",
+          "text": "Differences after one event are modest but accumulate as the next storm encounters different dune gaps. Faster regrowth reduces later outwash, with a tradeoff in landward sediment delivery."
+        },
+        {
+          "heading": "5 · Discussion and conclusions",
+          "text": "Retention and storm sequencing matter over decades. The simulations simplify vegetation recovery, sediment-deposit geometry and alongshore exchange; imposed event spacing is not an estimated natural recurrence."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.3389/fmars.2026.1952449",
+    "title": "Spatiotemporal shoreline and sea level dynamics along the Kenyan coast (2000–2024): patterns of erosion, accretion, and spatial autocorrelation",
+    "year": 2026,
+    "journal": "Frontiers in Marine Science",
+    "authors": [
+      "James Mbugua",
+      "Harison K. Kipkulei",
+      "George Watene",
+      "Obed Ogega",
+      "Kennedy Osuka-Edeye",
+      "David Obura"
+    ],
+    "citation": "Mbugua, J., Kipkulei, H. K., Watene, G., Ogega, O., Osuka-Edeye, K., & Obura, D. (2026). Spatiotemporal shoreline and sea level dynamics along the Kenyan coast (2000–2024): patterns of erosion, accretion, and spatial autocorrelation. Frontiers in Marine Science, 13, 1952449. https://doi.org/10.3389/fmars.2026.1952449",
+    "topics": [
+      "shoreline-monitoring",
+      "morphodynamics",
+      "statistics"
+    ],
+    "keywords": [
+      "Landsat",
+      "DSAS",
+      "spatial autocorrelation",
+      "weighted regression",
+      "positional uncertainty",
+      "sea-level variability"
+    ],
+    "publishedAt": "2026-11-19",
+    "summary": "National mean movement of +9.45 m concealed opposing zone-scale trends; Tana–Manda averaged −0.92 m/year.",
+    "findings": [
+      "National mean movement of +9.45 m concealed opposing zone-scale trends; Tana–Manda averaged −0.92 m/year.",
+      "Shoreline rates were spatially clustered (Moran’s I = 0.866); the coarse regional sea-level predictors did not explain the spatial variation at their native resolution."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Aquatic Science",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100790929&tip=sid",
+      "score": 0.959,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-25",
+      "url": "https://api.crossref.org/works/10.3389/fmars.2026.1952449"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1952449/full",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "The study targets geographically uneven shoreline trends and the danger of representing a long coast by one average."
+        },
+        {
+          "heading": "2 · Methodology",
+          "text": "Annual Landsat-derived positions for 2000–2024 incorporate registration and tidal-position uncertainties, approximately 40–68 m per epoch."
+        },
+        {
+          "heading": "3 · Data analysis",
+          "text": "DSAS intersects 12,455 transects across approximately 400 km. Inverse-variance weighting, spatial autocorrelation and spatial regression test rate patterns and associations against 47 coastal GLORYS cells."
+        },
+        {
+          "heading": "4 · Results",
+          "text": "Kilifi and Kwale–Mombasa show mean accretion; Tana–Manda erodes. Local clusters coexist with weak or nonsignificant regressions on regional sea-level trend and variability."
+        },
+        {
+          "heading": "5 · Discussion, implications and limitations",
+          "text": "This is a spatial association study, not a causal attribution. Coarse sea-level and slope inputs, omission of setup and runup, and cross-bay neighborhood links constrain the interpretation."
+        },
+        {
+          "heading": "6 · Conclusion",
+          "text": "Use geographically resolved monitoring with uncertainty-aware rates; national averages alone hide locally important changes."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.srs.2026.100507",
+    "title": "Functional data-based estimation of coastal erosion and accretion at Playa Salguero using J-Net Dynamic",
+    "year": 2026,
+    "journal": "Science of Remote Sensing",
+    "authors": [
+      "J. M. Ramírez Sánchez",
+      "F. L. Hernández Torres",
+      "S. Zollini"
+    ],
+    "citation": "Ramírez Sánchez, J. M., Hernández Torres, F. L., & Zollini, S. (2026). Functional data-based estimation of coastal erosion and accretion at Playa Salguero using J-Net Dynamic. Science of Remote Sensing, 14, 100507. https://doi.org/10.1016/j.srs.2026.100507",
+    "topics": [
+      "shoreline-monitoring",
+      "shoreline-modelling",
+      "statistics"
+    ],
+    "keywords": [
+      "PlanetScope",
+      "J-Net Dynamic",
+      "DSAS",
+      "functional kriging",
+      "prediction uncertainty",
+      "shoreline extraction"
+    ],
+    "publishedAt": null,
+    "summary": "Using 58 PlanetScope images over 2016–2025, the authors combine image-derived shorelines, DSAS change metrics and functional kriging.",
+    "findings": [
+      "Using 58 PlanetScope images over 2016–2025, the authors combine image-derived shorelines, DSAS change metrics and functional kriging.",
+      "During 2023–2025, 37.30% of transects accreted and mean net movement reached +2.01 m, although erosion remained widespread.",
+      "Predictive uncertainty is conditional on the extracted shoreline observations; it does not propagate all measurement errors."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Earth and Planetary Sciences (miscellaneous)",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101170018&tip=sid",
+      "score": 1.897,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-25",
+      "url": "https://api.crossref.org/works/10.1016/j.srs.2026.100507"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2666017226001458",
+      "sections": [
+        {
+          "heading": "Question",
+          "text": "Can the shoreline be analyzed as a continuous spatial function instead of only a set of independent transects?"
+        },
+        {
+          "heading": "Abstract-based methods",
+          "text": "At Playa Salguero, image processing and conventional shoreline metrics are integrated with a functional representation and one-year-ahead universal functional kriging."
+        },
+        {
+          "heading": "Abstract findings and limitations",
+          "text": "The method distinguishes spatially heterogeneous erosion and accretion and provides conditional probabilistic scenarios. The internal temporal check is not independent validation of satellite extraction or future position. Coincidence with groin construction does not establish causality."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.coastaleng.2026.105121",
+    "title": "Experimental investigation of breaker indices and breaker types for irregular waves propagating over constant-sloped and barred coastal profiles",
+    "year": 2026,
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Bjarke Eltard Larsen",
+      "Athanasios Petridis"
+    ],
+    "citation": "Larsen, B. E., & Petridis, A. (2026). Experimental investigation of breaker indices and breaker types for irregular waves propagating over constant-sloped and barred coastal profiles. Coastal Engineering, 212, 105121. https://doi.org/10.1016/j.coastaleng.2026.105121",
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "breaker index",
+      "Iribarren number",
+      "plunging breakers",
+      "spilling breakers",
+      "wave flume",
+      "barred profiles"
+    ],
+    "publishedAt": "2026-08-03",
+    "summary": "More than 8,000 recorded breaking events reveal substantial variability in local breaking height/depth ratio and breaker type under identical incoming sea states.",
+    "findings": [
+      "More than 8,000 recorded breaking events reveal substantial variability in local breaking height/depth ratio and breaker type under identical incoming sea states.",
+      "Plunging events tend to have higher breaking ratios, and depth-adjusted slope averaged upstream improves classification on nonuniform profiles.",
+      "Slope-aware Battjes–Janssen and Goda formulations reproduce mean observed ratios; the new formulation improves low-relative-height cases."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 0,
+      "source": "Crossref",
+      "asOf": "2026-12-25",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2026.105121"
+    },
+    "readingGuide": {
+      "scope": "full-text",
+      "source": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/465772042/1-s2.0-S0378383926001754-main.pdf",
+      "sections": [
+        {
+          "heading": "1 · Introduction",
+          "text": "The work distinguishes observed incipient breaking from coefficients calibrated indirectly against bulk wave statistics."
+        },
+        {
+          "heading": "2 · Experimental setup and data treatment",
+          "text": "Ten irregular-wave forcing conditions are applied to four sandy profiles in a narrow DTU flume; synchronized cameras identify breaking events and gauges recover individual heights and periods."
+        },
+        {
+          "heading": "3 · Results and analysis",
+          "text": "Both spilling and plunging occur across the profiles. Accounting for upstream slope over about half a wavelength and local relative wave height helps describe spatial variation."
+        },
+        {
+          "heading": "4 · Discussion",
+          "text": "The fitted relationships require independent testing; a direction-aware slope definition is needed for two-dimensional applications."
+        },
+        {
+          "heading": "5 · Conclusion",
+          "text": "Variable-depth breaker parameterization is promising for nearshore models. The dataset is available at https://doi.org/10.11583/DTU.31483423; it does not measure along-crest peel angle or ride length."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.coastaleng.2026.105100",
+    "title": "Effects of coral degradation on irregular wave transformation over reef–lagoon systems",
+    "year": 2026,
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Xinran Ji",
+      "Hao Wang",
+      "Daoru Wang",
+      "Li Zou",
+      "Jinxuan Li"
+    ],
+    "citation": "Ji, X., Wang, H., Wang, D., Zou, L., & Li, J. (2026). Effects of coral degradation on irregular wave transformation over reef–lagoon systems. Coastal Engineering, 212, 105100. https://doi.org/10.1016/j.coastaleng.2026.105100",
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "reef roughness",
+      "coral cover",
+      "wave breaking",
+      "reef lagoon",
+      "wave transmission",
+      "bottom friction"
+    ],
+    "publishedAt": null,
+    "summary": "In flume tests, loss of coral cover weakened breaking and dissipation, increasing wave heights within the lagoon.",
+    "findings": [
+      "In flume tests, loss of coral cover weakened breaking and dissipation, increasing wave heights within the lagoon.",
+      "The authors report that bottom friction dominates reef-flat energy loss and increases with coral cover; a lagoon-height parameterization obtained R² = 0.96 in the study."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 1,
+      "source": "Crossref",
+      "asOf": "2026-12-25",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2026.105100"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378383926001547",
+      "sections": [
+        {
+          "heading": "Question",
+          "text": "How does changing coral cover alter the transformation of irregular incident waves through a reef and lagoon?"
+        },
+        {
+          "heading": "Abstract-based approach",
+          "text": "Physical tests with realistic printed coral geometries compare cover conditions; the model parameterizes wave transmission using incoming conditions and cover."
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "The reported experiments show reduced dissipation and greater transmitted wave height after degradation. The reported model fit is not evidence of accuracy at an independent natural reef."
+        },
+        {
+          "heading": "Relevance",
+          "text": "Useful background for testing the role of roughness versus reef geometry in wave simulations. This article addresses dissipation and lagoon waves, not recreational wave quality or ride metrics."
+        }
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.coastaleng.2026.105126",
+    "title": "Wave-attenuating and wave-induced loading performances of an artificial reef with realistic coral canopies: Implications for optimal deployment",
+    "year": 2026,
+    "journal": "Coastal Engineering",
+    "authors": [
+      "Yu Yao",
+      "Zhengjiang Tang",
+      "Conghao Xu",
+      "Chenguang Liu",
+      "Changbo Jiang"
+    ],
+    "citation": "Yao, Y., Tang, Z., Xu, C., Liu, C., & Jiang, C. (2026). Wave-attenuating and wave-induced loading performances of an artificial reef with realistic coral canopies: Implications for optimal deployment. Coastal Engineering, 212, 105126. https://doi.org/10.1016/j.coastaleng.2026.105126",
+    "topics": [
+      "wave-propagation"
+    ],
+    "keywords": [
+      "artificial reefs",
+      "coral canopy",
+      "wave attenuation",
+      "reef-flat geometry",
+      "secondary breaking",
+      "turbulence"
+    ],
+    "publishedAt": null,
+    "summary": "Laboratory and numerical comparisons indicate a strong dependence of energy loss and wave-induced loads on the artificial reef’s position.",
+    "findings": [
+      "Laboratory and numerical comparisons indicate a strong dependence of energy loss and wave-induced loads on the artificial reef’s position.",
+      "Under the tested conditions a mid-flat location gave a better attenuation–loading compromise; secondary breaking and partial standing-wave resonance help explain the outcome."
+    ],
+    "ranking": {
+      "system": "SJR",
+      "year": 2025,
+      "quartile": "Q1",
+      "category": "Ocean Engineering",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=15041&tip=sid",
+      "score": 1.653,
+      "provisional": true
+    },
+    "citations": {
+      "count": 2,
+      "source": "Crossref",
+      "asOf": "2026-12-25",
+      "url": "https://api.crossref.org/works/10.1016/j.coastaleng.2026.105126"
+    },
+    "readingGuide": {
+      "scope": "abstract",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0378383926001808",
+      "sections": [
+        {
+          "heading": "Question",
+          "text": "Where might a coral-covered artificial reef be placed to balance wave attenuation and structural loading?"
+        },
+        {
+          "heading": "Abstract-based approach",
+          "text": "Trapezoidal structures with explicit coral branches are compared experimentally and numerically at different locations on the reef platform."
+        },
+        {
+          "heading": "Abstract findings",
+          "text": "Canopy-generated turbulence contributes to dissipation. Hydrodynamic response varies by reef placement, and the reported optimum is conditional on the investigated geometry and wave cases."
+        },
+        {
+          "heading": "Relevance",
+          "text": "Useful for coastal-structure scenario design; objectives are restoration and protection. No measured surf quality, peel angle or surf-ride improvement is demonstrated."
+        }
+      ]
+    }
   }
 ]
